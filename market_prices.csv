@@ -538806,106 +538806,32 @@ Date,Metric,Price,Country
 2026-11-29,Baseload,197.49,PT
 2026-11-30,Baseload,229.72,PT
 2026-12-01,Baseload,227.29,PT
-2026-12-02,Baseload,224.53,PT
-2026-12-03,Baseload,236.5,PT
-2026-12-04,Baseload,239.72,PT
-2026-12-05,Baseload,220.28,PT
-2026-12-06,Baseload,209.4,PT
-2026-12-07,Baseload,225.92,PT
-2026-12-08,Baseload,216.13,PT
-2026-12-09,Baseload,209.79,PT
 2026-11-29,Solar Generation,0.0,PT
 2026-11-30,Solar Generation,12846.9,PT
 2026-12-01,Solar Generation,10582.8,PT
-2026-12-02,Solar Generation,15146.4,PT
-2026-12-03,Solar Generation,14414.8,PT
-2026-12-04,Solar Generation,15835.0,PT
-2026-12-05,Solar Generation,17108.3,PT
-2026-12-06,Solar Generation,15628.7,PT
-2026-12-07,Solar Generation,17548.3,PT
-2026-12-08,Solar Generation,18126.8,PT
 2026-11-30,Solar Capture,208.03,PT
 2026-12-01,Solar Capture,207.33,PT
-2026-12-02,Solar Capture,195.4,PT
-2026-12-03,Solar Capture,209.85,PT
-2026-12-04,Solar Capture,206.72,PT
-2026-12-05,Solar Capture,201.19,PT
-2026-12-06,Solar Capture,182.49,PT
-2026-12-07,Solar Capture,208.91,PT
-2026-12-08,Solar Capture,193.93,PT
 2026-11-29,Wind Onshore Generation,271.8,PT
 2026-11-30,Wind Onshore Generation,4854.1,PT
 2026-12-01,Wind Onshore Generation,9202.4,PT
-2026-12-02,Wind Onshore Generation,6389.1,PT
-2026-12-03,Wind Onshore Generation,12155.4,PT
-2026-12-04,Wind Onshore Generation,16263.0,PT
-2026-12-05,Wind Onshore Generation,13371.6,PT
-2026-12-06,Wind Onshore Generation,56068.6,PT
-2026-12-07,Wind Onshore Generation,42088.6,PT
-2026-12-08,Wind Onshore Generation,16158.4,PT
 2026-11-29,Wind Onshore Capture,202.42,PT
 2026-11-30,Wind Onshore Capture,219.8,PT
 2026-12-01,Wind Onshore Capture,232.07,PT
-2026-12-02,Wind Onshore Capture,227.7,PT
-2026-12-03,Wind Onshore Capture,243.75,PT
-2026-12-04,Wind Onshore Capture,237.75,PT
-2026-12-05,Wind Onshore Capture,224.62,PT
-2026-12-06,Wind Onshore Capture,213.09,PT
-2026-12-07,Wind Onshore Capture,222.31,PT
-2026-12-08,Wind Onshore Capture,221.56,PT
 2026-11-29,Wind Offshore Generation,2.5,PT
 2026-11-30,Wind Offshore Generation,1.2,PT
 2026-12-01,Wind Offshore Generation,121.1,PT
-2026-12-02,Wind Offshore Generation,197.4,PT
-2026-12-03,Wind Offshore Generation,44.3,PT
-2026-12-04,Wind Offshore Generation,28.3,PT
-2026-12-05,Wind Offshore Generation,0.9,PT
-2026-12-06,Wind Offshore Generation,35.1,PT
-2026-12-07,Wind Offshore Generation,53.7,PT
-2026-12-08,Wind Offshore Generation,12.8,PT
 2026-11-29,Wind Offshore Capture,202.42,PT
 2026-11-30,Wind Offshore Capture,238.44,PT
 2026-12-01,Wind Offshore Capture,229.32,PT
-2026-12-02,Wind Offshore Capture,216.04,PT
-2026-12-03,Wind Offshore Capture,226.26,PT
-2026-12-04,Wind Offshore Capture,232.89,PT
-2026-12-05,Wind Offshore Capture,230.11,PT
-2026-12-06,Wind Offshore Capture,218.71,PT
-2026-12-07,Wind Offshore Capture,247.29,PT
-2026-12-08,Wind Offshore Capture,239.68,PT
 2026-11-29,Solar Forecast,0.0,PT
 2026-11-30,Solar Forecast,9388.1,PT
 2026-12-01,Solar Forecast,12497.0,PT
-2026-12-02,Solar Forecast,14253.9,PT
-2026-12-03,Solar Forecast,14661.5,PT
-2026-12-04,Solar Forecast,15507.0,PT
-2026-12-05,Solar Forecast,15048.2,PT
-2026-12-06,Solar Forecast,14522.1,PT
-2026-12-07,Solar Forecast,15809.1,PT
-2026-12-08,Solar Forecast,15215.4,PT
-2026-12-09,Solar Forecast,15561.1,PT
 2026-11-29,Wind Onshore Forecast,397.4,PT
 2026-11-30,Wind Onshore Forecast,5468.2,PT
 2026-12-01,Wind Onshore Forecast,9168.0,PT
-2026-12-02,Wind Onshore Forecast,6710.1,PT
-2026-12-03,Wind Onshore Forecast,9946.0,PT
-2026-12-04,Wind Onshore Forecast,12199.7,PT
-2026-12-05,Wind Onshore Forecast,12622.0,PT
-2026-12-06,Wind Onshore Forecast,48410.9,PT
-2026-12-07,Wind Onshore Forecast,39335.8,PT
-2026-12-08,Wind Onshore Forecast,15564.6,PT
-2026-12-09,Wind Onshore Forecast,15147.2,PT
 2026-11-29,Wind Offshore Forecast,3.0,PT
 2026-11-30,Wind Offshore Forecast,14.8,PT
 2026-12-01,Wind Offshore Forecast,84.9,PT
-2026-12-02,Wind Offshore Forecast,139.2,PT
-2026-12-03,Wind Offshore Forecast,48.8,PT
-2026-12-04,Wind Offshore Forecast,13.7,PT
-2026-12-05,Wind Offshore Forecast,7.8,PT
-2026-12-06,Wind Offshore Forecast,23.9,PT
-2026-12-07,Wind Offshore Forecast,50.8,PT
-2026-12-08,Wind Offshore Forecast,15.1,PT
-2026-12-09,Wind Offshore Forecast,10.4,PT
 2026-11-30,Baseload,225.3,RS
 2026-11-30,Wind Onshore Generation,11954.65,RS
 2026-11-30,Wind Onshore Capture,220.25,RS
@@ -538976,147 +538902,293 @@ Date,Metric,Price,Country
 2026-11-30,Solar Forecast,13456.0,IT_SARD
 2026-11-30,Wind Onshore Forecast,4137.0,IT_SARD
 2026-12-01,Baseload,252.92,CH
-2026-12-02,Baseload,255.15,CH
-2026-12-03,Baseload,365.06,CH
-2026-12-04,Baseload,413.78,CH
-2026-12-05,Baseload,263.16,CH
-2026-12-06,Baseload,255.8,CH
-2026-12-07,Baseload,324.04,CH
-2026-12-08,Baseload,275.17,CH
-2026-12-09,Baseload,243.48,CH
-2026-12-10,Baseload,245.18,CH
 2026-12-01,Solar Generation,3977.63,CH
-2026-12-02,Solar Generation,5695.14,CH
-2026-12-03,Solar Generation,4273.69,CH
-2026-12-04,Solar Generation,4716.03,CH
-2026-12-05,Solar Generation,4723.57,CH
-2026-12-06,Solar Generation,4479.69,CH
-2026-12-07,Solar Generation,4500.55,CH
-2026-12-08,Solar Generation,4538.79,CH
-2026-12-09,Solar Generation,1817.96,CH
-2026-12-10,Solar Generation,0.0,CH
 2026-12-01,Solar Capture,245.17,CH
-2026-12-02,Solar Capture,248.51,CH
-2026-12-03,Solar Capture,410.24,CH
-2026-12-04,Solar Capture,470.79,CH
-2026-12-05,Solar Capture,267.27,CH
-2026-12-06,Solar Capture,246.03,CH
-2026-12-07,Solar Capture,417.33,CH
-2026-12-08,Solar Capture,297.13,CH
-2026-12-09,Solar Capture,247.36,CH
 2026-12-01,Wind Onshore Generation,158.3,CH
-2026-12-02,Wind Onshore Generation,152.37,CH
-2026-12-03,Wind Onshore Generation,158.75,CH
-2026-12-04,Wind Onshore Generation,109.62,CH
-2026-12-05,Wind Onshore Generation,120.85,CH
-2026-12-06,Wind Onshore Generation,123.45,CH
-2026-12-07,Wind Onshore Generation,147.8,CH
-2026-12-08,Wind Onshore Generation,120.97,CH
-2026-12-09,Wind Onshore Generation,550.67,CH
-2026-12-10,Wind Onshore Generation,112.37,CH
 2026-12-01,Wind Onshore Capture,253.2,CH
-2026-12-02,Wind Onshore Capture,246.0,CH
-2026-12-03,Wind Onshore Capture,390.37,CH
-2026-12-04,Wind Onshore Capture,436.8,CH
-2026-12-05,Wind Onshore Capture,263.59,CH
-2026-12-06,Wind Onshore Capture,262.32,CH
-2026-12-07,Wind Onshore Capture,346.71,CH
-2026-12-08,Wind Onshore Capture,275.27,CH
-2026-12-09,Wind Onshore Capture,246.9,CH
-2026-12-10,Wind Onshore Capture,230.32,CH
 2026-12-01,Solar Forecast,5259.45,CH
-2026-12-02,Solar Forecast,5685.6,CH
-2026-12-03,Solar Forecast,4153.14,CH
-2026-12-04,Solar Forecast,5401.23,CH
-2026-12-05,Solar Forecast,5366.99,CH
-2026-12-06,Solar Forecast,5508.31,CH
-2026-12-07,Solar Forecast,5409.09,CH
-2026-12-08,Solar Forecast,3734.56,CH
-2026-12-09,Solar Forecast,2207.96,CH
-2026-12-10,Solar Forecast,1184.67,CH
 2026-12-01,Wind Onshore Forecast,80.02,CH
-2026-12-02,Wind Onshore Forecast,98.75,CH
-2026-12-03,Wind Onshore Forecast,120.32,CH
-2026-12-04,Wind Onshore Forecast,78.97,CH
-2026-12-05,Wind Onshore Forecast,186.27,CH
-2026-12-06,Wind Onshore Forecast,222.2,CH
-2026-12-07,Wind Onshore Forecast,208.9,CH
-2026-12-08,Wind Onshore Forecast,171.15,CH
-2026-12-09,Wind Onshore Forecast,471.6,CH
-2026-12-10,Wind Onshore Forecast,804.2,CH
 2026-12-01,Baseload,253.6,AT
-2026-12-02,Baseload,295.61,AT
-2026-12-03,Baseload,537.34,AT
-2026-12-04,Baseload,490.5,AT
-2026-12-05,Baseload,314.48,AT
-2026-12-06,Baseload,287.91,AT
-2026-12-07,Baseload,435.7,AT
-2026-12-08,Baseload,298.54,AT
-2026-12-09,Baseload,345.54,AT
-2026-12-10,Baseload,340.59,AT
 2026-12-01,Solar Generation,23636.0,AT
-2026-12-02,Solar Generation,27200.0,AT
-2026-12-03,Solar Generation,25028.0,AT
-2026-12-04,Solar Generation,16572.0,AT
-2026-12-05,Solar Generation,19264.0,AT
-2026-12-06,Solar Generation,15328.0,AT
-2026-12-07,Solar Generation,20292.0,AT
-2026-12-08,Solar Generation,10956.0,AT
-2026-12-09,Solar Generation,5684.0,AT
-2026-12-10,Solar Generation,0.0,AT
 2026-12-01,Solar Capture,238.4,AT
-2026-12-02,Solar Capture,296.2,AT
-2026-12-03,Solar Capture,630.98,AT
-2026-12-04,Solar Capture,567.11,AT
-2026-12-05,Solar Capture,345.09,AT
-2026-12-06,Solar Capture,295.3,AT
-2026-12-07,Solar Capture,502.01,AT
-2026-12-08,Solar Capture,303.93,AT
-2026-12-09,Solar Capture,355.09,AT
 2026-12-01,Wind Onshore Generation,185860.0,AT
-2026-12-02,Wind Onshore Generation,62052.0,AT
-2026-12-03,Wind Onshore Generation,8784.0,AT
-2026-12-04,Wind Onshore Generation,16408.0,AT
-2026-12-05,Wind Onshore Generation,50392.0,AT
-2026-12-06,Wind Onshore Generation,5824.0,AT
-2026-12-07,Wind Onshore Generation,17500.0,AT
-2026-12-08,Wind Onshore Generation,170884.0,AT
-2026-12-09,Wind Onshore Generation,140316.0,AT
-2026-12-10,Wind Onshore Generation,40904.0,AT
 2026-12-01,Wind Onshore Capture,252.82,AT
-2026-12-02,Wind Onshore Capture,251.81,AT
-2026-12-03,Wind Onshore Capture,568.79,AT
-2026-12-04,Wind Onshore Capture,364.74,AT
-2026-12-05,Wind Onshore Capture,297.36,AT
-2026-12-06,Wind Onshore Capture,286.76,AT
-2026-12-07,Wind Onshore Capture,484.45,AT
-2026-12-08,Wind Onshore Capture,304.45,AT
-2026-12-09,Wind Onshore Capture,336.79,AT
-2026-12-10,Wind Onshore Capture,242.2,AT
 2026-12-01,Solar Forecast,26520.0,AT
-2026-12-02,Solar Forecast,29612.0,AT
-2026-12-03,Solar Forecast,20568.0,AT
-2026-12-04,Solar Forecast,17512.0,AT
-2026-12-05,Solar Forecast,21848.0,AT
-2026-12-06,Solar Forecast,16372.0,AT
-2026-12-07,Solar Forecast,14204.0,AT
-2026-12-08,Solar Forecast,12308.0,AT
-2026-12-09,Solar Forecast,3524.0,AT
-2026-12-10,Solar Forecast,9596.0,AT
-2026-12-11,Solar Forecast,160000.0,AT
 2026-12-01,Wind Onshore Forecast,178664.0,AT
-2026-12-02,Wind Onshore Forecast,65344.0,AT
-2026-12-03,Wind Onshore Forecast,38132.0,AT
-2026-12-04,Wind Onshore Forecast,69880.0,AT
-2026-12-05,Wind Onshore Forecast,94908.0,AT
-2026-12-06,Wind Onshore Forecast,10836.0,AT
-2026-12-07,Wind Onshore Forecast,28856.0,AT
-2026-12-08,Wind Onshore Forecast,193840.0,AT
-2026-12-09,Wind Onshore Forecast,143248.0,AT
-2026-12-10,Wind Onshore Forecast,228580.0,AT
-2026-12-11,Wind Onshore Forecast,32296.0,AT
 2026-12-01,Baseload,223.26,BE
-2026-12-02,Baseload,235.48,BE
+2026-12-01,Solar Generation,8236.37,BE
+2026-12-01,Solar Capture,220.46,BE
+2026-12-01,Wind Onshore Generation,32675.7,BE
+2026-12-01,Wind Onshore Capture,225.8,BE
+2026-12-01,Wind Offshore Generation,42522.1,BE
+2026-12-01,Wind Offshore Capture,225.29,BE
+2026-12-01,Solar Forecast,29715.13,BE
+2026-12-01,Wind Onshore Forecast,29781.28,BE
+2026-12-01,Wind Offshore Forecast,42073.6,BE
+2026-12-01,Baseload,255.18,CZ
+2026-12-01,Solar Generation,10864.69,CZ
+2026-12-01,Solar Capture,235.48,CZ
+2026-12-01,Wind Onshore Generation,9173.02,CZ
+2026-12-01,Wind Onshore Capture,255.3,CZ
+2026-12-01,Solar Forecast,10498.0,CZ
+2026-12-01,Wind Onshore Forecast,0.0,CZ
+2026-12-01,Baseload,238.07,FR
+2026-12-01,Solar Generation,127678.31,FR
+2026-12-01,Solar Capture,233.09,FR
+2026-12-01,Wind Onshore Generation,413625.93,FR
+2026-12-01,Wind Onshore Capture,239.05,FR
+2026-12-01,Wind Offshore Generation,127181.71,FR
+2026-12-01,Wind Offshore Capture,237.99,FR
+2026-12-01,Solar Forecast,116528.4,FR
+2026-12-01,Wind Onshore Forecast,419177.32,FR
+2026-12-01,Wind Offshore Forecast,91115.15,FR
+2026-12-01,Baseload,224.71,DE_LU
+2026-12-01,Solar Generation,228539.31,DE_LU
+2026-12-01,Solar Capture,220.79,DE_LU
+2026-12-01,Wind Onshore Generation,1314562.4,DE_LU
+2026-12-01,Wind Onshore Capture,223.91,DE_LU
+2026-12-01,Wind Offshore Generation,412119.5,DE_LU
+2026-12-01,Wind Offshore Capture,225.11,DE_LU
+2026-12-01,Solar Forecast,220963.89,DE_LU
+2026-12-01,Wind Onshore Forecast,1366293.28,DE_LU
+2026-12-01,Wind Offshore Forecast,578291.93,DE_LU
+2026-12-01,Baseload,253.92,IE_SEM
+2026-12-01,Solar Generation,0.0,IE_SEM
+2026-12-01,Wind Onshore Generation,44624.24,IE_SEM
+2026-12-01,Wind Onshore Capture,238.06,IE_SEM
+2026-12-01,Wind Onshore Forecast,32586.46,IE_SEM
+2026-12-01,Baseload,207.36,NL
+2026-12-01,Solar Generation,1215.18,NL
+2026-12-01,Solar Capture,203.67,NL
+2026-12-01,Wind Onshore Generation,75427.84,NL
+2026-12-01,Wind Onshore Capture,208.39,NL
+2026-12-01,Wind Offshore Generation,347643.76,NL
+2026-12-01,Wind Offshore Capture,207.22,NL
+2026-12-01,Solar Forecast,25791.0,NL
+2026-12-01,Wind Onshore Forecast,211682.0,NL
+2026-12-01,Wind Offshore Forecast,95297.0,NL
+2026-12-01,Baseload,257.77,PL
+2026-12-01,Solar Generation,122241.44,PL
+2026-12-01,Solar Capture,210.71,PL
+2026-12-01,Wind Onshore Generation,258196.31,PL
+2026-12-01,Wind Onshore Capture,263.22,PL
+2026-12-01,Wind Offshore Generation,26331.4,PL
+2026-12-01,Wind Offshore Capture,256.43,PL
+2026-12-01,Solar Forecast,127762.43,PL
+2026-12-01,Wind Onshore Forecast,233258.29,PL
+2026-12-01,Wind Offshore Forecast,39012.58,PL
+2026-12-01,Baseload,128.63,EE
+2026-12-01,Solar Generation,2425.56,EE
+2026-12-01,Solar Capture,132.96,EE
+2026-12-01,Wind Onshore Generation,27254.6,EE
+2026-12-01,Wind Onshore Capture,128.85,EE
+2026-12-01,Solar Forecast,224.95,EE
+2026-12-01,Wind Onshore Forecast,6563.55,EE
+2026-12-01,Baseload,186.14,DK_1
+2026-12-01,Solar Forecast,4624.04,DK_1
+2026-12-01,Wind Onshore Forecast,154220.0,DK_1
+2026-12-01,Wind Offshore Forecast,76675.67,DK_1
+2026-12-01,Baseload,178.27,DK_2
+2026-12-01,Solar Forecast,2969.79,DK_2
+2026-12-01,Wind Onshore Forecast,20949.0,DK_2
+2026-12-01,Wind Offshore Forecast,53981.67,DK_2
+2026-12-01,Baseload,97.33,FI
+2026-12-01,Solar Generation,138.85,FI
+2026-12-01,Solar Capture,103.2,FI
+2026-12-01,Wind Onshore Generation,261450.7,FI
+2026-12-01,Wind Onshore Capture,92.33,FI
+2026-12-01,Solar Forecast,122.1,FI
+2026-12-01,Wind Onshore Forecast,287718.9,FI
+2026-12-01,Baseload,150.42,LT
+2026-12-01,Solar Generation,5197.59,LT
+2026-12-01,Solar Capture,159.54,LT
+2026-12-01,Wind Onshore Generation,56762.78,LT
+2026-12-01,Wind Onshore Capture,148.13,LT
+2026-12-01,Solar Forecast,7194.23,LT
+2026-12-01,Wind Onshore Forecast,61614.45,LT
+2026-12-01,Baseload,143.95,LV
+2026-12-01,Solar Generation,1824.0,LV
+2026-12-01,Solar Capture,155.05,LV
+2026-12-01,Wind Onshore Generation,11219.0,LV
+2026-12-01,Wind Onshore Capture,142.59,LV
+2026-12-01,Solar Forecast,1540.0,LV
+2026-12-01,Wind Onshore Forecast,17689.4,LV
+2026-12-01,Baseload,192.67,NO_1
+2026-12-01,Solar Generation,2.5,NO_1
+2026-12-01,Solar Capture,202.45,NO_1
+2026-12-01,Wind Onshore Generation,29483.07,NO_1
+2026-12-01,Wind Onshore Capture,192.42,NO_1
+2026-12-01,Solar Forecast,0.0,NO_1
+2026-12-01,Wind Onshore Forecast,28784.75,NO_1
+2026-12-01,Baseload,194.37,NO_2
+2026-12-01,Wind Onshore Generation,81103.97,NO_2
+2026-12-01,Wind Onshore Capture,194.57,NO_2
+2026-12-01,Wind Offshore Generation,0.0,NO_2
+2026-12-01,Solar Forecast,0.0,NO_2
+2026-12-01,Wind Onshore Forecast,82012.55,NO_2
+2026-12-01,Wind Offshore Forecast,0.0,NO_2
+2026-12-01,Baseload,166.86,NO_3
+2026-12-01,Solar Generation,0.0,NO_3
+2026-12-01,Wind Onshore Generation,98060.78,NO_3
+2026-12-01,Wind Onshore Capture,169.99,NO_3
+2026-12-01,Solar Forecast,0.0,NO_3
+2026-12-01,Wind Onshore Forecast,91263.26,NO_3
+2026-12-01,Baseload,193.93,NO_5
+2026-12-01,Solar Forecast,0.0,NO_5
+2026-12-01,Wind Onshore Forecast,0.0,NO_5
+2026-12-01,Baseload,26.76,NO_4
+2026-12-01,Wind Onshore Generation,48336.33,NO_4
+2026-12-01,Wind Onshore Capture,26.73,NO_4
+2026-12-01,Solar Forecast,0.0,NO_4
+2026-12-01,Wind Onshore Forecast,58534.82,NO_4
+2026-12-01,Baseload,77.7,SE_2
+2026-12-01,Solar Generation,8.7,SE_2
+2026-12-01,Solar Capture,81.14,SE_2
+2026-12-01,Wind Onshore Generation,246186.1,SE_2
+2026-12-01,Wind Onshore Capture,67.73,SE_2
+2026-12-01,Solar Forecast,7.7,SE_2
+2026-12-01,Wind Onshore Forecast,254223.86,SE_2
+2026-12-01,Baseload,70.56,SE_1
+2026-12-01,Solar Generation,1.54,SE_1
+2026-12-01,Solar Capture,70.02,SE_1
+2026-12-01,Wind Onshore Generation,8518.77,SE_1
+2026-12-01,Wind Onshore Capture,47.56,SE_1
+2026-12-01,Solar Forecast,1.51,SE_1
+2026-12-01,Wind Onshore Forecast,13600.45,SE_1
+2026-12-01,Baseload,156.71,SE_4
+2026-12-01,Solar Generation,303.03,SE_4
+2026-12-01,Solar Capture,168.83,SE_4
+2026-12-01,Wind Onshore Generation,89194.2,SE_4
+2026-12-01,Wind Onshore Capture,156.55,SE_4
+2026-12-01,Solar Forecast,311.79,SE_4
+2026-12-01,Wind Onshore Forecast,91976.41,SE_4
+2026-12-01,Baseload,133.66,SE_3
+2026-12-01,Solar Generation,414.83,SE_3
+2026-12-01,Solar Capture,140.91,SE_3
+2026-12-01,Wind Onshore Generation,255807.35,SE_3
+2026-12-01,Wind Onshore Capture,132.96,SE_3
+2026-12-01,Solar Forecast,356.44,SE_3
+2026-12-01,Wind Onshore Forecast,260308.72,SE_3
+2026-12-01,Baseload,260.54,BG
+2026-12-01,Solar Generation,9019.67,BG
+2026-12-01,Solar Capture,263.95,BG
+2026-12-01,Wind Onshore Generation,9651.74,BG
+2026-12-01,Wind Onshore Capture,260.23,BG
+2026-12-01,Solar Forecast,15410.0,BG
+2026-12-01,Wind Onshore Forecast,10831.0,BG
+2026-12-01,Baseload,255.88,HR
+2026-12-01,Solar Generation,7223.2,HR
+2026-12-01,Solar Capture,242.71,HR
+2026-12-01,Wind Onshore Generation,46285.2,HR
+2026-12-01,Wind Onshore Capture,256.9,HR
+2026-12-01,Solar Forecast,7135.2,HR
+2026-12-01,Wind Onshore Forecast,37380.01,HR
+2026-12-01,Baseload,227.81,GR
+2026-12-01,Solar Generation,126692.0,GR
+2026-12-01,Solar Capture,193.33,GR
+2026-12-01,Wind Onshore Generation,206594.0,GR
+2026-12-01,Wind Onshore Capture,228.32,GR
+2026-12-01,Solar Forecast,138380.0,GR
+2026-12-01,Wind Onshore Forecast,272280.0,GR
+2026-12-01,Baseload,229.37,ES
+2026-12-01,Solar Generation,414536.0,ES
+2026-12-01,Solar Capture,208.08,ES
+2026-12-01,Wind Onshore Generation,186716.0,ES
+2026-12-01,Wind Onshore Capture,227.45,ES
+2026-12-01,Wind Offshore Generation,0.0,ES
+2026-12-01,Solar Forecast,425165.0,ES
+2026-12-01,Wind Onshore Forecast,180065.0,ES
+2026-12-01,Baseload,241.82,ME
+2026-12-01,Wind Onshore Generation,1427.77,ME
+2026-12-01,Wind Onshore Capture,239.71,ME
+2026-12-01,Solar Forecast,148.49,ME
+2026-12-01,Wind Onshore Forecast,1591.95,ME
+2026-12-01,Baseload,258.81,HU
+2026-12-01,Solar Generation,39863.24,HU
+2026-12-01,Solar Capture,238.63,HU
+2026-12-01,Wind Onshore Generation,4984.38,HU
+2026-12-01,Wind Onshore Capture,257.54,HU
+2026-12-01,Solar Forecast,47437.93,HU
+2026-12-01,Wind Onshore Forecast,4105.25,HU
+2026-12-01,Baseload,258.52,MK
+2026-12-01,Solar Forecast,329.4,MK
+2026-12-01,Wind Onshore Forecast,1129.4,MK
+2026-12-01,Wind Offshore Forecast,0.0,MK
+2026-12-01,Baseload,260.61,RO
+2026-12-01,Solar Generation,25857.0,RO
+2026-12-01,Solar Capture,239.12,RO
+2026-12-01,Wind Onshore Generation,114248.0,RO
+2026-12-01,Wind Onshore Capture,257.54,RO
+2026-12-01,Solar Forecast,40301.36,RO
+2026-12-01,Wind Onshore Forecast,121185.65,RO
+2026-12-01,Baseload,257.06,RS
+2026-12-01,Wind Onshore Generation,2311.76,RS
+2026-12-01,Wind Onshore Capture,245.41,RS
+2026-12-01,Baseload,254.96,SI
+2026-12-01,Solar Generation,4777.78,SI
+2026-12-01,Solar Capture,242.28,SI
+2026-12-01,Wind Onshore Generation,267.42,SI
+2026-12-01,Wind Onshore Capture,254.88,SI
+2026-12-01,Solar Forecast,7055.08,SI
+2026-12-01,Baseload,261.56,SK
+2026-12-01,Solar Generation,3681.6,SK
+2026-12-01,Solar Capture,236.33,SK
+2026-12-01,Wind Onshore Generation,159.9,SK
+2026-12-01,Wind Onshore Capture,267.04,SK
+2026-12-01,Solar Forecast,4415.3,SK
+2026-12-01,Wind Onshore Forecast,80.0,SK
+2026-12-01,Baseload,250.2,IT_NORD
+2026-12-01,Solar Generation,94737.0,IT_NORD
+2026-12-01,Solar Capture,232.99,IT_NORD
+2026-12-01,Wind Onshore Generation,10257.0,IT_NORD
+2026-12-01,Wind Onshore Capture,250.8,IT_NORD
+2026-12-01,Solar Forecast,86719.0,IT_NORD
+2026-12-01,Wind Onshore Forecast,8697.0,IT_NORD
+2026-12-01,Baseload,250.2,IT_CNOR
+2026-12-01,Solar Generation,15637.0,IT_CNOR
+2026-12-01,Solar Capture,234.67,IT_CNOR
+2026-12-01,Wind Onshore Generation,4003.0,IT_CNOR
+2026-12-01,Wind Onshore Capture,250.31,IT_CNOR
+2026-12-01,Solar Forecast,13846.0,IT_CNOR
+2026-12-01,Wind Onshore Forecast,3949.0,IT_CNOR
+2026-12-01,Baseload,250.2,IT_CSUD
+2026-12-01,Solar Generation,46829.0,IT_CSUD
+2026-12-01,Solar Capture,235.6,IT_CSUD
+2026-12-01,Wind Onshore Generation,67376.0,IT_CSUD
+2026-12-01,Wind Onshore Capture,250.98,IT_CSUD
+2026-12-01,Solar Forecast,39780.0,IT_CSUD
+2026-12-01,Wind Onshore Forecast,67214.0,IT_CSUD
+2026-12-01,Baseload,249.64,IT_SICI
+2026-12-01,Solar Generation,25156.0,IT_SICI
+2026-12-01,Solar Capture,227.69,IT_SICI
+2026-12-01,Wind Onshore Generation,10708.0,IT_SICI
+2026-12-01,Wind Onshore Capture,253.54,IT_SICI
+2026-12-01,Solar Forecast,21807.0,IT_SICI
+2026-12-01,Wind Onshore Forecast,13973.0,IT_SICI
+2026-12-01,Baseload,246.16,IT_SUD
+2026-12-01,Solar Generation,25700.0,IT_SUD
+2026-12-01,Solar Capture,226.74,IT_SUD
+2026-12-01,Wind Onshore Generation,122842.0,IT_SUD
+2026-12-01,Wind Onshore Capture,243.85,IT_SUD
+2026-12-01,Wind Offshore Generation,344.0,IT_SUD
+2026-12-01,Wind Offshore Capture,244.75,IT_SUD
+2026-12-01,Solar Forecast,28509.0,IT_SUD
+2026-12-01,Wind Onshore Forecast,127271.0,IT_SUD
+2026-12-01,Baseload,250.2,IT_SARD
+2026-12-01,Solar Generation,16194.0,IT_SARD
+2026-12-01,Solar Capture,236.78,IT_SARD
+2026-12-01,Wind Onshore Generation,4908.0,IT_SARD
+2026-12-01,Wind Onshore Capture,254.96,IT_SARD
+2026-12-01,Solar Forecast,13092.0,IT_SARD
+2026-12-01,Wind Onshore Forecast,9536.0,IT_SARD
+2026-12-01,Baseload,246.16,IT_CALA
+2026-12-01,Solar Generation,4625.0,IT_CALA
+2026-12-01,Solar Capture,225.01,IT_CALA
+2026-12-01,Wind Onshore Generation,21864.0,IT_CALA
+2026-12-01,Wind Onshore Capture,244.34,IT_CALA
+2026-12-01,Solar Forecast,4539.0,IT_CALA
+2026-12-01,Wind Onshore Forecast,24639.0,IT_CALA
+2026-12-02,Baseload,255.19,BE
 2026-12-03,Baseload,463.24,BE
 2026-12-04,Baseload,447.79,BE
 2026-12-05,Baseload,265.57,BE
@@ -539125,66 +539197,66 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,277.17,BE
 2026-12-09,Baseload,207.19,BE
 2026-12-10,Baseload,179.57,BE
-2026-12-01,Solar Generation,8236.37,BE
-2026-12-02,Solar Generation,5857.59,BE
+2026-12-11,Baseload,180.31,BE
+2026-12-02,Solar Generation,5870.2,BE
 2026-12-03,Solar Generation,5868.46,BE
 2026-12-04,Solar Generation,7473.8,BE
 2026-12-05,Solar Generation,1136.77,BE
 2026-12-06,Solar Generation,3055.36,BE
 2026-12-07,Solar Generation,8927.94,BE
-2026-12-08,Solar Generation,1915.6,BE
+2026-12-08,Solar Generation,1935.91,BE
 2026-12-09,Solar Generation,1302.66,BE
-2026-12-10,Solar Generation,0.0,BE
-2026-12-01,Solar Capture,220.46,BE
-2026-12-02,Solar Capture,223.14,BE
+2026-12-10,Solar Generation,1010.72,BE
+2026-12-11,Solar Generation,0.0,BE
+2026-12-02,Solar Capture,223.15,BE
 2026-12-03,Solar Capture,527.44,BE
 2026-12-04,Solar Capture,535.1,BE
 2026-12-05,Solar Capture,261.87,BE
 2026-12-06,Solar Capture,239.31,BE
 2026-12-07,Solar Capture,383.8,BE
-2026-12-08,Solar Capture,307.12,BE
+2026-12-08,Solar Capture,307.14,BE
 2026-12-09,Solar Capture,222.12,BE
-2026-12-01,Wind Onshore Generation,32675.7,BE
-2026-12-02,Wind Onshore Generation,29660.02,BE
+2026-12-10,Solar Capture,185.98,BE
+2026-12-02,Wind Onshore Generation,18206.12,BE
 2026-12-03,Wind Onshore Generation,6529.38,BE
 2026-12-04,Wind Onshore Generation,2524.4,BE
 2026-12-05,Wind Onshore Generation,991.86,BE
 2026-12-06,Wind Onshore Generation,2455.01,BE
 2026-12-07,Wind Onshore Generation,1044.18,BE
-2026-12-08,Wind Onshore Generation,7141.78,BE
+2026-12-08,Wind Onshore Generation,7226.18,BE
 2026-12-09,Wind Onshore Generation,29362.15,BE
-2026-12-10,Wind Onshore Generation,3819.54,BE
-2026-12-01,Wind Onshore Capture,225.8,BE
-2026-12-02,Wind Onshore Capture,225.57,BE
+2026-12-10,Wind Onshore Generation,47364.36,BE
+2026-12-11,Wind Onshore Generation,7584.96,BE
+2026-12-02,Wind Onshore Capture,252.51,BE
 2026-12-03,Wind Onshore Capture,373.09,BE
 2026-12-04,Wind Onshore Capture,438.78,BE
 2026-12-05,Wind Onshore Capture,272.02,BE
 2026-12-06,Wind Onshore Capture,264.68,BE
 2026-12-07,Wind Onshore Capture,292.79,BE
-2026-12-08,Wind Onshore Capture,294.69,BE
+2026-12-08,Wind Onshore Capture,294.53,BE
 2026-12-09,Wind Onshore Capture,210.8,BE
-2026-12-10,Wind Onshore Capture,172.78,BE
-2026-12-01,Wind Offshore Generation,42522.1,BE
-2026-12-02,Wind Offshore Generation,34852.88,BE
+2026-12-10,Wind Onshore Capture,186.77,BE
+2026-12-11,Wind Onshore Capture,138.7,BE
+2026-12-02,Wind Offshore Generation,21325.82,BE
 2026-12-03,Wind Offshore Generation,784.38,BE
 2026-12-04,Wind Offshore Generation,2541.76,BE
 2026-12-05,Wind Offshore Generation,712.92,BE
 2026-12-06,Wind Offshore Generation,712.93,BE
-2026-12-07,Wind Offshore Generation,282.01,BE
+2026-12-07,Wind Offshore Generation,473.14,BE
 2026-12-08,Wind Offshore Generation,7606.38,BE
 2026-12-09,Wind Offshore Generation,30075.04,BE
-2026-12-10,Wind Offshore Generation,3485.23,BE
-2026-12-01,Wind Offshore Capture,225.29,BE
-2026-12-02,Wind Offshore Capture,220.64,BE
+2026-12-10,Wind Offshore Generation,43039.95,BE
+2026-12-11,Wind Offshore Generation,8295.25,BE
+2026-12-02,Wind Offshore Capture,244.8,BE
 2026-12-03,Wind Offshore Capture,383.78,BE
 2026-12-04,Wind Offshore Capture,478.31,BE
 2026-12-05,Wind Offshore Capture,263.77,BE
 2026-12-06,Wind Offshore Capture,241.02,BE
-2026-12-07,Wind Offshore Capture,274.33,BE
+2026-12-07,Wind Offshore Capture,332.46,BE
 2026-12-08,Wind Offshore Capture,293.45,BE
 2026-12-09,Wind Offshore Capture,206.71,BE
-2026-12-10,Wind Offshore Capture,171.93,BE
-2026-12-01,Solar Forecast,29715.13,BE
+2026-12-10,Wind Offshore Capture,185.24,BE
+2026-12-11,Wind Offshore Capture,136.66,BE
 2026-12-02,Solar Forecast,14787.02,BE
 2026-12-03,Solar Forecast,11898.09,BE
 2026-12-04,Solar Forecast,21338.58,BE
@@ -539194,8 +539266,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,9751.2,BE
 2026-12-09,Solar Forecast,4666.82,BE
 2026-12-10,Solar Forecast,6340.42,BE
-2026-12-01,Wind Onshore Forecast,29781.28,BE
-2026-12-02,Wind Onshore Forecast,27945.88,BE
+2026-12-11,Solar Forecast,34275.32,BE
+2026-12-02,Wind Onshore Forecast,17591.05,BE
 2026-12-03,Wind Onshore Forecast,5617.38,BE
 2026-12-04,Wind Onshore Forecast,4548.92,BE
 2026-12-05,Wind Onshore Forecast,2367.45,BE
@@ -539204,8 +539276,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,9362.55,BE
 2026-12-09,Wind Onshore Forecast,33287.78,BE
 2026-12-10,Wind Onshore Forecast,43008.82,BE
-2026-12-01,Wind Offshore Forecast,42073.6,BE
-2026-12-02,Wind Offshore Forecast,37983.8,BE
+2026-12-11,Wind Onshore Forecast,26688.85,BE
+2026-12-02,Wind Offshore Forecast,24051.3,BE
 2026-12-03,Wind Offshore Forecast,2671.52,BE
 2026-12-04,Wind Offshore Forecast,2106.48,BE
 2026-12-05,Wind Offshore Forecast,659.52,BE
@@ -539214,8 +539286,148 @@ Date,Metric,Price,Country
 2026-12-08,Wind Offshore Forecast,5925.48,BE
 2026-12-09,Wind Offshore Forecast,35490.32,BE
 2026-12-10,Wind Offshore Forecast,45816.9,BE
-2026-12-01,Baseload,255.18,CZ
-2026-12-02,Baseload,296.78,CZ
+2026-12-11,Wind Offshore Forecast,34632.5,BE
+2026-12-02,Baseload,318.03,AT
+2026-12-03,Baseload,537.34,AT
+2026-12-04,Baseload,490.5,AT
+2026-12-05,Baseload,314.48,AT
+2026-12-06,Baseload,287.91,AT
+2026-12-07,Baseload,435.7,AT
+2026-12-08,Baseload,298.54,AT
+2026-12-09,Baseload,345.54,AT
+2026-12-10,Baseload,340.59,AT
+2026-12-11,Baseload,252.94,AT
+2026-12-02,Solar Generation,27200.0,AT
+2026-12-03,Solar Generation,25028.0,AT
+2026-12-04,Solar Generation,16572.0,AT
+2026-12-05,Solar Generation,19264.0,AT
+2026-12-06,Solar Generation,15328.0,AT
+2026-12-07,Solar Generation,20292.0,AT
+2026-12-08,Solar Generation,10956.0,AT
+2026-12-09,Solar Generation,5140.0,AT
+2026-12-10,Solar Generation,11564.0,AT
+2026-12-11,Solar Generation,0.0,AT
+2026-12-02,Solar Capture,296.2,AT
+2026-12-03,Solar Capture,630.98,AT
+2026-12-04,Solar Capture,567.11,AT
+2026-12-05,Solar Capture,345.09,AT
+2026-12-06,Solar Capture,295.3,AT
+2026-12-07,Solar Capture,502.01,AT
+2026-12-08,Solar Capture,303.93,AT
+2026-12-09,Solar Capture,355.08,AT
+2026-12-10,Solar Capture,375.68,AT
+2026-12-02,Wind Onshore Generation,12800.0,AT
+2026-12-03,Wind Onshore Generation,8784.0,AT
+2026-12-04,Wind Onshore Generation,16408.0,AT
+2026-12-05,Wind Onshore Generation,50392.0,AT
+2026-12-06,Wind Onshore Generation,5824.0,AT
+2026-12-07,Wind Onshore Generation,17500.0,AT
+2026-12-08,Wind Onshore Generation,170884.0,AT
+2026-12-09,Wind Onshore Generation,140316.0,AT
+2026-12-10,Wind Onshore Generation,217948.0,AT
+2026-12-11,Wind Onshore Generation,52532.0,AT
+2026-12-02,Wind Onshore Capture,329.46,AT
+2026-12-03,Wind Onshore Capture,568.79,AT
+2026-12-04,Wind Onshore Capture,364.74,AT
+2026-12-05,Wind Onshore Capture,297.36,AT
+2026-12-06,Wind Onshore Capture,286.76,AT
+2026-12-07,Wind Onshore Capture,484.45,AT
+2026-12-08,Wind Onshore Capture,304.45,AT
+2026-12-09,Wind Onshore Capture,336.79,AT
+2026-12-10,Wind Onshore Capture,326.07,AT
+2026-12-11,Wind Onshore Capture,222.17,AT
+2026-12-02,Solar Forecast,29612.0,AT
+2026-12-03,Solar Forecast,20568.0,AT
+2026-12-04,Solar Forecast,17512.0,AT
+2026-12-05,Solar Forecast,21848.0,AT
+2026-12-06,Solar Forecast,16372.0,AT
+2026-12-07,Solar Forecast,14204.0,AT
+2026-12-08,Solar Forecast,12308.0,AT
+2026-12-09,Solar Forecast,3524.0,AT
+2026-12-10,Solar Forecast,9596.0,AT
+2026-12-11,Solar Forecast,12388.0,AT
+2026-12-12,Solar Forecast,0.0,AT
+2026-12-02,Wind Onshore Forecast,19352.0,AT
+2026-12-03,Wind Onshore Forecast,38132.0,AT
+2026-12-04,Wind Onshore Forecast,69880.0,AT
+2026-12-05,Wind Onshore Forecast,94908.0,AT
+2026-12-06,Wind Onshore Forecast,10836.0,AT
+2026-12-07,Wind Onshore Forecast,28856.0,AT
+2026-12-08,Wind Onshore Forecast,193840.0,AT
+2026-12-09,Wind Onshore Forecast,143248.0,AT
+2026-12-10,Wind Onshore Forecast,228580.0,AT
+2026-12-11,Wind Onshore Forecast,285924.0,AT
+2026-12-12,Wind Onshore Forecast,55272.0,AT
+2026-12-02,Baseload,265.7,CH
+2026-12-03,Baseload,365.06,CH
+2026-12-04,Baseload,413.78,CH
+2026-12-05,Baseload,263.16,CH
+2026-12-06,Baseload,255.8,CH
+2026-12-07,Baseload,324.04,CH
+2026-12-08,Baseload,275.17,CH
+2026-12-09,Baseload,243.48,CH
+2026-12-10,Baseload,245.18,CH
+2026-12-11,Baseload,229.58,CH
+2026-12-02,Solar Generation,5695.14,CH
+2026-12-03,Solar Generation,4273.69,CH
+2026-12-04,Solar Generation,4716.03,CH
+2026-12-05,Solar Generation,4723.57,CH
+2026-12-06,Solar Generation,4479.69,CH
+2026-12-07,Solar Generation,4500.55,CH
+2026-12-08,Solar Generation,4538.79,CH
+2026-12-09,Solar Generation,1832.77,CH
+2026-12-10,Solar Generation,1462.64,CH
+2026-12-11,Solar Generation,0.0,CH
+2026-12-02,Solar Capture,248.51,CH
+2026-12-03,Solar Capture,410.24,CH
+2026-12-04,Solar Capture,470.79,CH
+2026-12-05,Solar Capture,267.27,CH
+2026-12-06,Solar Capture,246.03,CH
+2026-12-07,Solar Capture,417.33,CH
+2026-12-08,Solar Capture,297.13,CH
+2026-12-09,Solar Capture,247.28,CH
+2026-12-10,Solar Capture,254.49,CH
+2026-12-02,Wind Onshore Generation,69.82,CH
+2026-12-03,Wind Onshore Generation,158.75,CH
+2026-12-04,Wind Onshore Generation,109.62,CH
+2026-12-05,Wind Onshore Generation,120.85,CH
+2026-12-06,Wind Onshore Generation,123.45,CH
+2026-12-07,Wind Onshore Generation,147.8,CH
+2026-12-08,Wind Onshore Generation,120.97,CH
+2026-12-09,Wind Onshore Generation,561.7,CH
+2026-12-10,Wind Onshore Generation,905.17,CH
+2026-12-11,Wind Onshore Generation,218.95,CH
+2026-12-02,Wind Onshore Capture,269.57,CH
+2026-12-03,Wind Onshore Capture,390.37,CH
+2026-12-04,Wind Onshore Capture,436.8,CH
+2026-12-05,Wind Onshore Capture,263.59,CH
+2026-12-06,Wind Onshore Capture,262.32,CH
+2026-12-07,Wind Onshore Capture,346.71,CH
+2026-12-08,Wind Onshore Capture,275.27,CH
+2026-12-09,Wind Onshore Capture,246.63,CH
+2026-12-10,Wind Onshore Capture,248.3,CH
+2026-12-11,Wind Onshore Capture,211.07,CH
+2026-12-02,Solar Forecast,5685.6,CH
+2026-12-03,Solar Forecast,4153.14,CH
+2026-12-04,Solar Forecast,5401.23,CH
+2026-12-05,Solar Forecast,5366.99,CH
+2026-12-06,Solar Forecast,5508.31,CH
+2026-12-07,Solar Forecast,5409.09,CH
+2026-12-08,Solar Forecast,3734.56,CH
+2026-12-09,Solar Forecast,2207.96,CH
+2026-12-10,Solar Forecast,1184.67,CH
+2026-12-11,Solar Forecast,1947.83,CH
+2026-12-02,Wind Onshore Forecast,55.1,CH
+2026-12-03,Wind Onshore Forecast,120.32,CH
+2026-12-04,Wind Onshore Forecast,78.97,CH
+2026-12-05,Wind Onshore Forecast,186.27,CH
+2026-12-06,Wind Onshore Forecast,222.2,CH
+2026-12-07,Wind Onshore Forecast,208.9,CH
+2026-12-08,Wind Onshore Forecast,171.15,CH
+2026-12-09,Wind Onshore Forecast,471.6,CH
+2026-12-10,Wind Onshore Forecast,804.2,CH
+2026-12-11,Wind Onshore Forecast,679.92,CH
+2026-12-02,Baseload,327.53,CZ
 2026-12-03,Baseload,534.73,CZ
 2026-12-04,Baseload,487.08,CZ
 2026-12-05,Baseload,291.51,CZ
@@ -539224,7 +539436,7 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,274.09,CZ
 2026-12-09,Baseload,286.1,CZ
 2026-12-10,Baseload,251.91,CZ
-2026-12-01,Solar Generation,10864.69,CZ
+2026-12-11,Baseload,215.65,CZ
 2026-12-02,Solar Generation,7234.79,CZ
 2026-12-03,Solar Generation,7158.5,CZ
 2026-12-04,Solar Generation,5734.12,CZ
@@ -539233,8 +539445,8 @@ Date,Metric,Price,Country
 2026-12-07,Solar Generation,9469.59,CZ
 2026-12-08,Solar Generation,4782.14,CZ
 2026-12-09,Solar Generation,3878.07,CZ
-2026-12-10,Solar Generation,0.0,CZ
-2026-12-01,Solar Capture,235.48,CZ
+2026-12-10,Solar Generation,10285.2,CZ
+2026-12-11,Solar Generation,11.39,CZ
 2026-12-02,Solar Capture,325.9,CZ
 2026-12-03,Solar Capture,663.5,CZ
 2026-12-04,Solar Capture,596.53,CZ
@@ -539243,8 +539455,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Capture,516.08,CZ
 2026-12-08,Solar Capture,300.82,CZ
 2026-12-09,Solar Capture,294.96,CZ
-2026-12-01,Wind Onshore Generation,9173.02,CZ
-2026-12-02,Wind Onshore Generation,10251.09,CZ
+2026-12-10,Solar Capture,306.67,CZ
+2026-12-11,Solar Capture,308.53,CZ
+2026-12-02,Wind Onshore Generation,7182.73,CZ
 2026-12-03,Wind Onshore Generation,3679.89,CZ
 2026-12-04,Wind Onshore Generation,754.5,CZ
 2026-12-05,Wind Onshore Generation,1338.6,CZ
@@ -539252,9 +539465,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Generation,1457.46,CZ
 2026-12-08,Wind Onshore Generation,9827.41,CZ
 2026-12-09,Wind Onshore Generation,8678.33,CZ
-2026-12-10,Wind Onshore Generation,3232.45,CZ
-2026-12-01,Wind Onshore Capture,255.3,CZ
-2026-12-02,Wind Onshore Capture,296.44,CZ
+2026-12-10,Wind Onshore Generation,18907.34,CZ
+2026-12-11,Wind Onshore Generation,6940.28,CZ
+2026-12-02,Wind Onshore Capture,331.83,CZ
 2026-12-03,Wind Onshore Capture,418.7,CZ
 2026-12-04,Wind Onshore Capture,479.15,CZ
 2026-12-05,Wind Onshore Capture,291.94,CZ
@@ -539262,8 +539475,8 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Capture,354.9,CZ
 2026-12-08,Wind Onshore Capture,280.77,CZ
 2026-12-09,Wind Onshore Capture,295.37,CZ
-2026-12-10,Wind Onshore Capture,173.91,CZ
-2026-12-01,Solar Forecast,10498.0,CZ
+2026-12-10,Wind Onshore Capture,252.56,CZ
+2026-12-11,Wind Onshore Capture,188.16,CZ
 2026-12-02,Solar Forecast,11992.0,CZ
 2026-12-03,Solar Forecast,6224.0,CZ
 2026-12-04,Solar Forecast,5674.0,CZ
@@ -539273,8 +539486,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,3205.0,CZ
 2026-12-09,Solar Forecast,3150.0,CZ
 2026-12-10,Solar Forecast,5898.0,CZ
-2026-12-11,Solar Forecast,0.0,CZ
-2026-12-01,Wind Onshore Forecast,0.0,CZ
+2026-12-11,Solar Forecast,13993.0,CZ
+2026-12-12,Solar Forecast,0.0,CZ
 2026-12-02,Wind Onshore Forecast,0.0,CZ
 2026-12-03,Wind Onshore Forecast,0.0,CZ
 2026-12-04,Wind Onshore Forecast,0.0,CZ
@@ -539284,9 +539497,109 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,13908.0,CZ
 2026-12-09,Wind Onshore Forecast,10263.0,CZ
 2026-12-10,Wind Onshore Forecast,15481.0,CZ
-2026-12-11,Wind Onshore Forecast,0.0,CZ
-2026-12-01,Baseload,238.07,FR
-2026-12-02,Baseload,251.24,FR
+2026-12-11,Wind Onshore Forecast,16933.0,CZ
+2026-12-12,Wind Onshore Forecast,0.0,CZ
+2026-12-02,Baseload,258.87,DE_LU
+2026-12-03,Baseload,558.05,DE_LU
+2026-12-04,Baseload,490.98,DE_LU
+2026-12-05,Baseload,272.44,DE_LU
+2026-12-06,Baseload,259.25,DE_LU
+2026-12-07,Baseload,352.6,DE_LU
+2026-12-08,Baseload,262.74,DE_LU
+2026-12-09,Baseload,195.83,DE_LU
+2026-12-10,Baseload,181.11,DE_LU
+2026-12-11,Baseload,176.65,DE_LU
+2026-12-02,Solar Generation,188699.68,DE_LU
+2026-12-03,Solar Generation,130106.28,DE_LU
+2026-12-04,Solar Generation,117879.74,DE_LU
+2026-12-05,Solar Generation,176345.83,DE_LU
+2026-12-06,Solar Generation,161541.82,DE_LU
+2026-12-07,Solar Generation,132962.3,DE_LU
+2026-12-08,Solar Generation,115492.62,DE_LU
+2026-12-09,Solar Generation,36907.74,DE_LU
+2026-12-10,Solar Generation,58381.46,DE_LU
+2026-12-11,Solar Generation,0.01,DE_LU
+2026-12-02,Solar Capture,226.57,DE_LU
+2026-12-03,Solar Capture,686.55,DE_LU
+2026-12-04,Solar Capture,611.34,DE_LU
+2026-12-05,Solar Capture,262.86,DE_LU
+2026-12-06,Solar Capture,245.88,DE_LU
+2026-12-07,Solar Capture,399.63,DE_LU
+2026-12-08,Solar Capture,303.41,DE_LU
+2026-12-09,Solar Capture,206.67,DE_LU
+2026-12-10,Solar Capture,196.02,DE_LU
+2026-12-11,Solar Capture,128.66,DE_LU
+2026-12-02,Wind Onshore Generation,1119490.58,DE_LU
+2026-12-03,Wind Onshore Generation,265750.42,DE_LU
+2026-12-04,Wind Onshore Generation,150506.07,DE_LU
+2026-12-05,Wind Onshore Generation,100249.45,DE_LU
+2026-12-06,Wind Onshore Generation,74362.3,DE_LU
+2026-12-07,Wind Onshore Generation,496949.92,DE_LU
+2026-12-08,Wind Onshore Generation,1478591.05,DE_LU
+2026-12-09,Wind Onshore Generation,2334527.95,DE_LU
+2026-12-10,Wind Onshore Generation,2810311.32,DE_LU
+2026-12-11,Wind Onshore Generation,805456.43,DE_LU
+2026-12-02,Wind Onshore Capture,259.4,DE_LU
+2026-12-03,Wind Onshore Capture,406.56,DE_LU
+2026-12-04,Wind Onshore Capture,474.82,DE_LU
+2026-12-05,Wind Onshore Capture,270.17,DE_LU
+2026-12-06,Wind Onshore Capture,258.7,DE_LU
+2026-12-07,Wind Onshore Capture,310.11,DE_LU
+2026-12-08,Wind Onshore Capture,252.7,DE_LU
+2026-12-09,Wind Onshore Capture,197.58,DE_LU
+2026-12-10,Wind Onshore Capture,179.53,DE_LU
+2026-12-11,Wind Onshore Capture,130.52,DE_LU
+2026-12-02,Wind Offshore Generation,356633.15,DE_LU
+2026-12-03,Wind Offshore Generation,84081.53,DE_LU
+2026-12-04,Wind Offshore Generation,61804.64,DE_LU
+2026-12-05,Wind Offshore Generation,29038.91,DE_LU
+2026-12-06,Wind Offshore Generation,107657.29,DE_LU
+2026-12-07,Wind Offshore Generation,315210.38,DE_LU
+2026-12-08,Wind Offshore Generation,379106.34,DE_LU
+2026-12-09,Wind Offshore Generation,571994.17,DE_LU
+2026-12-10,Wind Offshore Generation,550178.38,DE_LU
+2026-12-11,Wind Offshore Generation,183108.52,DE_LU
+2026-12-02,Wind Offshore Capture,253.91,DE_LU
+2026-12-03,Wind Offshore Capture,418.45,DE_LU
+2026-12-04,Wind Offshore Capture,510.5,DE_LU
+2026-12-05,Wind Offshore Capture,265.32,DE_LU
+2026-12-06,Wind Offshore Capture,250.31,DE_LU
+2026-12-07,Wind Offshore Capture,339.93,DE_LU
+2026-12-08,Wind Offshore Capture,238.93,DE_LU
+2026-12-09,Wind Offshore Capture,196.07,DE_LU
+2026-12-10,Wind Offshore Capture,178.25,DE_LU
+2026-12-11,Wind Offshore Capture,132.6,DE_LU
+2026-12-02,Solar Forecast,197883.21,DE_LU
+2026-12-03,Solar Forecast,140712.93,DE_LU
+2026-12-04,Solar Forecast,137767.81,DE_LU
+2026-12-05,Solar Forecast,178941.88,DE_LU
+2026-12-06,Solar Forecast,234543.84,DE_LU
+2026-12-07,Solar Forecast,176885.92,DE_LU
+2026-12-08,Solar Forecast,103979.23,DE_LU
+2026-12-09,Solar Forecast,42008.46,DE_LU
+2026-12-10,Solar Forecast,43042.09,DE_LU
+2026-12-11,Solar Forecast,0.0,DE_LU
+2026-12-02,Wind Onshore Forecast,1219538.68,DE_LU
+2026-12-03,Wind Onshore Forecast,339555.75,DE_LU
+2026-12-04,Wind Onshore Forecast,219790.04,DE_LU
+2026-12-05,Wind Onshore Forecast,181343.63,DE_LU
+2026-12-06,Wind Onshore Forecast,159584.76,DE_LU
+2026-12-07,Wind Onshore Forecast,558018.9,DE_LU
+2026-12-08,Wind Onshore Forecast,1675960.46,DE_LU
+2026-12-09,Wind Onshore Forecast,2646873.17,DE_LU
+2026-12-10,Wind Onshore Forecast,2809596.45,DE_LU
+2026-12-11,Wind Onshore Forecast,0.0,DE_LU
+2026-12-02,Wind Offshore Forecast,355892.9,DE_LU
+2026-12-03,Wind Offshore Forecast,100296.01,DE_LU
+2026-12-04,Wind Offshore Forecast,52032.15,DE_LU
+2026-12-05,Wind Offshore Forecast,38035.21,DE_LU
+2026-12-06,Wind Offshore Forecast,92715.17,DE_LU
+2026-12-07,Wind Offshore Forecast,280593.59,DE_LU
+2026-12-08,Wind Offshore Forecast,382877.65,DE_LU
+2026-12-09,Wind Offshore Forecast,562496.87,DE_LU
+2026-12-10,Wind Offshore Forecast,477360.9,DE_LU
+2026-12-11,Wind Offshore Forecast,508039.03,DE_LU
+2026-12-02,Baseload,271.81,FR
 2026-12-03,Baseload,368.28,FR
 2026-12-04,Baseload,396.55,FR
 2026-12-05,Baseload,262.55,FR
@@ -539295,7 +539608,7 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,280.25,FR
 2026-12-09,Baseload,214.24,FR
 2026-12-10,Baseload,184.36,FR
-2026-12-01,Solar Generation,127678.31,FR
+2026-12-11,Baseload,182.27,FR
 2026-12-02,Solar Generation,195748.05,FR
 2026-12-03,Solar Generation,173802.16,FR
 2026-12-04,Solar Generation,190054.43,FR
@@ -539304,8 +539617,8 @@ Date,Metric,Price,Country
 2026-12-07,Solar Generation,134777.27,FR
 2026-12-08,Solar Generation,114284.36,FR
 2026-12-09,Solar Generation,110318.21,FR
-2026-12-10,Solar Generation,0.0,FR
-2026-12-01,Solar Capture,233.09,FR
+2026-12-10,Solar Generation,113179.59,FR
+2026-12-11,Solar Generation,0.0,FR
 2026-12-02,Solar Capture,243.91,FR
 2026-12-03,Solar Capture,349.37,FR
 2026-12-04,Solar Capture,392.74,FR
@@ -539314,8 +539627,8 @@ Date,Metric,Price,Country
 2026-12-07,Solar Capture,343.18,FR
 2026-12-08,Solar Capture,307.85,FR
 2026-12-09,Solar Capture,224.59,FR
-2026-12-01,Wind Onshore Generation,413625.93,FR
-2026-12-02,Wind Onshore Generation,363781.44,FR
+2026-12-10,Solar Capture,188.06,FR
+2026-12-02,Wind Onshore Generation,232299.69,FR
 2026-12-03,Wind Onshore Generation,169682.78,FR
 2026-12-04,Wind Onshore Generation,118592.15,FR
 2026-12-05,Wind Onshore Generation,131816.54,FR
@@ -539323,9 +539636,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Generation,98081.88,FR
 2026-12-08,Wind Onshore Generation,141643.21,FR
 2026-12-09,Wind Onshore Generation,618971.74,FR
-2026-12-10,Wind Onshore Generation,105137.47,FR
-2026-12-01,Wind Onshore Capture,239.05,FR
-2026-12-02,Wind Onshore Capture,243.71,FR
+2026-12-10,Wind Onshore Generation,1206469.22,FR
+2026-12-11,Wind Onshore Generation,259864.5,FR
+2026-12-02,Wind Onshore Capture,270.45,FR
 2026-12-03,Wind Onshore Capture,353.9,FR
 2026-12-04,Wind Onshore Capture,387.29,FR
 2026-12-05,Wind Onshore Capture,268.21,FR
@@ -539333,9 +539646,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Capture,314.92,FR
 2026-12-08,Wind Onshore Capture,285.38,FR
 2026-12-09,Wind Onshore Capture,217.73,FR
-2026-12-10,Wind Onshore Capture,170.97,FR
-2026-12-01,Wind Offshore Generation,127181.71,FR
-2026-12-02,Wind Offshore Generation,107995.75,FR
+2026-12-10,Wind Onshore Capture,186.63,FR
+2026-12-11,Wind Onshore Capture,141.87,FR
+2026-12-02,Wind Offshore Generation,74696.7,FR
 2026-12-03,Wind Offshore Generation,19467.58,FR
 2026-12-04,Wind Offshore Generation,9991.19,FR
 2026-12-05,Wind Offshore Generation,16206.03,FR
@@ -539343,9 +539656,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Offshore Generation,6589.12,FR
 2026-12-08,Wind Offshore Generation,27318.71,FR
 2026-12-09,Wind Offshore Generation,133655.41,FR
-2026-12-10,Wind Offshore Generation,22772.31,FR
-2026-12-01,Wind Offshore Capture,237.99,FR
-2026-12-02,Wind Offshore Capture,247.24,FR
+2026-12-10,Wind Offshore Generation,180942.8,FR
+2026-12-11,Wind Offshore Generation,49663.48,FR
+2026-12-02,Wind Offshore Capture,270.08,FR
 2026-12-03,Wind Offshore Capture,287.21,FR
 2026-12-04,Wind Offshore Capture,433.76,FR
 2026-12-05,Wind Offshore Capture,279.64,FR
@@ -539353,8 +539666,8 @@ Date,Metric,Price,Country
 2026-12-07,Wind Offshore Capture,286.17,FR
 2026-12-08,Wind Offshore Capture,287.86,FR
 2026-12-09,Wind Offshore Capture,216.6,FR
-2026-12-10,Wind Offshore Capture,171.26,FR
-2026-12-01,Solar Forecast,116528.4,FR
+2026-12-10,Wind Offshore Capture,184.72,FR
+2026-12-11,Wind Offshore Capture,142.1,FR
 2026-12-02,Solar Forecast,174823.96,FR
 2026-12-03,Solar Forecast,155554.25,FR
 2026-12-04,Solar Forecast,178843.01,FR
@@ -539364,8 +539677,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,152996.69,FR
 2026-12-09,Solar Forecast,100896.73,FR
 2026-12-10,Solar Forecast,103922.16,FR
-2026-12-01,Wind Onshore Forecast,419177.32,FR
-2026-12-02,Wind Onshore Forecast,370185.5,FR
+2026-12-11,Solar Forecast,137017.26,FR
+2026-12-02,Wind Onshore Forecast,232970.74,FR
 2026-12-03,Wind Onshore Forecast,185704.77,FR
 2026-12-04,Wind Onshore Forecast,119547.96,FR
 2026-12-05,Wind Onshore Forecast,140994.21,FR
@@ -539374,8 +539687,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,161210.94,FR
 2026-12-09,Wind Onshore Forecast,739614.64,FR
 2026-12-10,Wind Onshore Forecast,1188297.87,FR
-2026-12-01,Wind Offshore Forecast,91115.15,FR
-2026-12-02,Wind Offshore Forecast,79688.35,FR
+2026-12-11,Wind Onshore Forecast,570083.76,FR
+2026-12-02,Wind Offshore Forecast,56494.33,FR
 2026-12-03,Wind Offshore Forecast,34378.03,FR
 2026-12-04,Wind Offshore Forecast,16841.77,FR
 2026-12-05,Wind Offshore Forecast,15504.91,FR
@@ -539384,105 +539697,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Offshore Forecast,21501.37,FR
 2026-12-09,Wind Offshore Forecast,82947.62,FR
 2026-12-10,Wind Offshore Forecast,135164.08,FR
-2026-12-01,Baseload,224.71,DE_LU
-2026-12-02,Baseload,237.84,DE_LU
-2026-12-03,Baseload,558.05,DE_LU
-2026-12-04,Baseload,490.98,DE_LU
-2026-12-05,Baseload,272.44,DE_LU
-2026-12-06,Baseload,259.25,DE_LU
-2026-12-07,Baseload,352.6,DE_LU
-2026-12-08,Baseload,262.74,DE_LU
-2026-12-09,Baseload,195.83,DE_LU
-2026-12-10,Baseload,181.11,DE_LU
-2026-12-01,Solar Generation,228539.31,DE_LU
-2026-12-02,Solar Generation,188700.33,DE_LU
-2026-12-03,Solar Generation,130106.35,DE_LU
-2026-12-04,Solar Generation,117879.74,DE_LU
-2026-12-05,Solar Generation,176345.83,DE_LU
-2026-12-06,Solar Generation,161541.82,DE_LU
-2026-12-07,Solar Generation,132962.3,DE_LU
-2026-12-08,Solar Generation,115492.62,DE_LU
-2026-12-09,Solar Generation,36489.78,DE_LU
-2026-12-10,Solar Generation,0.01,DE_LU
-2026-12-01,Solar Capture,220.79,DE_LU
-2026-12-02,Solar Capture,226.57,DE_LU
-2026-12-03,Solar Capture,686.55,DE_LU
-2026-12-04,Solar Capture,611.34,DE_LU
-2026-12-05,Solar Capture,262.86,DE_LU
-2026-12-06,Solar Capture,245.88,DE_LU
-2026-12-07,Solar Capture,399.63,DE_LU
-2026-12-08,Solar Capture,303.41,DE_LU
-2026-12-09,Solar Capture,206.78,DE_LU
-2026-12-10,Solar Capture,158.14,DE_LU
-2026-12-01,Wind Onshore Generation,1314562.4,DE_LU
-2026-12-02,Wind Onshore Generation,1634977.48,DE_LU
-2026-12-03,Wind Onshore Generation,265750.11,DE_LU
-2026-12-04,Wind Onshore Generation,150506.07,DE_LU
-2026-12-05,Wind Onshore Generation,100249.45,DE_LU
-2026-12-06,Wind Onshore Generation,74362.3,DE_LU
-2026-12-07,Wind Onshore Generation,496949.92,DE_LU
-2026-12-08,Wind Onshore Generation,1478591.05,DE_LU
-2026-12-09,Wind Onshore Generation,2335010.74,DE_LU
-2026-12-10,Wind Onshore Generation,439712.65,DE_LU
-2026-12-01,Wind Onshore Capture,223.91,DE_LU
-2026-12-02,Wind Onshore Capture,234.78,DE_LU
-2026-12-03,Wind Onshore Capture,406.56,DE_LU
-2026-12-04,Wind Onshore Capture,474.82,DE_LU
-2026-12-05,Wind Onshore Capture,270.17,DE_LU
-2026-12-06,Wind Onshore Capture,258.7,DE_LU
-2026-12-07,Wind Onshore Capture,310.11,DE_LU
-2026-12-08,Wind Onshore Capture,252.7,DE_LU
-2026-12-09,Wind Onshore Capture,197.58,DE_LU
-2026-12-10,Wind Onshore Capture,165.2,DE_LU
-2026-12-01,Wind Offshore Generation,412119.5,DE_LU
-2026-12-02,Wind Offshore Generation,510300.0,DE_LU
-2026-12-03,Wind Offshore Generation,84081.53,DE_LU
-2026-12-04,Wind Offshore Generation,61804.64,DE_LU
-2026-12-05,Wind Offshore Generation,29038.91,DE_LU
-2026-12-06,Wind Offshore Generation,107657.29,DE_LU
-2026-12-07,Wind Offshore Generation,315210.38,DE_LU
-2026-12-08,Wind Offshore Generation,379106.34,DE_LU
-2026-12-09,Wind Offshore Generation,571994.17,DE_LU
-2026-12-10,Wind Offshore Generation,128784.55,DE_LU
-2026-12-01,Wind Offshore Capture,225.11,DE_LU
-2026-12-02,Wind Offshore Capture,232.0,DE_LU
-2026-12-03,Wind Offshore Capture,418.45,DE_LU
-2026-12-04,Wind Offshore Capture,510.5,DE_LU
-2026-12-05,Wind Offshore Capture,265.32,DE_LU
-2026-12-06,Wind Offshore Capture,250.31,DE_LU
-2026-12-07,Wind Offshore Capture,339.93,DE_LU
-2026-12-08,Wind Offshore Capture,238.93,DE_LU
-2026-12-09,Wind Offshore Capture,196.07,DE_LU
-2026-12-10,Wind Offshore Capture,161.18,DE_LU
-2026-12-01,Solar Forecast,220963.89,DE_LU
-2026-12-02,Solar Forecast,197883.21,DE_LU
-2026-12-03,Solar Forecast,140712.93,DE_LU
-2026-12-04,Solar Forecast,137767.81,DE_LU
-2026-12-05,Solar Forecast,178941.88,DE_LU
-2026-12-06,Solar Forecast,234543.84,DE_LU
-2026-12-07,Solar Forecast,176885.92,DE_LU
-2026-12-08,Solar Forecast,103979.23,DE_LU
-2026-12-09,Solar Forecast,42008.46,DE_LU
-2026-12-01,Wind Onshore Forecast,1366293.28,DE_LU
-2026-12-02,Wind Onshore Forecast,1785760.58,DE_LU
-2026-12-03,Wind Onshore Forecast,339555.75,DE_LU
-2026-12-04,Wind Onshore Forecast,219790.04,DE_LU
-2026-12-05,Wind Onshore Forecast,181343.63,DE_LU
-2026-12-06,Wind Onshore Forecast,159584.76,DE_LU
-2026-12-07,Wind Onshore Forecast,558018.9,DE_LU
-2026-12-08,Wind Onshore Forecast,1675960.46,DE_LU
-2026-12-09,Wind Onshore Forecast,2646873.17,DE_LU
-2026-12-01,Wind Offshore Forecast,578291.93,DE_LU
-2026-12-02,Wind Offshore Forecast,531863.5,DE_LU
-2026-12-03,Wind Offshore Forecast,100296.01,DE_LU
-2026-12-04,Wind Offshore Forecast,52032.15,DE_LU
-2026-12-05,Wind Offshore Forecast,38035.21,DE_LU
-2026-12-06,Wind Offshore Forecast,92715.17,DE_LU
-2026-12-07,Wind Offshore Forecast,280593.59,DE_LU
-2026-12-08,Wind Offshore Forecast,382877.65,DE_LU
-2026-12-09,Wind Offshore Forecast,562496.87,DE_LU
-2026-12-01,Baseload,253.92,IE_SEM
-2026-12-02,Baseload,303.38,IE_SEM
+2026-12-11,Wind Offshore Forecast,75524.76,FR
+2026-12-02,Baseload,334.7,IE_SEM
 2026-12-03,Baseload,417.12,IE_SEM
 2026-12-04,Baseload,329.58,IE_SEM
 2026-12-05,Baseload,241.77,IE_SEM
@@ -539490,8 +539706,8 @@ Date,Metric,Price,Country
 2026-12-07,Baseload,298.6,IE_SEM
 2026-12-08,Baseload,239.81,IE_SEM
 2026-12-09,Baseload,201.17,IE_SEM
-2026-12-10,Baseload,188.87,IE_SEM
-2026-12-01,Solar Generation,0.0,IE_SEM
+2026-12-10,Baseload,188.78,IE_SEM
+2026-12-11,Baseload,272.9,IE_SEM
 2026-12-02,Solar Generation,0.0,IE_SEM
 2026-12-03,Solar Generation,0.0,IE_SEM
 2026-12-04,Solar Generation,0.0,IE_SEM
@@ -539501,8 +539717,7 @@ Date,Metric,Price,Country
 2026-12-08,Solar Generation,0.0,IE_SEM
 2026-12-09,Solar Generation,0.0,IE_SEM
 2026-12-10,Solar Generation,0.0,IE_SEM
-2026-12-01,Wind Onshore Generation,44624.24,IE_SEM
-2026-12-02,Wind Onshore Generation,7234.88,IE_SEM
+2026-12-02,Wind Onshore Generation,3884.32,IE_SEM
 2026-12-03,Wind Onshore Generation,19665.37,IE_SEM
 2026-12-04,Wind Onshore Generation,30601.51,IE_SEM
 2026-12-05,Wind Onshore Generation,34641.36,IE_SEM
@@ -539511,8 +539726,7 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Generation,37433.23,IE_SEM
 2026-12-09,Wind Onshore Generation,32635.26,IE_SEM
 2026-12-10,Wind Onshore Generation,0.0,IE_SEM
-2026-12-01,Wind Onshore Capture,238.06,IE_SEM
-2026-12-02,Wind Onshore Capture,260.23,IE_SEM
+2026-12-02,Wind Onshore Capture,302.94,IE_SEM
 2026-12-03,Wind Onshore Capture,433.05,IE_SEM
 2026-12-04,Wind Onshore Capture,332.36,IE_SEM
 2026-12-05,Wind Onshore Capture,243.82,IE_SEM
@@ -539520,8 +539734,7 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Capture,285.53,IE_SEM
 2026-12-08,Wind Onshore Capture,231.31,IE_SEM
 2026-12-09,Wind Onshore Capture,197.08,IE_SEM
-2026-12-01,Wind Onshore Forecast,32586.46,IE_SEM
-2026-12-02,Wind Onshore Forecast,11908.44,IE_SEM
+2026-12-02,Wind Onshore Forecast,8160.81,IE_SEM
 2026-12-03,Wind Onshore Forecast,32225.34,IE_SEM
 2026-12-04,Wind Onshore Forecast,0.0,IE_SEM
 2026-12-05,Wind Onshore Forecast,32796.82,IE_SEM
@@ -539530,8 +539743,7 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,47971.91,IE_SEM
 2026-12-09,Wind Onshore Forecast,0.0,IE_SEM
 2026-12-10,Wind Onshore Forecast,74508.89,IE_SEM
-2026-12-01,Baseload,207.36,NL
-2026-12-02,Baseload,230.33,NL
+2026-12-02,Baseload,249.73,NL
 2026-12-03,Baseload,532.2,NL
 2026-12-04,Baseload,475.98,NL
 2026-12-05,Baseload,267.51,NL
@@ -539540,8 +539752,8 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,253.61,NL
 2026-12-09,Baseload,187.28,NL
 2026-12-10,Baseload,178.25,NL
-2026-12-01,Solar Generation,1215.18,NL
-2026-12-02,Solar Generation,506.21,NL
+2026-12-11,Baseload,179.49,NL
+2026-12-02,Solar Generation,502.93,NL
 2026-12-03,Solar Generation,495.83,NL
 2026-12-04,Solar Generation,322.69,NL
 2026-12-05,Solar Generation,270.94,NL
@@ -539549,9 +539761,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Generation,900.91,NL
 2026-12-08,Solar Generation,192.09,NL
 2026-12-09,Solar Generation,506.77,NL
-2026-12-10,Solar Generation,2.16,NL
-2026-12-01,Solar Capture,203.67,NL
-2026-12-02,Solar Capture,217.84,NL
+2026-12-10,Solar Generation,246.59,NL
+2026-12-11,Solar Generation,3.26,NL
+2026-12-02,Solar Capture,218.1,NL
 2026-12-03,Solar Capture,638.01,NL
 2026-12-04,Solar Capture,590.81,NL
 2026-12-05,Solar Capture,259.63,NL
@@ -539559,9 +539771,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Capture,389.03,NL
 2026-12-08,Solar Capture,301.28,NL
 2026-12-09,Solar Capture,194.17,NL
-2026-12-10,Solar Capture,162.75,NL
-2026-12-01,Wind Onshore Generation,75427.84,NL
-2026-12-02,Wind Onshore Generation,69493.36,NL
+2026-12-10,Solar Capture,180.74,NL
+2026-12-11,Solar Capture,144.63,NL
+2026-12-02,Wind Onshore Generation,44050.95,NL
 2026-12-03,Wind Onshore Generation,18711.42,NL
 2026-12-04,Wind Onshore Generation,5116.46,NL
 2026-12-05,Wind Onshore Generation,2266.99,NL
@@ -539569,9 +539781,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Generation,10836.69,NL
 2026-12-08,Wind Onshore Generation,53783.63,NL
 2026-12-09,Wind Onshore Generation,84480.5,NL
-2026-12-10,Wind Onshore Generation,8910.87,NL
-2026-12-01,Wind Onshore Capture,208.39,NL
-2026-12-02,Wind Onshore Capture,218.33,NL
+2026-12-10,Wind Onshore Generation,84883.91,NL
+2026-12-11,Wind Onshore Generation,19055.6,NL
+2026-12-02,Wind Onshore Capture,241.65,NL
 2026-12-03,Wind Onshore Capture,555.19,NL
 2026-12-04,Wind Onshore Capture,453.67,NL
 2026-12-05,Wind Onshore Capture,271.74,NL
@@ -539579,9 +539791,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Capture,302.56,NL
 2026-12-08,Wind Onshore Capture,261.51,NL
 2026-12-09,Wind Onshore Capture,187.48,NL
-2026-12-10,Wind Onshore Capture,162.84,NL
-2026-12-01,Wind Offshore Generation,347643.76,NL
-2026-12-02,Wind Offshore Generation,337927.74,NL
+2026-12-10,Wind Onshore Capture,181.78,NL
+2026-12-11,Wind Onshore Capture,144.74,NL
+2026-12-02,Wind Offshore Generation,225096.12,NL
 2026-12-03,Wind Offshore Generation,63608.81,NL
 2026-12-04,Wind Offshore Generation,29499.86,NL
 2026-12-05,Wind Offshore Generation,6381.13,NL
@@ -539589,9 +539801,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Offshore Generation,36762.69,NL
 2026-12-08,Wind Offshore Generation,106783.21,NL
 2026-12-09,Wind Offshore Generation,334004.69,NL
-2026-12-10,Wind Offshore Generation,42146.87,NL
-2026-12-01,Wind Offshore Capture,207.22,NL
-2026-12-02,Wind Offshore Capture,220.63,NL
+2026-12-10,Wind Offshore Generation,369736.91,NL
+2026-12-11,Wind Offshore Generation,103801.85,NL
+2026-12-02,Wind Offshore Capture,241.99,NL
 2026-12-03,Wind Offshore Capture,508.6,NL
 2026-12-04,Wind Offshore Capture,474.65,NL
 2026-12-05,Wind Offshore Capture,265.01,NL
@@ -539599,8 +539811,8 @@ Date,Metric,Price,Country
 2026-12-07,Wind Offshore Capture,310.65,NL
 2026-12-08,Wind Offshore Capture,236.7,NL
 2026-12-09,Wind Offshore Capture,185.97,NL
-2026-12-10,Wind Offshore Capture,162.4,NL
-2026-12-01,Solar Forecast,25791.0,NL
+2026-12-10,Wind Offshore Capture,180.32,NL
+2026-12-11,Wind Offshore Capture,144.74,NL
 2026-12-02,Solar Forecast,8932.0,NL
 2026-12-03,Solar Forecast,8697.0,NL
 2026-12-04,Solar Forecast,17941.0,NL
@@ -539610,8 +539822,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,13290.0,NL
 2026-12-09,Solar Forecast,15045.0,NL
 2026-12-10,Solar Forecast,9199.0,NL
-2026-12-01,Wind Onshore Forecast,211682.0,NL
-2026-12-02,Wind Onshore Forecast,212875.0,NL
+2026-12-11,Solar Forecast,32242.0,NL
+2026-12-02,Wind Onshore Forecast,133107.0,NL
 2026-12-03,Wind Onshore Forecast,42340.0,NL
 2026-12-04,Wind Onshore Forecast,19020.0,NL
 2026-12-05,Wind Onshore Forecast,4032.0,NL
@@ -539620,8 +539832,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,116469.0,NL
 2026-12-09,Wind Onshore Forecast,249315.0,NL
 2026-12-10,Wind Onshore Forecast,273617.0,NL
-2026-12-01,Wind Offshore Forecast,95297.0,NL
-2026-12-02,Wind Offshore Forecast,96905.0,NL
+2026-12-11,Wind Onshore Forecast,258129.0,NL
+2026-12-02,Wind Offshore Forecast,63326.0,NL
 2026-12-03,Wind Offshore Forecast,21688.0,NL
 2026-12-04,Wind Offshore Forecast,11284.0,NL
 2026-12-05,Wind Offshore Forecast,1658.0,NL
@@ -539630,177 +539842,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Offshore Forecast,42965.0,NL
 2026-12-09,Wind Offshore Forecast,107650.0,NL
 2026-12-10,Wind Offshore Forecast,113936.0,NL
-2026-12-01,Baseload,257.77,PL
-2026-12-02,Baseload,262.76,PL
-2026-12-03,Baseload,535.11,PL
-2026-12-04,Baseload,461.91,PL
-2026-12-05,Baseload,301.01,PL
-2026-12-06,Baseload,244.27,PL
-2026-12-07,Baseload,424.08,PL
-2026-12-08,Baseload,130.71,PL
-2026-12-09,Baseload,318.42,PL
-2026-12-10,Baseload,238.26,PL
-2026-12-01,Solar Generation,122241.44,PL
-2026-12-02,Solar Generation,136421.52,PL
-2026-12-03,Solar Generation,45227.17,PL
-2026-12-04,Solar Generation,26029.8,PL
-2026-12-05,Solar Generation,24768.98,PL
-2026-12-06,Solar Generation,30960.74,PL
-2026-12-07,Solar Generation,34732.42,PL
-2026-12-08,Solar Generation,57814.63,PL
-2026-12-09,Solar Generation,49858.03,PL
-2026-12-10,Solar Generation,0.0,PL
-2026-12-01,Solar Capture,210.71,PL
-2026-12-02,Solar Capture,169.08,PL
-2026-12-03,Solar Capture,668.47,PL
-2026-12-04,Solar Capture,601.48,PL
-2026-12-05,Solar Capture,350.05,PL
-2026-12-06,Solar Capture,255.32,PL
-2026-12-07,Solar Capture,676.29,PL
-2026-12-08,Solar Capture,117.3,PL
-2026-12-09,Solar Capture,317.44,PL
-2026-12-01,Wind Onshore Generation,258196.31,PL
-2026-12-02,Wind Onshore Generation,337735.64,PL
-2026-12-03,Wind Onshore Generation,202107.12,PL
-2026-12-04,Wind Onshore Generation,106916.4,PL
-2026-12-05,Wind Onshore Generation,43368.94,PL
-2026-12-06,Wind Onshore Generation,29722.42,PL
-2026-12-07,Wind Onshore Generation,158245.7,PL
-2026-12-08,Wind Onshore Generation,693543.36,PL
-2026-12-09,Wind Onshore Generation,248485.88,PL
-2026-12-10,Wind Onshore Generation,27824.58,PL
-2026-12-01,Wind Onshore Capture,263.22,PL
-2026-12-02,Wind Onshore Capture,269.94,PL
-2026-12-03,Wind Onshore Capture,476.28,PL
-2026-12-04,Wind Onshore Capture,453.55,PL
-2026-12-05,Wind Onshore Capture,289.31,PL
-2026-12-06,Wind Onshore Capture,243.47,PL
-2026-12-07,Wind Onshore Capture,361.04,PL
-2026-12-08,Wind Onshore Capture,130.84,PL
-2026-12-09,Wind Onshore Capture,244.14,PL
-2026-12-10,Wind Onshore Capture,178.43,PL
-2026-12-01,Wind Offshore Generation,26331.4,PL
-2026-12-02,Wind Offshore Generation,56568.4,PL
-2026-12-03,Wind Offshore Generation,36947.4,PL
-2026-12-04,Wind Offshore Generation,23696.8,PL
-2026-12-05,Wind Offshore Generation,21869.0,PL
-2026-12-06,Wind Offshore Generation,27801.4,PL
-2026-12-07,Wind Offshore Generation,40465.4,PL
-2026-12-08,Wind Offshore Generation,64401.2,PL
-2026-12-09,Wind Offshore Generation,12297.6,PL
-2026-12-10,Wind Offshore Generation,5476.8,PL
-2026-12-01,Wind Offshore Capture,256.43,PL
-2026-12-02,Wind Offshore Capture,260.68,PL
-2026-12-03,Wind Offshore Capture,458.47,PL
-2026-12-04,Wind Offshore Capture,400.95,PL
-2026-12-05,Wind Offshore Capture,298.83,PL
-2026-12-06,Wind Offshore Capture,212.75,PL
-2026-12-07,Wind Offshore Capture,460.91,PL
-2026-12-08,Wind Offshore Capture,129.77,PL
-2026-12-09,Wind Offshore Capture,190.99,PL
-2026-12-10,Wind Offshore Capture,179.05,PL
-2026-12-01,Solar Forecast,127762.43,PL
-2026-12-02,Solar Forecast,147208.16,PL
-2026-12-03,Solar Forecast,48452.59,PL
-2026-12-04,Solar Forecast,37369.63,PL
-2026-12-05,Solar Forecast,28417.24,PL
-2026-12-06,Solar Forecast,32400.8,PL
-2026-12-07,Solar Forecast,25911.85,PL
-2026-12-08,Solar Forecast,41011.62,PL
-2026-12-09,Solar Forecast,50076.21,PL
-2026-12-10,Solar Forecast,23681.12,PL
-2026-12-01,Wind Onshore Forecast,233258.29,PL
-2026-12-02,Wind Onshore Forecast,319163.14,PL
-2026-12-03,Wind Onshore Forecast,239789.0,PL
-2026-12-04,Wind Onshore Forecast,112931.55,PL
-2026-12-05,Wind Onshore Forecast,45638.31,PL
-2026-12-06,Wind Onshore Forecast,50928.74,PL
-2026-12-07,Wind Onshore Forecast,215639.57,PL
-2026-12-08,Wind Onshore Forecast,708917.26,PL
-2026-12-09,Wind Onshore Forecast,268720.9,PL
-2026-12-10,Wind Onshore Forecast,361247.49,PL
-2026-12-01,Wind Offshore Forecast,39012.58,PL
-2026-12-02,Wind Offshore Forecast,55374.0,PL
-2026-12-03,Wind Offshore Forecast,40952.35,PL
-2026-12-04,Wind Offshore Forecast,26495.44,PL
-2026-12-05,Wind Offshore Forecast,26209.54,PL
-2026-12-06,Wind Offshore Forecast,39220.61,PL
-2026-12-07,Wind Offshore Forecast,43002.13,PL
-2026-12-08,Wind Offshore Forecast,67940.34,PL
-2026-12-09,Wind Offshore Forecast,20592.44,PL
-2026-12-10,Wind Offshore Forecast,49530.18,PL
-2026-12-01,Baseload,128.63,EE
-2026-12-02,Baseload,158.4,EE
-2026-12-03,Baseload,119.35,EE
-2026-12-04,Baseload,197.77,EE
-2026-12-05,Baseload,187.04,EE
-2026-12-06,Baseload,144.04,EE
-2026-12-07,Baseload,136.06,EE
-2026-12-08,Baseload,157.7,EE
-2026-12-09,Baseload,216.72,EE
-2026-12-10,Baseload,171.04,EE
-2026-12-11,Baseload,77.6,EE
-2026-12-01,Solar Generation,2425.56,EE
-2026-12-02,Solar Generation,3113.4,EE
-2026-12-03,Solar Generation,4196.98,EE
-2026-12-04,Solar Generation,4932.09,EE
-2026-12-05,Solar Generation,4274.32,EE
-2026-12-06,Solar Generation,3976.63,EE
-2026-12-07,Solar Generation,3912.18,EE
-2026-12-08,Solar Generation,4808.71,EE
-2026-12-09,Solar Generation,1014.5,EE
-2026-12-10,Solar Generation,0.0,EE
-2026-12-01,Solar Capture,132.96,EE
-2026-12-02,Solar Capture,185.84,EE
-2026-12-03,Solar Capture,118.26,EE
-2026-12-04,Solar Capture,210.03,EE
-2026-12-05,Solar Capture,202.09,EE
-2026-12-06,Solar Capture,151.17,EE
-2026-12-07,Solar Capture,159.63,EE
-2026-12-08,Solar Capture,187.76,EE
-2026-12-09,Solar Capture,255.68,EE
-2026-12-01,Wind Onshore Generation,27254.6,EE
-2026-12-02,Wind Onshore Generation,38487.9,EE
-2026-12-03,Wind Onshore Generation,36046.6,EE
-2026-12-04,Wind Onshore Generation,16287.6,EE
-2026-12-05,Wind Onshore Generation,9689.3,EE
-2026-12-06,Wind Onshore Generation,31396.6,EE
-2026-12-07,Wind Onshore Generation,34644.0,EE
-2026-12-08,Wind Onshore Generation,24812.6,EE
-2026-12-09,Wind Onshore Generation,13308.4,EE
-2026-12-10,Wind Onshore Generation,1504.1,EE
-2026-12-01,Wind Onshore Capture,128.85,EE
-2026-12-02,Wind Onshore Capture,159.58,EE
-2026-12-03,Wind Onshore Capture,120.02,EE
-2026-12-04,Wind Onshore Capture,176.16,EE
-2026-12-05,Wind Onshore Capture,174.43,EE
-2026-12-06,Wind Onshore Capture,143.88,EE
-2026-12-07,Wind Onshore Capture,133.51,EE
-2026-12-08,Wind Onshore Capture,155.69,EE
-2026-12-09,Wind Onshore Capture,164.62,EE
-2026-12-10,Wind Onshore Capture,171.41,EE
-2026-12-01,Solar Forecast,224.95,EE
-2026-12-02,Solar Forecast,739.38,EE
-2026-12-03,Solar Forecast,423.75,EE
-2026-12-04,Solar Forecast,709.7,EE
-2026-12-05,Solar Forecast,341.6,EE
-2026-12-06,Solar Forecast,413.1,EE
-2026-12-07,Solar Forecast,1067.47,EE
-2026-12-08,Solar Forecast,1104.32,EE
-2026-12-09,Solar Forecast,0.0,EE
-2026-12-10,Solar Forecast,198.75,EE
-2026-12-01,Wind Onshore Forecast,6563.55,EE
-2026-12-02,Wind Onshore Forecast,8366.85,EE
-2026-12-03,Wind Onshore Forecast,8826.0,EE
-2026-12-04,Wind Onshore Forecast,3921.9,EE
-2026-12-05,Wind Onshore Forecast,2603.2,EE
-2026-12-06,Wind Onshore Forecast,7687.35,EE
-2026-12-07,Wind Onshore Forecast,8337.8,EE
-2026-12-08,Wind Onshore Forecast,7022.65,EE
-2026-12-09,Wind Onshore Forecast,0.0,EE
-2026-12-10,Wind Onshore Forecast,6720.4,EE
-2026-12-01,Baseload,186.14,DK_1
-2026-12-02,Baseload,230.67,DK_1
+2026-12-11,Wind Offshore Forecast,115460.0,NL
+2026-12-02,Baseload,251.13,DK_1
 2026-12-03,Baseload,553.01,DK_1
 2026-12-04,Baseload,488.65,DK_1
 2026-12-05,Baseload,270.73,DK_1
@@ -539809,7 +539852,7 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,253.3,DK_1
 2026-12-09,Baseload,193.21,DK_1
 2026-12-10,Baseload,183.59,DK_1
-2026-12-01,Solar Forecast,4624.04,DK_1
+2026-12-11,Baseload,185.18,DK_1
 2026-12-02,Solar Forecast,1549.45,DK_1
 2026-12-03,Solar Forecast,10485.76,DK_1
 2026-12-04,Solar Forecast,8102.44,DK_1
@@ -539819,8 +539862,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,9493.8,DK_1
 2026-12-09,Solar Forecast,2650.75,DK_1
 2026-12-10,Solar Forecast,5887.24,DK_1
-2026-12-01,Wind Onshore Forecast,154220.0,DK_1
-2026-12-02,Wind Onshore Forecast,160688.17,DK_1
+2026-12-11,Solar Forecast,8873.72,DK_1
+2026-12-02,Wind Onshore Forecast,97383.83,DK_1
 2026-12-03,Wind Onshore Forecast,51272.83,DK_1
 2026-12-04,Wind Onshore Forecast,35136.67,DK_1
 2026-12-05,Wind Onshore Forecast,45727.67,DK_1
@@ -539829,8 +539872,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,56551.5,DK_1
 2026-12-09,Wind Onshore Forecast,69018.5,DK_1
 2026-12-10,Wind Onshore Forecast,117529.67,DK_1
-2026-12-01,Wind Offshore Forecast,76675.67,DK_1
-2026-12-02,Wind Offshore Forecast,79859.5,DK_1
+2026-12-11,Wind Onshore Forecast,94228.17,DK_1
+2026-12-02,Wind Offshore Forecast,54112.83,DK_1
 2026-12-03,Wind Offshore Forecast,31113.33,DK_1
 2026-12-04,Wind Offshore Forecast,19803.0,DK_1
 2026-12-05,Wind Offshore Forecast,36855.5,DK_1
@@ -539839,8 +539882,107 @@ Date,Metric,Price,Country
 2026-12-08,Wind Offshore Forecast,41205.5,DK_1
 2026-12-09,Wind Offshore Forecast,67436.67,DK_1
 2026-12-10,Wind Offshore Forecast,69376.67,DK_1
-2026-12-01,Baseload,178.27,DK_2
-2026-12-02,Baseload,215.76,DK_2
+2026-12-11,Wind Offshore Forecast,74380.17,DK_1
+2026-12-02,Baseload,290.77,PL
+2026-12-03,Baseload,535.11,PL
+2026-12-04,Baseload,461.91,PL
+2026-12-05,Baseload,301.01,PL
+2026-12-06,Baseload,244.27,PL
+2026-12-07,Baseload,424.08,PL
+2026-12-08,Baseload,130.71,PL
+2026-12-09,Baseload,318.42,PL
+2026-12-10,Baseload,238.26,PL
+2026-12-11,Baseload,171.96,PL
+2026-12-02,Solar Generation,136421.52,PL
+2026-12-03,Solar Generation,45227.17,PL
+2026-12-04,Solar Generation,26029.8,PL
+2026-12-05,Solar Generation,24768.98,PL
+2026-12-06,Solar Generation,30960.74,PL
+2026-12-07,Solar Generation,34732.42,PL
+2026-12-08,Solar Generation,57814.63,PL
+2026-12-09,Solar Generation,49858.03,PL
+2026-12-10,Solar Generation,34976.32,PL
+2026-12-11,Solar Generation,0.0,PL
+2026-12-02,Solar Capture,169.08,PL
+2026-12-03,Solar Capture,668.47,PL
+2026-12-04,Solar Capture,601.48,PL
+2026-12-05,Solar Capture,350.05,PL
+2026-12-06,Solar Capture,255.32,PL
+2026-12-07,Solar Capture,676.29,PL
+2026-12-08,Solar Capture,117.3,PL
+2026-12-09,Solar Capture,317.44,PL
+2026-12-10,Solar Capture,228.76,PL
+2026-12-02,Wind Onshore Generation,238753.4,PL
+2026-12-03,Wind Onshore Generation,202107.12,PL
+2026-12-04,Wind Onshore Generation,106916.4,PL
+2026-12-05,Wind Onshore Generation,43368.94,PL
+2026-12-06,Wind Onshore Generation,29722.42,PL
+2026-12-07,Wind Onshore Generation,158245.7,PL
+2026-12-08,Wind Onshore Generation,693543.36,PL
+2026-12-09,Wind Onshore Generation,248485.88,PL
+2026-12-10,Wind Onshore Generation,342548.44,PL
+2026-12-11,Wind Onshore Generation,136860.28,PL
+2026-12-02,Wind Onshore Capture,304.19,PL
+2026-12-03,Wind Onshore Capture,476.28,PL
+2026-12-04,Wind Onshore Capture,453.55,PL
+2026-12-05,Wind Onshore Capture,289.31,PL
+2026-12-06,Wind Onshore Capture,243.47,PL
+2026-12-07,Wind Onshore Capture,361.04,PL
+2026-12-08,Wind Onshore Capture,130.84,PL
+2026-12-09,Wind Onshore Capture,244.14,PL
+2026-12-10,Wind Onshore Capture,243.89,PL
+2026-12-11,Wind Onshore Capture,126.27,PL
+2026-12-02,Wind Offshore Generation,40603.2,PL
+2026-12-03,Wind Offshore Generation,36947.4,PL
+2026-12-04,Wind Offshore Generation,23696.8,PL
+2026-12-05,Wind Offshore Generation,21869.0,PL
+2026-12-06,Wind Offshore Generation,27801.4,PL
+2026-12-07,Wind Offshore Generation,40465.4,PL
+2026-12-08,Wind Offshore Generation,64401.2,PL
+2026-12-09,Wind Offshore Generation,12297.6,PL
+2026-12-10,Wind Offshore Generation,35386.4,PL
+2026-12-11,Wind Offshore Generation,3734.4,PL
+2026-12-02,Wind Offshore Capture,289.44,PL
+2026-12-03,Wind Offshore Capture,458.47,PL
+2026-12-04,Wind Offshore Capture,400.95,PL
+2026-12-05,Wind Offshore Capture,298.83,PL
+2026-12-06,Wind Offshore Capture,212.75,PL
+2026-12-07,Wind Offshore Capture,460.91,PL
+2026-12-08,Wind Offshore Capture,129.77,PL
+2026-12-09,Wind Offshore Capture,190.99,PL
+2026-12-10,Wind Offshore Capture,238.7,PL
+2026-12-11,Wind Offshore Capture,121.69,PL
+2026-12-02,Solar Forecast,147208.16,PL
+2026-12-03,Solar Forecast,48452.59,PL
+2026-12-04,Solar Forecast,37369.63,PL
+2026-12-05,Solar Forecast,28417.24,PL
+2026-12-06,Solar Forecast,32400.8,PL
+2026-12-07,Solar Forecast,25911.85,PL
+2026-12-08,Solar Forecast,41011.62,PL
+2026-12-09,Solar Forecast,50076.21,PL
+2026-12-10,Solar Forecast,23681.12,PL
+2026-12-11,Solar Forecast,43183.15,PL
+2026-12-02,Wind Onshore Forecast,228923.61,PL
+2026-12-03,Wind Onshore Forecast,239789.0,PL
+2026-12-04,Wind Onshore Forecast,112931.55,PL
+2026-12-05,Wind Onshore Forecast,45638.31,PL
+2026-12-06,Wind Onshore Forecast,50928.74,PL
+2026-12-07,Wind Onshore Forecast,215639.57,PL
+2026-12-08,Wind Onshore Forecast,708917.26,PL
+2026-12-09,Wind Onshore Forecast,268720.9,PL
+2026-12-10,Wind Onshore Forecast,361247.49,PL
+2026-12-11,Wind Onshore Forecast,508010.02,PL
+2026-12-02,Wind Offshore Forecast,40653.68,PL
+2026-12-03,Wind Offshore Forecast,40952.35,PL
+2026-12-04,Wind Offshore Forecast,26495.44,PL
+2026-12-05,Wind Offshore Forecast,26209.54,PL
+2026-12-06,Wind Offshore Forecast,39220.61,PL
+2026-12-07,Wind Offshore Forecast,43002.13,PL
+2026-12-08,Wind Offshore Forecast,67940.34,PL
+2026-12-09,Wind Offshore Forecast,20592.44,PL
+2026-12-10,Wind Offshore Forecast,49530.18,PL
+2026-12-11,Wind Offshore Forecast,50273.53,PL
+2026-12-02,Baseload,244.36,DK_2
 2026-12-03,Baseload,554.01,DK_2
 2026-12-04,Baseload,488.45,DK_2
 2026-12-05,Baseload,274.32,DK_2
@@ -539849,7 +539991,7 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,233.02,DK_2
 2026-12-09,Baseload,214.77,DK_2
 2026-12-10,Baseload,194.53,DK_2
-2026-12-01,Solar Forecast,2969.79,DK_2
+2026-12-11,Baseload,188.0,DK_2
 2026-12-02,Solar Forecast,1140.59,DK_2
 2026-12-03,Solar Forecast,4155.37,DK_2
 2026-12-04,Solar Forecast,2769.24,DK_2
@@ -539859,8 +540001,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,3766.4,DK_2
 2026-12-09,Solar Forecast,594.09,DK_2
 2026-12-10,Solar Forecast,2495.25,DK_2
-2026-12-01,Wind Onshore Forecast,20949.0,DK_2
-2026-12-02,Wind Onshore Forecast,25827.17,DK_2
+2026-12-11,Solar Forecast,3331.79,DK_2
+2026-12-02,Wind Onshore Forecast,17435.0,DK_2
 2026-12-03,Wind Onshore Forecast,7057.33,DK_2
 2026-12-04,Wind Onshore Forecast,2495.5,DK_2
 2026-12-05,Wind Onshore Forecast,2899.17,DK_2
@@ -539869,8 +540011,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,12638.17,DK_2
 2026-12-09,Wind Onshore Forecast,10441.5,DK_2
 2026-12-10,Wind Onshore Forecast,18105.83,DK_2
-2026-12-01,Wind Offshore Forecast,53981.67,DK_2
-2026-12-02,Wind Offshore Forecast,67417.33,DK_2
+2026-12-11,Wind Onshore Forecast,15343.33,DK_2
+2026-12-02,Wind Offshore Forecast,48338.83,DK_2
 2026-12-03,Wind Offshore Forecast,27417.5,DK_2
 2026-12-04,Wind Offshore Forecast,10758.67,DK_2
 2026-12-05,Wind Offshore Forecast,10062.67,DK_2
@@ -539879,8 +540021,78 @@ Date,Metric,Price,Country
 2026-12-08,Wind Offshore Forecast,47213.0,DK_2
 2026-12-09,Wind Offshore Forecast,30663.17,DK_2
 2026-12-10,Wind Offshore Forecast,53122.67,DK_2
-2026-12-01,Baseload,97.33,FI
-2026-12-02,Baseload,26.78,FI
+2026-12-11,Wind Offshore Forecast,46117.5,DK_2
+2026-12-02,Baseload,183.9,EE
+2026-12-03,Baseload,119.35,EE
+2026-12-04,Baseload,197.77,EE
+2026-12-05,Baseload,187.04,EE
+2026-12-06,Baseload,144.04,EE
+2026-12-07,Baseload,136.06,EE
+2026-12-08,Baseload,157.7,EE
+2026-12-09,Baseload,216.72,EE
+2026-12-10,Baseload,171.04,EE
+2026-12-11,Baseload,140.05,EE
+2026-12-12,Baseload,122.23,EE
+2026-12-02,Solar Generation,2846.22,EE
+2026-12-03,Solar Generation,4196.98,EE
+2026-12-04,Solar Generation,4932.09,EE
+2026-12-05,Solar Generation,4274.32,EE
+2026-12-06,Solar Generation,3976.63,EE
+2026-12-07,Solar Generation,3912.18,EE
+2026-12-08,Solar Generation,4808.71,EE
+2026-12-09,Solar Generation,3406.56,EE
+2026-12-10,Solar Generation,674.4,EE
+2026-12-11,Solar Generation,0.0,EE
+2026-12-02,Solar Capture,194.16,EE
+2026-12-03,Solar Capture,118.26,EE
+2026-12-04,Solar Capture,210.03,EE
+2026-12-05,Solar Capture,202.09,EE
+2026-12-06,Solar Capture,151.17,EE
+2026-12-07,Solar Capture,159.63,EE
+2026-12-08,Solar Capture,187.76,EE
+2026-12-09,Solar Capture,246.16,EE
+2026-12-10,Solar Capture,206.26,EE
+2026-12-02,Wind Onshore Generation,26845.7,EE
+2026-12-03,Wind Onshore Generation,36046.6,EE
+2026-12-04,Wind Onshore Generation,16287.6,EE
+2026-12-05,Wind Onshore Generation,9689.3,EE
+2026-12-06,Wind Onshore Generation,31396.6,EE
+2026-12-07,Wind Onshore Generation,34644.0,EE
+2026-12-08,Wind Onshore Generation,24812.6,EE
+2026-12-09,Wind Onshore Generation,13308.4,EE
+2026-12-10,Wind Onshore Generation,27972.9,EE
+2026-12-11,Wind Onshore Generation,11258.8,EE
+2026-12-02,Wind Onshore Capture,184.6,EE
+2026-12-03,Wind Onshore Capture,120.02,EE
+2026-12-04,Wind Onshore Capture,176.16,EE
+2026-12-05,Wind Onshore Capture,174.43,EE
+2026-12-06,Wind Onshore Capture,143.88,EE
+2026-12-07,Wind Onshore Capture,133.51,EE
+2026-12-08,Wind Onshore Capture,155.69,EE
+2026-12-09,Wind Onshore Capture,164.62,EE
+2026-12-10,Wind Onshore Capture,161.08,EE
+2026-12-11,Wind Onshore Capture,81.3,EE
+2026-12-02,Solar Forecast,551.48,EE
+2026-12-03,Solar Forecast,423.75,EE
+2026-12-04,Solar Forecast,709.7,EE
+2026-12-05,Solar Forecast,341.6,EE
+2026-12-06,Solar Forecast,413.1,EE
+2026-12-07,Solar Forecast,1067.47,EE
+2026-12-08,Solar Forecast,1104.32,EE
+2026-12-09,Solar Forecast,0.0,EE
+2026-12-10,Solar Forecast,198.75,EE
+2026-12-11,Solar Forecast,640.55,EE
+2026-12-02,Wind Onshore Forecast,6000.32,EE
+2026-12-03,Wind Onshore Forecast,8826.0,EE
+2026-12-04,Wind Onshore Forecast,3921.9,EE
+2026-12-05,Wind Onshore Forecast,2603.2,EE
+2026-12-06,Wind Onshore Forecast,7687.35,EE
+2026-12-07,Wind Onshore Forecast,8337.8,EE
+2026-12-08,Wind Onshore Forecast,7022.65,EE
+2026-12-09,Wind Onshore Forecast,0.0,EE
+2026-12-10,Wind Onshore Forecast,6720.4,EE
+2026-12-11,Wind Onshore Forecast,6577.0,EE
+2026-12-02,Baseload,22.71,FI
 2026-12-03,Baseload,34.78,FI
 2026-12-04,Baseload,52.59,FI
 2026-12-05,Baseload,12.06,FI
@@ -539889,9 +540101,9 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,11.88,FI
 2026-12-09,Baseload,159.79,FI
 2026-12-10,Baseload,47.29,FI
-2026-12-11,Baseload,60.52,FI
-2026-12-01,Solar Generation,138.85,FI
-2026-12-02,Solar Generation,273.69,FI
+2026-12-11,Baseload,111.91,FI
+2026-12-12,Baseload,59.25,FI
+2026-12-02,Solar Generation,210.29,FI
 2026-12-03,Solar Generation,1533.91,FI
 2026-12-04,Solar Generation,1427.91,FI
 2026-12-05,Solar Generation,1256.28,FI
@@ -539899,9 +540111,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Generation,1017.3,FI
 2026-12-08,Solar Generation,802.32,FI
 2026-12-09,Solar Generation,942.46,FI
-2026-12-10,Solar Generation,14.13,FI
-2026-12-01,Solar Capture,103.2,FI
-2026-12-02,Solar Capture,24.98,FI
+2026-12-10,Solar Generation,358.83,FI
+2026-12-11,Solar Generation,64.0,FI
+2026-12-02,Solar Capture,21.89,FI
 2026-12-03,Solar Capture,43.17,FI
 2026-12-04,Solar Capture,67.97,FI
 2026-12-05,Solar Capture,15.2,FI
@@ -539909,9 +540121,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Capture,4.82,FI
 2026-12-08,Solar Capture,7.5,FI
 2026-12-09,Solar Capture,244.32,FI
-2026-12-10,Solar Capture,33.54,FI
-2026-12-01,Wind Onshore Generation,261450.7,FI
-2026-12-02,Wind Onshore Generation,442552.0,FI
+2026-12-10,Solar Capture,47.2,FI
+2026-12-11,Solar Capture,79.35,FI
+2026-12-02,Wind Onshore Generation,346680.0,FI
 2026-12-03,Wind Onshore Generation,348756.3,FI
 2026-12-04,Wind Onshore Generation,404283.4,FI
 2026-12-05,Wind Onshore Generation,529092.9,FI
@@ -539919,9 +540131,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Generation,610202.2,FI
 2026-12-08,Wind Onshore Generation,529346.9,FI
 2026-12-09,Wind Onshore Generation,102040.81,FI
-2026-12-10,Wind Onshore Generation,88182.4,FI
-2026-12-01,Wind Onshore Capture,92.33,FI
-2026-12-02,Wind Onshore Capture,24.69,FI
+2026-12-10,Wind Onshore Generation,472156.8,FI
+2026-12-11,Wind Onshore Generation,125349.1,FI
+2026-12-02,Wind Onshore Capture,22.41,FI
 2026-12-03,Wind Onshore Capture,35.86,FI
 2026-12-04,Wind Onshore Capture,45.52,FI
 2026-12-05,Wind Onshore Capture,11.86,FI
@@ -539929,8 +540141,8 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Capture,4.59,FI
 2026-12-08,Wind Onshore Capture,9.87,FI
 2026-12-09,Wind Onshore Capture,100.23,FI
-2026-12-10,Wind Onshore Capture,33.17,FI
-2026-12-01,Solar Forecast,122.1,FI
+2026-12-10,Wind Onshore Capture,47.4,FI
+2026-12-11,Wind Onshore Capture,79.74,FI
 2026-12-02,Solar Forecast,172.3,FI
 2026-12-03,Solar Forecast,1231.1,FI
 2026-12-04,Solar Forecast,1200.7,FI
@@ -539940,9 +540152,9 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,764.8,FI
 2026-12-09,Solar Forecast,985.5,FI
 2026-12-10,Solar Forecast,276.5,FI
-2026-12-11,Solar Forecast,0.0,FI
-2026-12-01,Wind Onshore Forecast,287718.9,FI
-2026-12-02,Wind Onshore Forecast,481898.6,FI
+2026-12-11,Solar Forecast,374.6,FI
+2026-12-12,Solar Forecast,0.0,FI
+2026-12-02,Wind Onshore Forecast,375255.6,FI
 2026-12-03,Wind Onshore Forecast,345621.4,FI
 2026-12-04,Wind Onshore Forecast,436564.6,FI
 2026-12-05,Wind Onshore Forecast,495512.9,FI
@@ -539951,9 +540163,82 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,520857.8,FI
 2026-12-09,Wind Onshore Forecast,159302.6,FI
 2026-12-10,Wind Onshore Forecast,498173.4,FI
-2026-12-11,Wind Onshore Forecast,16472.8,FI
-2026-12-01,Baseload,150.42,LT
-2026-12-02,Baseload,193.3,LT
+2026-12-11,Wind Onshore Forecast,342992.0,FI
+2026-12-12,Wind Onshore Forecast,13053.8,FI
+2026-12-02,Baseload,195.64,LV
+2026-12-03,Baseload,161.36,LV
+2026-12-04,Baseload,201.49,LV
+2026-12-05,Baseload,187.1,LV
+2026-12-06,Baseload,168.34,LV
+2026-12-07,Baseload,143.13,LV
+2026-12-08,Baseload,157.86,LV
+2026-12-09,Baseload,216.72,LV
+2026-12-10,Baseload,188.44,LV
+2026-12-11,Baseload,173.73,LV
+2026-12-12,Baseload,140.25,LV
+2026-12-02,Solar Generation,3061.0,LV
+2026-12-03,Solar Generation,3623.0,LV
+2026-12-04,Solar Generation,4507.0,LV
+2026-12-05,Solar Generation,1496.0,LV
+2026-12-06,Solar Generation,1248.0,LV
+2026-12-07,Solar Generation,3815.0,LV
+2026-12-08,Solar Generation,3761.0,LV
+2026-12-09,Solar Generation,3650.0,LV
+2026-12-10,Solar Generation,1838.0,LV
+2026-12-11,Solar Generation,22.0,LV
+2026-12-02,Solar Capture,187.82,LV
+2026-12-03,Solar Capture,164.81,LV
+2026-12-04,Solar Capture,204.24,LV
+2026-12-05,Solar Capture,206.42,LV
+2026-12-06,Solar Capture,179.79,LV
+2026-12-07,Solar Capture,161.08,LV
+2026-12-08,Solar Capture,198.87,LV
+2026-12-09,Solar Capture,254.29,LV
+2026-12-10,Solar Capture,214.67,LV
+2026-12-11,Solar Capture,126.44,LV
+2026-12-02,Wind Onshore Generation,14586.0,LV
+2026-12-03,Wind Onshore Generation,19232.0,LV
+2026-12-04,Wind Onshore Generation,11598.0,LV
+2026-12-05,Wind Onshore Generation,3382.0,LV
+2026-12-06,Wind Onshore Generation,15864.0,LV
+2026-12-07,Wind Onshore Generation,25099.0,LV
+2026-12-08,Wind Onshore Generation,22948.0,LV
+2026-12-09,Wind Onshore Generation,8473.0,LV
+2026-12-10,Wind Onshore Generation,15700.0,LV
+2026-12-11,Wind Onshore Generation,4864.0,LV
+2026-12-02,Wind Onshore Capture,196.47,LV
+2026-12-03,Wind Onshore Capture,154.23,LV
+2026-12-04,Wind Onshore Capture,194.1,LV
+2026-12-05,Wind Onshore Capture,180.42,LV
+2026-12-06,Wind Onshore Capture,168.35,LV
+2026-12-07,Wind Onshore Capture,141.16,LV
+2026-12-08,Wind Onshore Capture,157.98,LV
+2026-12-09,Wind Onshore Capture,172.1,LV
+2026-12-10,Wind Onshore Capture,192.53,LV
+2026-12-11,Wind Onshore Capture,115.78,LV
+2026-12-02,Solar Forecast,1475.4,LV
+2026-12-03,Solar Forecast,2640.2,LV
+2026-12-04,Solar Forecast,3756.3,LV
+2026-12-05,Solar Forecast,1364.4,LV
+2026-12-06,Solar Forecast,711.7,LV
+2026-12-07,Solar Forecast,3279.2,LV
+2026-12-08,Solar Forecast,2368.6,LV
+2026-12-09,Solar Forecast,2892.4,LV
+2026-12-10,Solar Forecast,1571.3,LV
+2026-12-11,Solar Forecast,1793.9,LV
+2026-12-12,Solar Forecast,0.8,LV
+2026-12-02,Wind Onshore Forecast,20599.5,LV
+2026-12-03,Wind Onshore Forecast,30685.2,LV
+2026-12-04,Wind Onshore Forecast,18128.9,LV
+2026-12-05,Wind Onshore Forecast,5296.8,LV
+2026-12-06,Wind Onshore Forecast,21359.5,LV
+2026-12-07,Wind Onshore Forecast,32770.0,LV
+2026-12-08,Wind Onshore Forecast,27859.0,LV
+2026-12-09,Wind Onshore Forecast,15143.6,LV
+2026-12-10,Wind Onshore Forecast,24983.8,LV
+2026-12-11,Wind Onshore Forecast,14665.8,LV
+2026-12-12,Wind Onshore Forecast,247.9,LV
+2026-12-02,Baseload,229.62,LT
 2026-12-03,Baseload,261.92,LT
 2026-12-04,Baseload,480.88,LT
 2026-12-05,Baseload,295.91,LT
@@ -539962,8 +540247,8 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,177.1,LT
 2026-12-09,Baseload,249.16,LT
 2026-12-10,Baseload,201.09,LT
-2026-12-11,Baseload,166.22,LT
-2026-12-01,Solar Generation,5197.59,LT
+2026-12-11,Baseload,243.43,LT
+2026-12-12,Baseload,196.55,LT
 2026-12-02,Solar Generation,3176.23,LT
 2026-12-03,Solar Generation,2328.31,LT
 2026-12-04,Solar Generation,1667.6,LT
@@ -539972,8 +540257,8 @@ Date,Metric,Price,Country
 2026-12-07,Solar Generation,2899.89,LT
 2026-12-08,Solar Generation,1979.98,LT
 2026-12-09,Solar Generation,4267.78,LT
-2026-12-10,Solar Generation,0.0,LT
-2026-12-01,Solar Capture,159.54,LT
+2026-12-10,Solar Generation,1134.21,LT
+2026-12-11,Solar Generation,0.0,LT
 2026-12-02,Solar Capture,212.12,LT
 2026-12-03,Solar Capture,332.54,LT
 2026-12-04,Solar Capture,588.79,LT
@@ -539982,27 +540267,27 @@ Date,Metric,Price,Country
 2026-12-07,Solar Capture,284.36,LT
 2026-12-08,Solar Capture,254.8,LT
 2026-12-09,Solar Capture,279.88,LT
-2026-12-01,Wind Onshore Generation,56762.78,LT
-2026-12-02,Wind Onshore Generation,73624.62,LT
-2026-12-03,Wind Onshore Generation,114798.35,LT
+2026-12-10,Solar Capture,219.48,LT
+2026-12-02,Wind Onshore Generation,59608.02,LT
+2026-12-03,Wind Onshore Generation,116287.02,LT
 2026-12-04,Wind Onshore Generation,81544.62,LT
 2026-12-05,Wind Onshore Generation,17503.5,LT
 2026-12-06,Wind Onshore Generation,76933.98,LT
 2026-12-07,Wind Onshore Generation,124020.25,LT
 2026-12-08,Wind Onshore Generation,136108.78,LT
 2026-12-09,Wind Onshore Generation,55667.8,LT
-2026-12-10,Wind Onshore Generation,2529.8,LT
-2026-12-01,Wind Onshore Capture,148.13,LT
-2026-12-02,Wind Onshore Capture,214.54,LT
-2026-12-03,Wind Onshore Capture,269.82,LT
+2026-12-10,Wind Onshore Generation,71597.27,LT
+2026-12-11,Wind Onshore Generation,9643.03,LT
+2026-12-02,Wind Onshore Capture,238.33,LT
+2026-12-03,Wind Onshore Capture,269.12,LT
 2026-12-04,Wind Onshore Capture,430.28,LT
 2026-12-05,Wind Onshore Capture,282.72,LT
 2026-12-06,Wind Onshore Capture,250.86,LT
 2026-12-07,Wind Onshore Capture,221.56,LT
 2026-12-08,Wind Onshore Capture,171.87,LT
 2026-12-09,Wind Onshore Capture,177.11,LT
-2026-12-10,Wind Onshore Capture,171.57,LT
-2026-12-01,Solar Forecast,7194.23,LT
+2026-12-10,Wind Onshore Capture,210.74,LT
+2026-12-11,Wind Onshore Capture,194.89,LT
 2026-12-02,Solar Forecast,5170.15,LT
 2026-12-03,Solar Forecast,3972.65,LT
 2026-12-04,Solar Forecast,6191.4,LT
@@ -540012,9 +540297,9 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,4488.13,LT
 2026-12-09,Solar Forecast,5829.66,LT
 2026-12-10,Solar Forecast,3259.5,LT
-2026-12-11,Solar Forecast,0.0,LT
-2026-12-01,Wind Onshore Forecast,61614.45,LT
-2026-12-02,Wind Onshore Forecast,78666.86,LT
+2026-12-11,Solar Forecast,3115.58,LT
+2026-12-12,Solar Forecast,3.71,LT
+2026-12-02,Wind Onshore Forecast,54894.59,LT
 2026-12-03,Wind Onshore Forecast,120206.74,LT
 2026-12-04,Wind Onshore Forecast,79761.78,LT
 2026-12-05,Wind Onshore Forecast,22028.72,LT
@@ -540023,82 +540308,9 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,140582.11,LT
 2026-12-09,Wind Onshore Forecast,55638.89,LT
 2026-12-10,Wind Onshore Forecast,93884.02,LT
-2026-12-11,Wind Onshore Forecast,3022.36,LT
-2026-12-01,Baseload,143.95,LV
-2026-12-02,Baseload,167.91,LV
-2026-12-03,Baseload,161.36,LV
-2026-12-04,Baseload,201.49,LV
-2026-12-05,Baseload,187.1,LV
-2026-12-06,Baseload,168.34,LV
-2026-12-07,Baseload,143.13,LV
-2026-12-08,Baseload,157.86,LV
-2026-12-09,Baseload,216.72,LV
-2026-12-10,Baseload,188.44,LV
-2026-12-11,Baseload,83.56,LV
-2026-12-01,Solar Generation,1824.0,LV
-2026-12-02,Solar Generation,3180.0,LV
-2026-12-03,Solar Generation,3623.0,LV
-2026-12-04,Solar Generation,4507.0,LV
-2026-12-05,Solar Generation,1496.0,LV
-2026-12-06,Solar Generation,1248.0,LV
-2026-12-07,Solar Generation,3815.0,LV
-2026-12-08,Solar Generation,3761.0,LV
-2026-12-09,Solar Generation,3650.0,LV
-2026-12-10,Solar Generation,5.0,LV
-2026-12-01,Solar Capture,155.05,LV
-2026-12-02,Solar Capture,185.16,LV
-2026-12-03,Solar Capture,164.81,LV
-2026-12-04,Solar Capture,204.24,LV
-2026-12-05,Solar Capture,206.42,LV
-2026-12-06,Solar Capture,179.79,LV
-2026-12-07,Solar Capture,161.08,LV
-2026-12-08,Solar Capture,198.87,LV
-2026-12-09,Solar Capture,254.29,LV
-2026-12-10,Solar Capture,188.32,LV
-2026-12-01,Wind Onshore Generation,11219.0,LV
-2026-12-02,Wind Onshore Generation,20190.0,LV
-2026-12-03,Wind Onshore Generation,19232.0,LV
-2026-12-04,Wind Onshore Generation,11598.0,LV
-2026-12-05,Wind Onshore Generation,3382.0,LV
-2026-12-06,Wind Onshore Generation,15864.0,LV
-2026-12-07,Wind Onshore Generation,25099.0,LV
-2026-12-08,Wind Onshore Generation,22948.0,LV
-2026-12-09,Wind Onshore Generation,8473.0,LV
-2026-12-10,Wind Onshore Generation,761.0,LV
-2026-12-01,Wind Onshore Capture,142.59,LV
-2026-12-02,Wind Onshore Capture,171.89,LV
-2026-12-03,Wind Onshore Capture,154.23,LV
-2026-12-04,Wind Onshore Capture,194.1,LV
-2026-12-05,Wind Onshore Capture,180.42,LV
-2026-12-06,Wind Onshore Capture,168.35,LV
-2026-12-07,Wind Onshore Capture,141.16,LV
-2026-12-08,Wind Onshore Capture,157.98,LV
-2026-12-09,Wind Onshore Capture,172.1,LV
-2026-12-10,Wind Onshore Capture,174.39,LV
-2026-12-01,Solar Forecast,1540.0,LV
-2026-12-02,Solar Forecast,1491.1,LV
-2026-12-03,Solar Forecast,2640.2,LV
-2026-12-04,Solar Forecast,3756.3,LV
-2026-12-05,Solar Forecast,1364.4,LV
-2026-12-06,Solar Forecast,711.7,LV
-2026-12-07,Solar Forecast,3279.2,LV
-2026-12-08,Solar Forecast,2368.6,LV
-2026-12-09,Solar Forecast,2892.4,LV
-2026-12-10,Solar Forecast,1571.3,LV
-2026-12-11,Solar Forecast,2.4,LV
-2026-12-01,Wind Onshore Forecast,17689.4,LV
-2026-12-02,Wind Onshore Forecast,29020.5,LV
-2026-12-03,Wind Onshore Forecast,30685.2,LV
-2026-12-04,Wind Onshore Forecast,18128.9,LV
-2026-12-05,Wind Onshore Forecast,5296.8,LV
-2026-12-06,Wind Onshore Forecast,21359.5,LV
-2026-12-07,Wind Onshore Forecast,32770.0,LV
-2026-12-08,Wind Onshore Forecast,27859.0,LV
-2026-12-09,Wind Onshore Forecast,15143.6,LV
-2026-12-10,Wind Onshore Forecast,24983.8,LV
-2026-12-11,Wind Onshore Forecast,1138.1,LV
-2026-12-01,Baseload,192.67,NO_1
-2026-12-02,Baseload,204.6,NO_1
+2026-12-11,Wind Onshore Forecast,37251.92,LT
+2026-12-12,Wind Onshore Forecast,1681.88,LT
+2026-12-02,Baseload,216.77,NO_1
 2026-12-03,Baseload,222.87,NO_1
 2026-12-04,Baseload,357.84,NO_1
 2026-12-05,Baseload,215.7,NO_1
@@ -540107,7 +540319,7 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,223.82,NO_1
 2026-12-09,Baseload,193.52,NO_1
 2026-12-10,Baseload,185.4,NO_1
-2026-12-01,Solar Generation,2.5,NO_1
+2026-12-11,Baseload,185.39,NO_1
 2026-12-02,Solar Generation,10.7,NO_1
 2026-12-03,Solar Generation,11.2,NO_1
 2026-12-04,Solar Generation,11.0,NO_1
@@ -540116,8 +540328,8 @@ Date,Metric,Price,Country
 2026-12-07,Solar Generation,9.0,NO_1
 2026-12-08,Solar Generation,10.6,NO_1
 2026-12-09,Solar Generation,3.1,NO_1
-2026-12-10,Solar Generation,0.0,NO_1
-2026-12-01,Solar Capture,202.45,NO_1
+2026-12-10,Solar Generation,14.62,NO_1
+2026-12-11,Solar Generation,0.0,NO_1
 2026-12-02,Solar Capture,198.24,NO_1
 2026-12-03,Solar Capture,239.09,NO_1
 2026-12-04,Solar Capture,448.29,NO_1
@@ -540126,8 +540338,8 @@ Date,Metric,Price,Country
 2026-12-07,Solar Capture,241.43,NO_1
 2026-12-08,Solar Capture,263.53,NO_1
 2026-12-09,Solar Capture,198.41,NO_1
-2026-12-01,Wind Onshore Generation,29483.07,NO_1
-2026-12-02,Wind Onshore Generation,25209.13,NO_1
+2026-12-10,Solar Capture,193.59,NO_1
+2026-12-02,Wind Onshore Generation,15246.27,NO_1
 2026-12-03,Wind Onshore Generation,24456.33,NO_1
 2026-12-04,Wind Onshore Generation,7589.36,NO_1
 2026-12-05,Wind Onshore Generation,26482.96,NO_1
@@ -540135,9 +540347,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Generation,24886.8,NO_1
 2026-12-08,Wind Onshore Generation,24192.79,NO_1
 2026-12-09,Wind Onshore Generation,14541.59,NO_1
-2026-12-10,Wind Onshore Generation,1046.21,NO_1
-2026-12-01,Wind Onshore Capture,192.42,NO_1
-2026-12-02,Wind Onshore Capture,196.78,NO_1
+2026-12-10,Wind Onshore Generation,12238.48,NO_1
+2026-12-11,Wind Onshore Generation,6098.65,NO_1
+2026-12-02,Wind Onshore Capture,213.07,NO_1
 2026-12-03,Wind Onshore Capture,223.43,NO_1
 2026-12-04,Wind Onshore Capture,292.79,NO_1
 2026-12-05,Wind Onshore Capture,218.2,NO_1
@@ -540145,8 +540357,8 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Capture,220.64,NO_1
 2026-12-08,Wind Onshore Capture,220.72,NO_1
 2026-12-09,Wind Onshore Capture,191.52,NO_1
-2026-12-10,Wind Onshore Capture,170.07,NO_1
-2026-12-01,Solar Forecast,0.0,NO_1
+2026-12-10,Wind Onshore Capture,187.5,NO_1
+2026-12-11,Wind Onshore Capture,166.25,NO_1
 2026-12-02,Solar Forecast,0.0,NO_1
 2026-12-03,Solar Forecast,0.0,NO_1
 2026-12-04,Solar Forecast,0.0,NO_1
@@ -540156,8 +540368,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,0.0,NO_1
 2026-12-09,Solar Forecast,0.0,NO_1
 2026-12-10,Solar Forecast,0.0,NO_1
-2026-12-01,Wind Onshore Forecast,28784.75,NO_1
-2026-12-02,Wind Onshore Forecast,26927.6,NO_1
+2026-12-11,Solar Forecast,0.0,NO_1
+2026-12-02,Wind Onshore Forecast,16989.3,NO_1
 2026-12-03,Wind Onshore Forecast,24189.95,NO_1
 2026-12-04,Wind Onshore Forecast,6338.31,NO_1
 2026-12-05,Wind Onshore Forecast,18863.2,NO_1
@@ -540166,78 +540378,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,22724.55,NO_1
 2026-12-09,Wind Onshore Forecast,11149.92,NO_1
 2026-12-10,Wind Onshore Forecast,15256.59,NO_1
-2026-12-01,Baseload,194.37,NO_2
-2026-12-02,Baseload,217.52,NO_2
-2026-12-03,Baseload,237.64,NO_2
-2026-12-04,Baseload,380.02,NO_2
-2026-12-05,Baseload,224.64,NO_2
-2026-12-06,Baseload,228.18,NO_2
-2026-12-07,Baseload,229.66,NO_2
-2026-12-08,Baseload,229.97,NO_2
-2026-12-09,Baseload,195.92,NO_2
-2026-12-10,Baseload,185.98,NO_2
-2026-12-01,Wind Onshore Generation,81103.97,NO_2
-2026-12-02,Wind Onshore Generation,62179.96,NO_2
-2026-12-03,Wind Onshore Generation,38145.08,NO_2
-2026-12-04,Wind Onshore Generation,11413.49,NO_2
-2026-12-05,Wind Onshore Generation,55615.41,NO_2
-2026-12-06,Wind Onshore Generation,32443.36,NO_2
-2026-12-07,Wind Onshore Generation,48175.32,NO_2
-2026-12-08,Wind Onshore Generation,27761.11,NO_2
-2026-12-09,Wind Onshore Generation,49621.37,NO_2
-2026-12-10,Wind Onshore Generation,14419.01,NO_2
-2026-12-01,Wind Onshore Capture,194.57,NO_2
-2026-12-02,Wind Onshore Capture,214.34,NO_2
-2026-12-03,Wind Onshore Capture,234.96,NO_2
-2026-12-04,Wind Onshore Capture,349.83,NO_2
-2026-12-05,Wind Onshore Capture,227.25,NO_2
-2026-12-06,Wind Onshore Capture,217.86,NO_2
-2026-12-07,Wind Onshore Capture,222.98,NO_2
-2026-12-08,Wind Onshore Capture,197.43,NO_2
-2026-12-09,Wind Onshore Capture,195.33,NO_2
-2026-12-10,Wind Onshore Capture,169.49,NO_2
-2026-12-01,Wind Offshore Generation,0.0,NO_2
-2026-12-02,Wind Offshore Generation,0.0,NO_2
-2026-12-03,Wind Offshore Generation,0.0,NO_2
-2026-12-04,Wind Offshore Generation,0.0,NO_2
-2026-12-05,Wind Offshore Generation,0.0,NO_2
-2026-12-06,Wind Offshore Generation,0.0,NO_2
-2026-12-07,Wind Offshore Generation,0.0,NO_2
-2026-12-08,Wind Offshore Generation,0.0,NO_2
-2026-12-09,Wind Offshore Generation,0.0,NO_2
-2026-12-10,Wind Offshore Generation,0.0,NO_2
-2026-12-01,Solar Forecast,0.0,NO_2
-2026-12-02,Solar Forecast,0.0,NO_2
-2026-12-03,Solar Forecast,0.0,NO_2
-2026-12-04,Solar Forecast,0.0,NO_2
-2026-12-05,Solar Forecast,0.0,NO_2
-2026-12-06,Solar Forecast,0.0,NO_2
-2026-12-07,Solar Forecast,0.0,NO_2
-2026-12-08,Solar Forecast,0.0,NO_2
-2026-12-09,Solar Forecast,0.0,NO_2
-2026-12-10,Solar Forecast,0.0,NO_2
-2026-12-01,Wind Onshore Forecast,82012.55,NO_2
-2026-12-02,Wind Onshore Forecast,60158.45,NO_2
-2026-12-03,Wind Onshore Forecast,33718.13,NO_2
-2026-12-04,Wind Onshore Forecast,11388.45,NO_2
-2026-12-05,Wind Onshore Forecast,53141.88,NO_2
-2026-12-06,Wind Onshore Forecast,34512.23,NO_2
-2026-12-07,Wind Onshore Forecast,46611.43,NO_2
-2026-12-08,Wind Onshore Forecast,28554.22,NO_2
-2026-12-09,Wind Onshore Forecast,45873.75,NO_2
-2026-12-10,Wind Onshore Forecast,65206.48,NO_2
-2026-12-01,Wind Offshore Forecast,0.0,NO_2
-2026-12-02,Wind Offshore Forecast,0.0,NO_2
-2026-12-03,Wind Offshore Forecast,0.0,NO_2
-2026-12-04,Wind Offshore Forecast,0.0,NO_2
-2026-12-05,Wind Offshore Forecast,0.0,NO_2
-2026-12-06,Wind Offshore Forecast,0.0,NO_2
-2026-12-07,Wind Offshore Forecast,0.0,NO_2
-2026-12-08,Wind Offshore Forecast,0.0,NO_2
-2026-12-09,Wind Offshore Forecast,0.0,NO_2
-2026-12-10,Wind Offshore Forecast,0.0,NO_2
-2026-12-01,Baseload,166.86,NO_3
-2026-12-02,Baseload,110.49,NO_3
+2026-12-11,Wind Onshore Forecast,17138.38,NO_1
+2026-12-02,Baseload,118.13,NO_3
 2026-12-03,Baseload,109.58,NO_3
 2026-12-04,Baseload,179.09,NO_3
 2026-12-05,Baseload,130.41,NO_3
@@ -540246,7 +540388,7 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,134.61,NO_3
 2026-12-09,Baseload,143.7,NO_3
 2026-12-10,Baseload,138.22,NO_3
-2026-12-01,Solar Generation,0.0,NO_3
+2026-12-11,Baseload,163.22,NO_3
 2026-12-02,Solar Generation,0.0,NO_3
 2026-12-03,Solar Generation,0.0,NO_3
 2026-12-04,Solar Generation,0.0,NO_3
@@ -540256,8 +540398,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Generation,0.0,NO_3
 2026-12-09,Solar Generation,0.0,NO_3
 2026-12-10,Solar Generation,0.0,NO_3
-2026-12-01,Wind Onshore Generation,98060.78,NO_3
-2026-12-02,Wind Onshore Generation,109373.69,NO_3
+2026-12-11,Solar Generation,0.0,NO_3
+2026-12-02,Wind Onshore Generation,88591.03,NO_3
 2026-12-03,Wind Onshore Generation,156458.46,NO_3
 2026-12-04,Wind Onshore Generation,147211.45,NO_3
 2026-12-05,Wind Onshore Generation,106003.18,NO_3
@@ -540265,9 +540407,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Generation,162443.11,NO_3
 2026-12-08,Wind Onshore Generation,75962.48,NO_3
 2026-12-09,Wind Onshore Generation,100204.17,NO_3
-2026-12-10,Wind Onshore Generation,22898.92,NO_3
-2026-12-01,Wind Onshore Capture,169.99,NO_3
-2026-12-02,Wind Onshore Capture,113.77,NO_3
+2026-12-10,Wind Onshore Generation,117512.57,NO_3
+2026-12-11,Wind Onshore Generation,13175.78,NO_3
+2026-12-02,Wind Onshore Capture,119.07,NO_3
 2026-12-03,Wind Onshore Capture,109.78,NO_3
 2026-12-04,Wind Onshore Capture,177.2,NO_3
 2026-12-05,Wind Onshore Capture,131.05,NO_3
@@ -540275,8 +540417,8 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Capture,132.78,NO_3
 2026-12-08,Wind Onshore Capture,126.96,NO_3
 2026-12-09,Wind Onshore Capture,142.01,NO_3
-2026-12-10,Wind Onshore Capture,121.93,NO_3
-2026-12-01,Solar Forecast,0.0,NO_3
+2026-12-10,Wind Onshore Capture,136.94,NO_3
+2026-12-11,Wind Onshore Capture,145.15,NO_3
 2026-12-02,Solar Forecast,0.0,NO_3
 2026-12-03,Solar Forecast,0.0,NO_3
 2026-12-04,Solar Forecast,0.0,NO_3
@@ -540286,8 +540428,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,0.0,NO_3
 2026-12-09,Solar Forecast,0.0,NO_3
 2026-12-10,Solar Forecast,0.0,NO_3
-2026-12-01,Wind Onshore Forecast,91263.26,NO_3
-2026-12-02,Wind Onshore Forecast,106959.53,NO_3
+2026-12-11,Solar Forecast,0.0,NO_3
+2026-12-02,Wind Onshore Forecast,86661.99,NO_3
 2026-12-03,Wind Onshore Forecast,160056.06,NO_3
 2026-12-04,Wind Onshore Forecast,152231.63,NO_3
 2026-12-05,Wind Onshore Forecast,114164.91,NO_3
@@ -540296,38 +540438,78 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,75856.84,NO_3
 2026-12-09,Wind Onshore Forecast,110120.97,NO_3
 2026-12-10,Wind Onshore Forecast,138072.57,NO_3
-2026-12-01,Baseload,193.93,NO_5
-2026-12-02,Baseload,214.07,NO_5
-2026-12-03,Baseload,233.58,NO_5
-2026-12-04,Baseload,365.74,NO_5
-2026-12-05,Baseload,208.52,NO_5
-2026-12-06,Baseload,212.71,NO_5
-2026-12-07,Baseload,215.5,NO_5
-2026-12-08,Baseload,218.4,NO_5
-2026-12-09,Baseload,190.73,NO_5
-2026-12-10,Baseload,183.0,NO_5
-2026-12-01,Solar Forecast,0.0,NO_5
-2026-12-02,Solar Forecast,0.0,NO_5
-2026-12-03,Solar Forecast,0.0,NO_5
-2026-12-04,Solar Forecast,0.0,NO_5
-2026-12-05,Solar Forecast,0.0,NO_5
-2026-12-06,Solar Forecast,0.0,NO_5
-2026-12-07,Solar Forecast,0.0,NO_5
-2026-12-08,Solar Forecast,0.0,NO_5
-2026-12-09,Solar Forecast,0.0,NO_5
-2026-12-10,Solar Forecast,0.0,NO_5
-2026-12-01,Wind Onshore Forecast,0.0,NO_5
-2026-12-02,Wind Onshore Forecast,0.0,NO_5
-2026-12-03,Wind Onshore Forecast,0.0,NO_5
-2026-12-04,Wind Onshore Forecast,0.0,NO_5
-2026-12-05,Wind Onshore Forecast,0.0,NO_5
-2026-12-06,Wind Onshore Forecast,0.0,NO_5
-2026-12-07,Wind Onshore Forecast,0.0,NO_5
-2026-12-08,Wind Onshore Forecast,0.0,NO_5
-2026-12-09,Wind Onshore Forecast,0.0,NO_5
-2026-12-10,Wind Onshore Forecast,0.0,NO_5
-2026-12-01,Baseload,26.76,NO_4
-2026-12-02,Baseload,30.01,NO_4
+2026-12-11,Wind Onshore Forecast,26164.35,NO_3
+2026-12-02,Baseload,230.71,NO_2
+2026-12-03,Baseload,237.64,NO_2
+2026-12-04,Baseload,380.02,NO_2
+2026-12-05,Baseload,224.64,NO_2
+2026-12-06,Baseload,228.18,NO_2
+2026-12-07,Baseload,229.66,NO_2
+2026-12-08,Baseload,229.97,NO_2
+2026-12-09,Baseload,195.92,NO_2
+2026-12-10,Baseload,185.98,NO_2
+2026-12-11,Baseload,186.43,NO_2
+2026-12-02,Wind Onshore Generation,39520.55,NO_2
+2026-12-03,Wind Onshore Generation,38145.08,NO_2
+2026-12-04,Wind Onshore Generation,11413.49,NO_2
+2026-12-05,Wind Onshore Generation,55615.41,NO_2
+2026-12-06,Wind Onshore Generation,32443.36,NO_2
+2026-12-07,Wind Onshore Generation,48175.32,NO_2
+2026-12-08,Wind Onshore Generation,27761.11,NO_2
+2026-12-09,Wind Onshore Generation,49621.37,NO_2
+2026-12-10,Wind Onshore Generation,62763.32,NO_2
+2026-12-11,Wind Onshore Generation,29652.0,NO_2
+2026-12-02,Wind Onshore Capture,233.17,NO_2
+2026-12-03,Wind Onshore Capture,234.96,NO_2
+2026-12-04,Wind Onshore Capture,349.83,NO_2
+2026-12-05,Wind Onshore Capture,227.25,NO_2
+2026-12-06,Wind Onshore Capture,217.86,NO_2
+2026-12-07,Wind Onshore Capture,222.98,NO_2
+2026-12-08,Wind Onshore Capture,197.43,NO_2
+2026-12-09,Wind Onshore Capture,195.33,NO_2
+2026-12-10,Wind Onshore Capture,183.54,NO_2
+2026-12-11,Wind Onshore Capture,165.63,NO_2
+2026-12-02,Wind Offshore Generation,0.0,NO_2
+2026-12-03,Wind Offshore Generation,0.0,NO_2
+2026-12-04,Wind Offshore Generation,0.0,NO_2
+2026-12-05,Wind Offshore Generation,0.0,NO_2
+2026-12-06,Wind Offshore Generation,0.0,NO_2
+2026-12-07,Wind Offshore Generation,0.0,NO_2
+2026-12-08,Wind Offshore Generation,0.0,NO_2
+2026-12-09,Wind Offshore Generation,0.0,NO_2
+2026-12-10,Wind Offshore Generation,0.0,NO_2
+2026-12-11,Wind Offshore Generation,0.0,NO_2
+2026-12-02,Solar Forecast,0.0,NO_2
+2026-12-03,Solar Forecast,0.0,NO_2
+2026-12-04,Solar Forecast,0.0,NO_2
+2026-12-05,Solar Forecast,0.0,NO_2
+2026-12-06,Solar Forecast,0.0,NO_2
+2026-12-07,Solar Forecast,0.0,NO_2
+2026-12-08,Solar Forecast,0.0,NO_2
+2026-12-09,Solar Forecast,0.0,NO_2
+2026-12-10,Solar Forecast,0.0,NO_2
+2026-12-11,Solar Forecast,0.0,NO_2
+2026-12-02,Wind Onshore Forecast,37513.33,NO_2
+2026-12-03,Wind Onshore Forecast,33718.13,NO_2
+2026-12-04,Wind Onshore Forecast,11388.45,NO_2
+2026-12-05,Wind Onshore Forecast,53141.88,NO_2
+2026-12-06,Wind Onshore Forecast,34512.23,NO_2
+2026-12-07,Wind Onshore Forecast,46611.43,NO_2
+2026-12-08,Wind Onshore Forecast,28554.22,NO_2
+2026-12-09,Wind Onshore Forecast,45873.75,NO_2
+2026-12-10,Wind Onshore Forecast,65206.48,NO_2
+2026-12-11,Wind Onshore Forecast,49114.02,NO_2
+2026-12-02,Wind Offshore Forecast,0.0,NO_2
+2026-12-03,Wind Offshore Forecast,0.0,NO_2
+2026-12-04,Wind Offshore Forecast,0.0,NO_2
+2026-12-05,Wind Offshore Forecast,0.0,NO_2
+2026-12-06,Wind Offshore Forecast,0.0,NO_2
+2026-12-07,Wind Offshore Forecast,0.0,NO_2
+2026-12-08,Wind Offshore Forecast,0.0,NO_2
+2026-12-09,Wind Offshore Forecast,0.0,NO_2
+2026-12-10,Wind Offshore Forecast,0.0,NO_2
+2026-12-11,Wind Offshore Forecast,0.0,NO_2
+2026-12-02,Baseload,32.37,NO_4
 2026-12-03,Baseload,24.62,NO_4
 2026-12-04,Baseload,21.36,NO_4
 2026-12-05,Baseload,20.06,NO_4
@@ -540336,8 +540518,8 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,28.27,NO_4
 2026-12-09,Baseload,23.5,NO_4
 2026-12-10,Baseload,22.21,NO_4
-2026-12-01,Wind Onshore Generation,48336.33,NO_4
-2026-12-02,Wind Onshore Generation,58338.54,NO_4
+2026-12-11,Baseload,100.26,NO_4
+2026-12-02,Wind Onshore Generation,37962.62,NO_4
 2026-12-03,Wind Onshore Generation,50683.25,NO_4
 2026-12-04,Wind Onshore Generation,77018.92,NO_4
 2026-12-05,Wind Onshore Generation,82053.83,NO_4
@@ -540345,9 +540527,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Generation,57966.23,NO_4
 2026-12-08,Wind Onshore Generation,29358.88,NO_4
 2026-12-09,Wind Onshore Generation,52249.33,NO_4
-2026-12-10,Wind Onshore Generation,10538.12,NO_4
-2026-12-01,Wind Onshore Capture,26.73,NO_4
-2026-12-02,Wind Onshore Capture,29.11,NO_4
+2026-12-10,Wind Onshore Generation,64939.07,NO_4
+2026-12-11,Wind Onshore Generation,7366.46,NO_4
+2026-12-02,Wind Onshore Capture,32.08,NO_4
 2026-12-03,Wind Onshore Capture,24.36,NO_4
 2026-12-04,Wind Onshore Capture,21.36,NO_4
 2026-12-05,Wind Onshore Capture,20.02,NO_4
@@ -540355,8 +540537,8 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Capture,15.54,NO_4
 2026-12-08,Wind Onshore Capture,21.03,NO_4
 2026-12-09,Wind Onshore Capture,23.73,NO_4
-2026-12-10,Wind Onshore Capture,18.41,NO_4
-2026-12-01,Solar Forecast,0.0,NO_4
+2026-12-10,Wind Onshore Capture,22.26,NO_4
+2026-12-11,Wind Onshore Capture,41.23,NO_4
 2026-12-02,Solar Forecast,0.0,NO_4
 2026-12-03,Solar Forecast,0.0,NO_4
 2026-12-04,Solar Forecast,0.0,NO_4
@@ -540366,8 +540548,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,0.0,NO_4
 2026-12-09,Solar Forecast,0.0,NO_4
 2026-12-10,Solar Forecast,0.0,NO_4
-2026-12-01,Wind Onshore Forecast,58534.82,NO_4
-2026-12-02,Wind Onshore Forecast,59383.18,NO_4
+2026-12-11,Solar Forecast,0.0,NO_4
+2026-12-02,Wind Onshore Forecast,37372.0,NO_4
 2026-12-03,Wind Onshore Forecast,51071.2,NO_4
 2026-12-04,Wind Onshore Forecast,74331.79,NO_4
 2026-12-05,Wind Onshore Forecast,81506.92,NO_4
@@ -540376,8 +540558,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,29911.91,NO_4
 2026-12-09,Wind Onshore Forecast,56721.97,NO_4
 2026-12-10,Wind Onshore Forecast,65752.79,NO_4
-2026-12-01,Baseload,77.7,SE_2
-2026-12-02,Baseload,17.97,SE_2
+2026-12-11,Wind Onshore Forecast,15858.08,NO_4
+2026-12-02,Baseload,18.41,SE_2
 2026-12-03,Baseload,8.06,SE_2
 2026-12-04,Baseload,2.53,SE_2
 2026-12-05,Baseload,11.43,SE_2
@@ -540386,8 +540568,8 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,12.27,SE_2
 2026-12-09,Baseload,55.52,SE_2
 2026-12-10,Baseload,51.99,SE_2
-2026-12-01,Solar Generation,8.7,SE_2
-2026-12-02,Solar Generation,1.88,SE_2
+2026-12-11,Baseload,112.98,SE_2
+2026-12-02,Solar Generation,1.73,SE_2
 2026-12-03,Solar Generation,13.52,SE_2
 2026-12-04,Solar Generation,7.27,SE_2
 2026-12-05,Solar Generation,8.64,SE_2
@@ -540395,9 +540577,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Generation,7.97,SE_2
 2026-12-08,Solar Generation,10.34,SE_2
 2026-12-09,Solar Generation,5.27,SE_2
-2026-12-10,Solar Generation,0.92,SE_2
-2026-12-01,Solar Capture,81.14,SE_2
-2026-12-02,Solar Capture,19.2,SE_2
+2026-12-10,Solar Generation,10.14,SE_2
+2026-12-11,Solar Generation,0.58,SE_2
+2026-12-02,Solar Capture,19.23,SE_2
 2026-12-03,Solar Capture,5.62,SE_2
 2026-12-04,Solar Capture,1.11,SE_2
 2026-12-05,Solar Capture,17.04,SE_2
@@ -540405,9 +540587,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Capture,3.02,SE_2
 2026-12-08,Solar Capture,5.28,SE_2
 2026-12-09,Solar Capture,29.95,SE_2
-2026-12-10,Solar Capture,35.22,SE_2
-2026-12-01,Wind Onshore Generation,246186.1,SE_2
-2026-12-02,Wind Onshore Generation,418726.49,SE_2
+2026-12-10,Solar Capture,50.45,SE_2
+2026-12-11,Solar Capture,81.47,SE_2
+2026-12-02,Wind Onshore Generation,281392.42,SE_2
 2026-12-03,Wind Onshore Generation,505476.51,SE_2
 2026-12-04,Wind Onshore Generation,415153.7,SE_2
 2026-12-05,Wind Onshore Generation,271959.74,SE_2
@@ -540415,9 +540597,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Generation,549792.6,SE_2
 2026-12-08,Wind Onshore Generation,502974.26,SE_2
 2026-12-09,Wind Onshore Generation,263496.37,SE_2
-2026-12-10,Wind Onshore Generation,37479.42,SE_2
-2026-12-01,Wind Onshore Capture,67.73,SE_2
-2026-12-02,Wind Onshore Capture,17.63,SE_2
+2026-12-10,Wind Onshore Generation,138973.44,SE_2
+2026-12-11,Wind Onshore Generation,56166.24,SE_2
+2026-12-02,Wind Onshore Capture,18.27,SE_2
 2026-12-03,Wind Onshore Capture,7.94,SE_2
 2026-12-04,Wind Onshore Capture,2.58,SE_2
 2026-12-05,Wind Onshore Capture,9.69,SE_2
@@ -540425,9 +540607,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Capture,2.92,SE_2
 2026-12-08,Wind Onshore Capture,7.18,SE_2
 2026-12-09,Wind Onshore Capture,35.16,SE_2
-2026-12-10,Wind Onshore Capture,34.96,SE_2
-2026-12-01,Solar Forecast,7.7,SE_2
-2026-12-02,Solar Forecast,1.96,SE_2
+2026-12-10,Wind Onshore Capture,49.74,SE_2
+2026-12-11,Wind Onshore Capture,86.49,SE_2
+2026-12-02,Solar Forecast,1.81,SE_2
 2026-12-03,Solar Forecast,13.22,SE_2
 2026-12-04,Solar Forecast,7.23,SE_2
 2026-12-05,Solar Forecast,8.65,SE_2
@@ -540436,8 +540618,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,10.42,SE_2
 2026-12-09,Solar Forecast,4.99,SE_2
 2026-12-10,Solar Forecast,11.48,SE_2
-2026-12-01,Wind Onshore Forecast,254223.86,SE_2
-2026-12-02,Wind Onshore Forecast,411147.56,SE_2
+2026-12-11,Solar Forecast,4.63,SE_2
+2026-12-02,Wind Onshore Forecast,277785.63,SE_2
 2026-12-03,Wind Onshore Forecast,510388.48,SE_2
 2026-12-04,Wind Onshore Forecast,410210.46,SE_2
 2026-12-05,Wind Onshore Forecast,266637.36,SE_2
@@ -540446,8 +540628,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,500512.87,SE_2
 2026-12-09,Wind Onshore Forecast,261497.71,SE_2
 2026-12-10,Wind Onshore Forecast,139523.12,SE_2
-2026-12-01,Baseload,70.56,SE_1
-2026-12-02,Baseload,20.73,SE_1
+2026-12-11,Wind Onshore Forecast,247266.38,SE_2
+2026-12-02,Baseload,21.18,SE_1
 2026-12-03,Baseload,15.58,SE_1
 2026-12-04,Baseload,17.32,SE_1
 2026-12-05,Baseload,11.86,SE_1
@@ -540456,8 +540638,8 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,14.13,SE_1
 2026-12-09,Baseload,48.56,SE_1
 2026-12-10,Baseload,45.71,SE_1
-2026-12-01,Solar Generation,1.54,SE_1
-2026-12-02,Solar Generation,1.1,SE_1
+2026-12-11,Baseload,110.59,SE_1
+2026-12-02,Solar Generation,0.82,SE_1
 2026-12-03,Solar Generation,1.98,SE_1
 2026-12-04,Solar Generation,2.14,SE_1
 2026-12-05,Solar Generation,2.11,SE_1
@@ -540465,9 +540647,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Generation,2.31,SE_1
 2026-12-08,Solar Generation,2.05,SE_1
 2026-12-09,Solar Generation,0.82,SE_1
-2026-12-10,Solar Generation,0.15,SE_1
-2026-12-01,Solar Capture,70.02,SE_1
-2026-12-02,Solar Capture,21.13,SE_1
+2026-12-10,Solar Generation,0.84,SE_1
+2026-12-11,Solar Generation,0.22,SE_1
+2026-12-02,Solar Capture,21.55,SE_1
 2026-12-03,Solar Capture,16.2,SE_1
 2026-12-04,Solar Capture,18.22,SE_1
 2026-12-05,Solar Capture,12.69,SE_1
@@ -540475,9 +540657,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Capture,4.22,SE_1
 2026-12-08,Solar Capture,8.8,SE_1
 2026-12-09,Solar Capture,48.02,SE_1
-2026-12-10,Solar Capture,31.26,SE_1
-2026-12-01,Wind Onshore Generation,8518.77,SE_1
-2026-12-02,Wind Onshore Generation,119784.2,SE_1
+2026-12-10,Solar Capture,45.53,SE_1
+2026-12-11,Solar Capture,78.41,SE_1
+2026-12-02,Wind Onshore Generation,99683.49,SE_1
 2026-12-03,Wind Onshore Generation,203335.24,SE_1
 2026-12-04,Wind Onshore Generation,235237.84,SE_1
 2026-12-05,Wind Onshore Generation,217899.56,SE_1
@@ -540485,9 +540667,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Generation,225438.32,SE_1
 2026-12-08,Wind Onshore Generation,196936.82,SE_1
 2026-12-09,Wind Onshore Generation,95264.39,SE_1
-2026-12-10,Wind Onshore Generation,8420.28,SE_1
-2026-12-01,Wind Onshore Capture,47.56,SE_1
-2026-12-02,Wind Onshore Capture,20.39,SE_1
+2026-12-10,Wind Onshore Generation,56896.07,SE_1
+2026-12-11,Wind Onshore Generation,18215.13,SE_1
+2026-12-02,Wind Onshore Capture,20.94,SE_1
 2026-12-03,Wind Onshore Capture,15.65,SE_1
 2026-12-04,Wind Onshore Capture,17.27,SE_1
 2026-12-05,Wind Onshore Capture,11.73,SE_1
@@ -540495,9 +540677,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Capture,4.22,SE_1
 2026-12-08,Wind Onshore Capture,9.91,SE_1
 2026-12-09,Wind Onshore Capture,27.04,SE_1
-2026-12-10,Wind Onshore Capture,31.8,SE_1
-2026-12-01,Solar Forecast,1.51,SE_1
-2026-12-02,Solar Forecast,1.29,SE_1
+2026-12-10,Wind Onshore Capture,47.31,SE_1
+2026-12-11,Wind Onshore Capture,76.26,SE_1
+2026-12-02,Solar Forecast,1.01,SE_1
 2026-12-03,Solar Forecast,1.66,SE_1
 2026-12-04,Solar Forecast,2.04,SE_1
 2026-12-05,Solar Forecast,2.12,SE_1
@@ -540506,8 +540688,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,2.61,SE_1
 2026-12-09,Solar Forecast,0.79,SE_1
 2026-12-10,Solar Forecast,0.96,SE_1
-2026-12-01,Wind Onshore Forecast,13600.45,SE_1
-2026-12-02,Wind Onshore Forecast,107362.4,SE_1
+2026-12-11,Solar Forecast,0.85,SE_1
+2026-12-02,Wind Onshore Forecast,83752.87,SE_1
 2026-12-03,Wind Onshore Forecast,202550.57,SE_1
 2026-12-04,Wind Onshore Forecast,240623.43,SE_1
 2026-12-05,Wind Onshore Forecast,223583.28,SE_1
@@ -540516,8 +540698,38 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,199549.3,SE_1
 2026-12-09,Wind Onshore Forecast,97585.99,SE_1
 2026-12-10,Wind Onshore Forecast,49667.04,SE_1
-2026-12-01,Baseload,156.71,SE_4
-2026-12-02,Baseload,201.26,SE_4
+2026-12-11,Wind Onshore Forecast,62268.68,SE_1
+2026-12-02,Baseload,227.08,NO_5
+2026-12-03,Baseload,233.58,NO_5
+2026-12-04,Baseload,365.74,NO_5
+2026-12-05,Baseload,208.52,NO_5
+2026-12-06,Baseload,212.71,NO_5
+2026-12-07,Baseload,215.5,NO_5
+2026-12-08,Baseload,218.4,NO_5
+2026-12-09,Baseload,190.73,NO_5
+2026-12-10,Baseload,183.0,NO_5
+2026-12-11,Baseload,184.17,NO_5
+2026-12-02,Solar Forecast,0.0,NO_5
+2026-12-03,Solar Forecast,0.0,NO_5
+2026-12-04,Solar Forecast,0.0,NO_5
+2026-12-05,Solar Forecast,0.0,NO_5
+2026-12-06,Solar Forecast,0.0,NO_5
+2026-12-07,Solar Forecast,0.0,NO_5
+2026-12-08,Solar Forecast,0.0,NO_5
+2026-12-09,Solar Forecast,0.0,NO_5
+2026-12-10,Solar Forecast,0.0,NO_5
+2026-12-11,Solar Forecast,0.0,NO_5
+2026-12-02,Wind Onshore Forecast,0.0,NO_5
+2026-12-03,Wind Onshore Forecast,0.0,NO_5
+2026-12-04,Wind Onshore Forecast,0.0,NO_5
+2026-12-05,Wind Onshore Forecast,0.0,NO_5
+2026-12-06,Wind Onshore Forecast,0.0,NO_5
+2026-12-07,Wind Onshore Forecast,0.0,NO_5
+2026-12-08,Wind Onshore Forecast,0.0,NO_5
+2026-12-09,Wind Onshore Forecast,0.0,NO_5
+2026-12-10,Wind Onshore Forecast,0.0,NO_5
+2026-12-11,Wind Onshore Forecast,0.0,NO_5
+2026-12-02,Baseload,228.63,SE_4
 2026-12-03,Baseload,272.41,SE_4
 2026-12-04,Baseload,484.67,SE_4
 2026-12-05,Baseload,261.74,SE_4
@@ -540526,8 +540738,8 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,226.53,SE_4
 2026-12-09,Baseload,211.24,SE_4
 2026-12-10,Baseload,194.94,SE_4
-2026-12-01,Solar Generation,303.03,SE_4
-2026-12-02,Solar Generation,193.17,SE_4
+2026-12-11,Baseload,188.02,SE_4
+2026-12-02,Solar Generation,185.14,SE_4
 2026-12-03,Solar Generation,1613.22,SE_4
 2026-12-04,Solar Generation,573.08,SE_4
 2026-12-05,Solar Generation,416.64,SE_4
@@ -540535,9 +540747,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Generation,290.92,SE_4
 2026-12-08,Solar Generation,1731.32,SE_4
 2026-12-09,Solar Generation,267.64,SE_4
-2026-12-10,Solar Generation,6.06,SE_4
-2026-12-01,Solar Capture,168.83,SE_4
-2026-12-02,Solar Capture,214.48,SE_4
+2026-12-10,Solar Generation,717.16,SE_4
+2026-12-11,Solar Generation,16.8,SE_4
+2026-12-02,Solar Capture,218.25,SE_4
 2026-12-03,Solar Capture,325.12,SE_4
 2026-12-04,Solar Capture,591.29,SE_4
 2026-12-05,Solar Capture,262.65,SE_4
@@ -540545,29 +540757,29 @@ Date,Metric,Price,Country
 2026-12-07,Solar Capture,299.48,SE_4
 2026-12-08,Solar Capture,298.61,SE_4
 2026-12-09,Solar Capture,239.88,SE_4
-2026-12-10,Solar Capture,162.54,SE_4
-2026-12-01,Wind Onshore Generation,89194.2,SE_4
-2026-12-02,Wind Onshore Generation,123961.05,SE_4
+2026-12-10,Solar Capture,212.99,SE_4
+2026-12-11,Solar Capture,158.96,SE_4
+2026-12-02,Wind Onshore Generation,88931.47,SE_4
 2026-12-03,Wind Onshore Generation,82886.32,SE_4
 2026-12-04,Wind Onshore Generation,36050.4,SE_4
 2026-12-05,Wind Onshore Generation,39792.27,SE_4
 2026-12-06,Wind Onshore Generation,29973.28,SE_4
 2026-12-07,Wind Onshore Generation,89822.33,SE_4
-2026-12-08,Wind Onshore Generation,114223.06,SE_4
-2026-12-09,Wind Onshore Generation,31112.47,SE_4
-2026-12-10,Wind Onshore Generation,16915.03,SE_4
-2026-12-01,Wind Onshore Capture,156.55,SE_4
-2026-12-02,Wind Onshore Capture,200.72,SE_4
+2026-12-08,Wind Onshore Generation,114306.6,SE_4
+2026-12-09,Wind Onshore Generation,31002.53,SE_4
+2026-12-10,Wind Onshore Generation,79958.13,SE_4
+2026-12-11,Wind Onshore Generation,21091.54,SE_4
+2026-12-02,Wind Onshore Capture,229.4,SE_4
 2026-12-03,Wind Onshore Capture,267.08,SE_4
 2026-12-04,Wind Onshore Capture,442.23,SE_4
 2026-12-05,Wind Onshore Capture,265.37,SE_4
 2026-12-06,Wind Onshore Capture,235.44,SE_4
 2026-12-07,Wind Onshore Capture,266.29,SE_4
-2026-12-08,Wind Onshore Capture,221.53,SE_4
-2026-12-09,Wind Onshore Capture,207.37,SE_4
-2026-12-10,Wind Onshore Capture,159.0,SE_4
-2026-12-01,Solar Forecast,311.79,SE_4
-2026-12-02,Solar Forecast,192.24,SE_4
+2026-12-08,Wind Onshore Capture,221.64,SE_4
+2026-12-09,Wind Onshore Capture,207.36,SE_4
+2026-12-10,Wind Onshore Capture,192.49,SE_4
+2026-12-11,Wind Onshore Capture,158.55,SE_4
+2026-12-02,Solar Forecast,184.2,SE_4
 2026-12-03,Solar Forecast,1599.1,SE_4
 2026-12-04,Solar Forecast,657.08,SE_4
 2026-12-05,Solar Forecast,399.36,SE_4
@@ -540576,8 +540788,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,1730.62,SE_4
 2026-12-09,Solar Forecast,268.12,SE_4
 2026-12-10,Solar Forecast,868.22,SE_4
-2026-12-01,Wind Onshore Forecast,91976.41,SE_4
-2026-12-02,Wind Onshore Forecast,126891.07,SE_4
+2026-12-11,Solar Forecast,1332.41,SE_4
+2026-12-02,Wind Onshore Forecast,91612.11,SE_4
 2026-12-03,Wind Onshore Forecast,87021.98,SE_4
 2026-12-04,Wind Onshore Forecast,35580.79,SE_4
 2026-12-05,Wind Onshore Forecast,40663.33,SE_4
@@ -540586,8 +540798,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,110253.7,SE_4
 2026-12-09,Wind Onshore Forecast,29060.59,SE_4
 2026-12-10,Wind Onshore Forecast,88840.44,SE_4
-2026-12-01,Baseload,133.66,SE_3
-2026-12-02,Baseload,128.39,SE_3
+2026-12-11,Wind Onshore Forecast,96643.3,SE_4
+2026-12-02,Baseload,141.27,SE_3
 2026-12-03,Baseload,174.12,SE_3
 2026-12-04,Baseload,301.63,SE_3
 2026-12-05,Baseload,156.92,SE_3
@@ -540596,8 +540808,8 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,132.1,SE_3
 2026-12-09,Baseload,188.29,SE_3
 2026-12-10,Baseload,132.49,SE_3
-2026-12-01,Solar Generation,414.83,SE_3
-2026-12-02,Solar Generation,401.4,SE_3
+2026-12-11,Baseload,156.87,SE_3
+2026-12-02,Solar Generation,390.91,SE_3
 2026-12-03,Solar Generation,2511.04,SE_3
 2026-12-04,Solar Generation,1668.26,SE_3
 2026-12-05,Solar Generation,855.88,SE_3
@@ -540605,9 +540817,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Generation,904.99,SE_3
 2026-12-08,Solar Generation,2399.3,SE_3
 2026-12-09,Solar Generation,1032.42,SE_3
-2026-12-10,Solar Generation,13.32,SE_3
-2026-12-01,Solar Capture,140.91,SE_3
-2026-12-02,Solar Capture,132.98,SE_3
+2026-12-10,Solar Generation,1618.69,SE_3
+2026-12-11,Solar Generation,15.24,SE_3
+2026-12-02,Solar Capture,134.03,SE_3
 2026-12-03,Solar Capture,209.4,SE_3
 2026-12-04,Solar Capture,366.77,SE_3
 2026-12-05,Solar Capture,158.0,SE_3
@@ -540615,9 +540827,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Capture,167.13,SE_3
 2026-12-08,Solar Capture,166.29,SE_3
 2026-12-09,Solar Capture,244.05,SE_3
-2026-12-10,Solar Capture,113.34,SE_3
-2026-12-01,Wind Onshore Generation,255807.35,SE_3
-2026-12-02,Wind Onshore Generation,282994.28,SE_3
+2026-12-10,Solar Capture,140.72,SE_3
+2026-12-11,Solar Capture,130.08,SE_3
+2026-12-02,Wind Onshore Generation,195451.61,SE_3
 2026-12-03,Wind Onshore Generation,220332.32,SE_3
 2026-12-04,Wind Onshore Generation,105311.44,SE_3
 2026-12-05,Wind Onshore Generation,231479.1,SE_3
@@ -540625,9 +540837,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Generation,257571.22,SE_3
 2026-12-08,Wind Onshore Generation,252282.72,SE_3
 2026-12-09,Wind Onshore Generation,80238.04,SE_3
-2026-12-10,Wind Onshore Generation,25094.02,SE_3
-2026-12-01,Wind Onshore Capture,132.96,SE_3
-2026-12-02,Wind Onshore Capture,125.47,SE_3
+2026-12-10,Wind Onshore Generation,157332.02,SE_3
+2026-12-11,Wind Onshore Generation,44086.85,SE_3
+2026-12-02,Wind Onshore Capture,139.68,SE_3
 2026-12-03,Wind Onshore Capture,174.06,SE_3
 2026-12-04,Wind Onshore Capture,278.77,SE_3
 2026-12-05,Wind Onshore Capture,158.38,SE_3
@@ -540635,9 +540847,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Capture,149.7,SE_3
 2026-12-08,Wind Onshore Capture,125.22,SE_3
 2026-12-09,Wind Onshore Capture,182.0,SE_3
-2026-12-10,Wind Onshore Capture,108.23,SE_3
-2026-12-01,Solar Forecast,356.44,SE_3
-2026-12-02,Solar Forecast,355.59,SE_3
+2026-12-10,Wind Onshore Capture,133.62,SE_3
+2026-12-11,Wind Onshore Capture,128.68,SE_3
+2026-12-02,Solar Forecast,345.26,SE_3
 2026-12-03,Solar Forecast,2554.18,SE_3
 2026-12-04,Solar Forecast,1561.43,SE_3
 2026-12-05,Solar Forecast,765.81,SE_3
@@ -540646,8 +540858,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,2383.3,SE_3
 2026-12-09,Solar Forecast,918.65,SE_3
 2026-12-10,Solar Forecast,1678.93,SE_3
-2026-12-01,Wind Onshore Forecast,260308.72,SE_3
-2026-12-02,Wind Onshore Forecast,288631.06,SE_3
+2026-12-11,Solar Forecast,977.05,SE_3
+2026-12-02,Wind Onshore Forecast,200421.82,SE_3
 2026-12-03,Wind Onshore Forecast,226777.56,SE_3
 2026-12-04,Wind Onshore Forecast,102968.14,SE_3
 2026-12-05,Wind Onshore Forecast,233981.87,SE_3
@@ -540656,216 +540868,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,248547.29,SE_3
 2026-12-09,Wind Onshore Forecast,77437.52,SE_3
 2026-12-10,Wind Onshore Forecast,157651.1,SE_3
-2026-12-01,Baseload,260.54,BG
-2026-12-02,Baseload,312.52,BG
-2026-12-03,Baseload,477.02,BG
-2026-12-04,Baseload,482.69,BG
-2026-12-05,Baseload,297.59,BG
-2026-12-06,Baseload,270.48,BG
-2026-12-07,Baseload,453.98,BG
-2026-12-08,Baseload,347.89,BG
-2026-12-09,Baseload,329.93,BG
-2026-12-10,Baseload,468.01,BG
-2026-12-11,Baseload,284.14,BG
-2026-12-01,Solar Generation,9019.67,BG
-2026-12-02,Solar Generation,11612.94,BG
-2026-12-03,Solar Generation,19415.59,BG
-2026-12-04,Solar Generation,14490.71,BG
-2026-12-05,Solar Generation,9869.07,BG
-2026-12-06,Solar Generation,12439.47,BG
-2026-12-07,Solar Generation,16635.2,BG
-2026-12-08,Solar Generation,20589.5,BG
-2026-12-09,Solar Generation,15717.62,BG
-2026-12-01,Solar Capture,263.95,BG
-2026-12-02,Solar Capture,337.26,BG
-2026-12-03,Solar Capture,567.29,BG
-2026-12-04,Solar Capture,620.37,BG
-2026-12-05,Solar Capture,321.26,BG
-2026-12-06,Solar Capture,280.3,BG
-2026-12-07,Solar Capture,562.16,BG
-2026-12-08,Solar Capture,345.86,BG
-2026-12-09,Solar Capture,306.05,BG
-2026-12-01,Wind Onshore Generation,9651.74,BG
-2026-12-02,Wind Onshore Generation,12017.74,BG
-2026-12-03,Wind Onshore Generation,9792.41,BG
-2026-12-04,Wind Onshore Generation,10109.62,BG
-2026-12-05,Wind Onshore Generation,8644.79,BG
-2026-12-06,Wind Onshore Generation,11101.75,BG
-2026-12-07,Wind Onshore Generation,6266.73,BG
-2026-12-08,Wind Onshore Generation,7450.12,BG
-2026-12-09,Wind Onshore Generation,4651.4,BG
-2026-12-01,Wind Onshore Capture,260.23,BG
-2026-12-02,Wind Onshore Capture,313.16,BG
-2026-12-03,Wind Onshore Capture,475.86,BG
-2026-12-04,Wind Onshore Capture,469.64,BG
-2026-12-05,Wind Onshore Capture,301.88,BG
-2026-12-06,Wind Onshore Capture,269.4,BG
-2026-12-07,Wind Onshore Capture,414.01,BG
-2026-12-08,Wind Onshore Capture,353.4,BG
-2026-12-09,Wind Onshore Capture,332.06,BG
-2026-12-01,Solar Forecast,15410.0,BG
-2026-12-02,Solar Forecast,13213.0,BG
-2026-12-03,Solar Forecast,13624.0,BG
-2026-12-04,Solar Forecast,11965.0,BG
-2026-12-05,Solar Forecast,13090.0,BG
-2026-12-06,Solar Forecast,13030.0,BG
-2026-12-07,Solar Forecast,13379.0,BG
-2026-12-08,Solar Forecast,13725.0,BG
-2026-12-09,Solar Forecast,13823.0,BG
-2026-12-10,Solar Forecast,8464.0,BG
-2026-12-01,Wind Onshore Forecast,10831.0,BG
-2026-12-02,Wind Onshore Forecast,13656.0,BG
-2026-12-03,Wind Onshore Forecast,12270.0,BG
-2026-12-04,Wind Onshore Forecast,11471.0,BG
-2026-12-05,Wind Onshore Forecast,10179.0,BG
-2026-12-06,Wind Onshore Forecast,14413.0,BG
-2026-12-07,Wind Onshore Forecast,9830.0,BG
-2026-12-08,Wind Onshore Forecast,7696.0,BG
-2026-12-09,Wind Onshore Forecast,11685.0,BG
-2026-12-10,Wind Onshore Forecast,3510.0,BG
-2026-12-01,Baseload,255.88,HR
-2026-12-02,Baseload,306.08,HR
-2026-12-03,Baseload,532.52,HR
-2026-12-04,Baseload,476.61,HR
-2026-12-05,Baseload,293.86,HR
-2026-12-06,Baseload,270.19,HR
-2026-12-07,Baseload,435.51,HR
-2026-12-08,Baseload,322.17,HR
-2026-12-09,Baseload,323.75,HR
-2026-12-10,Baseload,400.42,HR
-2026-12-01,Solar Generation,7223.2,HR
-2026-12-02,Solar Generation,7536.4,HR
-2026-12-03,Solar Generation,6920.8,HR
-2026-12-04,Solar Generation,6413.2,HR
-2026-12-05,Solar Generation,6165.2,HR
-2026-12-06,Solar Generation,5852.0,HR
-2026-12-07,Solar Generation,6170.4,HR
-2026-12-08,Solar Generation,6411.2,HR
-2026-12-09,Solar Generation,4139.2,HR
-2026-12-10,Solar Generation,0.0,HR
-2026-12-01,Solar Capture,242.71,HR
-2026-12-02,Solar Capture,304.93,HR
-2026-12-03,Solar Capture,616.12,HR
-2026-12-04,Solar Capture,576.56,HR
-2026-12-05,Solar Capture,316.77,HR
-2026-12-06,Solar Capture,267.68,HR
-2026-12-07,Solar Capture,526.49,HR
-2026-12-08,Solar Capture,313.21,HR
-2026-12-09,Solar Capture,312.66,HR
-2026-12-01,Wind Onshore Generation,46285.2,HR
-2026-12-02,Wind Onshore Generation,23513.2,HR
-2026-12-03,Wind Onshore Generation,23504.4,HR
-2026-12-04,Wind Onshore Generation,63141.2,HR
-2026-12-05,Wind Onshore Generation,73946.0,HR
-2026-12-06,Wind Onshore Generation,72794.4,HR
-2026-12-07,Wind Onshore Generation,56422.0,HR
-2026-12-08,Wind Onshore Generation,8118.0,HR
-2026-12-09,Wind Onshore Generation,8805.6,HR
-2026-12-10,Wind Onshore Generation,2443.2,HR
-2026-12-01,Wind Onshore Capture,256.9,HR
-2026-12-02,Wind Onshore Capture,302.62,HR
-2026-12-03,Wind Onshore Capture,546.74,HR
-2026-12-04,Wind Onshore Capture,472.29,HR
-2026-12-05,Wind Onshore Capture,294.35,HR
-2026-12-06,Wind Onshore Capture,269.46,HR
-2026-12-07,Wind Onshore Capture,431.11,HR
-2026-12-08,Wind Onshore Capture,309.28,HR
-2026-12-09,Wind Onshore Capture,342.66,HR
-2026-12-10,Wind Onshore Capture,252.37,HR
-2026-12-01,Solar Forecast,7135.2,HR
-2026-12-02,Solar Forecast,7294.25,HR
-2026-12-03,Solar Forecast,6730.96,HR
-2026-12-04,Solar Forecast,5753.29,HR
-2026-12-05,Solar Forecast,5982.52,HR
-2026-12-06,Solar Forecast,6179.32,HR
-2026-12-07,Solar Forecast,5898.58,HR
-2026-12-08,Solar Forecast,5732.31,HR
-2026-12-09,Solar Forecast,3995.95,HR
-2026-12-10,Solar Forecast,5365.34,HR
-2026-12-01,Wind Onshore Forecast,37380.01,HR
-2026-12-02,Wind Onshore Forecast,19218.28,HR
-2026-12-03,Wind Onshore Forecast,21114.6,HR
-2026-12-04,Wind Onshore Forecast,56006.24,HR
-2026-12-05,Wind Onshore Forecast,71206.15,HR
-2026-12-06,Wind Onshore Forecast,75921.5,HR
-2026-12-07,Wind Onshore Forecast,46152.79,HR
-2026-12-08,Wind Onshore Forecast,6191.46,HR
-2026-12-09,Wind Onshore Forecast,8344.92,HR
-2026-12-10,Wind Onshore Forecast,12259.68,HR
-2026-12-01,Baseload,227.81,GR
-2026-12-02,Baseload,231.04,GR
-2026-12-03,Baseload,280.98,GR
-2026-12-04,Baseload,278.03,GR
-2026-12-05,Baseload,267.74,GR
-2026-12-06,Baseload,241.21,GR
-2026-12-07,Baseload,319.29,GR
-2026-12-08,Baseload,324.8,GR
-2026-12-09,Baseload,323.4,GR
-2026-12-10,Baseload,389.91,GR
-2026-12-11,Baseload,284.14,GR
-2026-12-01,Solar Generation,126692.0,GR
-2026-12-02,Solar Generation,158648.0,GR
-2026-12-03,Solar Generation,162357.0,GR
-2026-12-04,Solar Generation,176916.0,GR
-2026-12-05,Solar Generation,143782.0,GR
-2026-12-06,Solar Generation,107028.0,GR
-2026-12-07,Solar Generation,147340.0,GR
-2026-12-08,Solar Generation,178168.0,GR
-2026-12-09,Solar Generation,158241.0,GR
-2026-12-10,Solar Generation,0.0,GR
-2026-12-01,Solar Capture,193.33,GR
-2026-12-02,Solar Capture,133.8,GR
-2026-12-03,Solar Capture,153.9,GR
-2026-12-04,Solar Capture,96.04,GR
-2026-12-05,Solar Capture,213.68,GR
-2026-12-06,Solar Capture,201.35,GR
-2026-12-07,Solar Capture,215.37,GR
-2026-12-08,Solar Capture,232.61,GR
-2026-12-09,Solar Capture,235.58,GR
-2026-12-01,Wind Onshore Generation,206594.0,GR
-2026-12-02,Wind Onshore Generation,251736.0,GR
-2026-12-03,Wind Onshore Generation,254763.0,GR
-2026-12-04,Wind Onshore Generation,225825.0,GR
-2026-12-05,Wind Onshore Generation,215997.0,GR
-2026-12-06,Wind Onshore Generation,271458.0,GR
-2026-12-07,Wind Onshore Generation,222349.0,GR
-2026-12-08,Wind Onshore Generation,89654.0,GR
-2026-12-09,Wind Onshore Generation,104178.0,GR
-2026-12-10,Wind Onshore Generation,26611.0,GR
-2026-12-01,Wind Onshore Capture,228.32,GR
-2026-12-02,Wind Onshore Capture,231.83,GR
-2026-12-03,Wind Onshore Capture,285.07,GR
-2026-12-04,Wind Onshore Capture,285.55,GR
-2026-12-05,Wind Onshore Capture,271.98,GR
-2026-12-06,Wind Onshore Capture,242.41,GR
-2026-12-07,Wind Onshore Capture,301.34,GR
-2026-12-08,Wind Onshore Capture,334.55,GR
-2026-12-09,Wind Onshore Capture,316.26,GR
-2026-12-10,Wind Onshore Capture,294.42,GR
-2026-12-01,Solar Forecast,138380.0,GR
-2026-12-02,Solar Forecast,164610.0,GR
-2026-12-03,Solar Forecast,166300.0,GR
-2026-12-04,Solar Forecast,178420.0,GR
-2026-12-05,Solar Forecast,142610.0,GR
-2026-12-06,Solar Forecast,121940.0,GR
-2026-12-07,Solar Forecast,150750.0,GR
-2026-12-08,Solar Forecast,172430.0,GR
-2026-12-09,Solar Forecast,156970.0,GR
-2026-12-10,Solar Forecast,69060.0,GR
-2026-12-11,Solar Forecast,0.0,GR
-2026-12-01,Wind Onshore Forecast,272280.0,GR
-2026-12-02,Wind Onshore Forecast,311692.0,GR
-2026-12-03,Wind Onshore Forecast,298898.0,GR
-2026-12-04,Wind Onshore Forecast,250208.0,GR
-2026-12-05,Wind Onshore Forecast,236110.0,GR
-2026-12-06,Wind Onshore Forecast,312080.0,GR
-2026-12-07,Wind Onshore Forecast,254750.0,GR
-2026-12-08,Wind Onshore Forecast,90900.0,GR
-2026-12-09,Wind Onshore Forecast,88080.0,GR
-2026-12-10,Wind Onshore Forecast,127530.0,GR
-2026-12-11,Wind Onshore Forecast,17250.0,GR
-2026-12-01,Baseload,229.37,ES
-2026-12-02,Baseload,223.28,ES
+2026-12-11,Wind Onshore Forecast,233543.54,SE_3
+2026-12-02,Baseload,229.58,ES
 2026-12-03,Baseload,234.59,ES
 2026-12-04,Baseload,239.18,ES
 2026-12-05,Baseload,220.58,ES
@@ -540874,8 +540878,8 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,216.93,ES
 2026-12-09,Baseload,210.12,ES
 2026-12-10,Baseload,207.7,ES
-2026-12-01,Solar Generation,414536.0,ES
-2026-12-02,Solar Generation,433864.0,ES
+2026-12-11,Baseload,201.65,ES
+2026-12-02,Solar Generation,432792.0,ES
 2026-12-03,Solar Generation,360708.0,ES
 2026-12-04,Solar Generation,378724.0,ES
 2026-12-05,Solar Generation,429272.0,ES
@@ -540883,9 +540887,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Generation,480208.0,ES
 2026-12-08,Solar Generation,543632.0,ES
 2026-12-09,Solar Generation,592348.0,ES
-2026-12-10,Solar Generation,1056.0,ES
-2026-12-01,Solar Capture,208.08,ES
-2026-12-02,Solar Capture,195.8,ES
+2026-12-10,Solar Generation,605692.0,ES
+2026-12-11,Solar Generation,4000.0,ES
+2026-12-02,Solar Capture,195.76,ES
 2026-12-03,Solar Capture,211.23,ES
 2026-12-04,Solar Capture,208.24,ES
 2026-12-05,Solar Capture,201.72,ES
@@ -540893,9 +540897,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Capture,209.5,ES
 2026-12-08,Solar Capture,195.45,ES
 2026-12-09,Solar Capture,188.44,ES
-2026-12-10,Solar Capture,190.07,ES
-2026-12-01,Wind Onshore Generation,186716.0,ES
-2026-12-02,Wind Onshore Generation,241076.0,ES
+2026-12-10,Solar Capture,187.9,ES
+2026-12-11,Solar Capture,197.13,ES
+2026-12-02,Wind Onshore Generation,157920.0,ES
 2026-12-03,Wind Onshore Generation,171900.0,ES
 2026-12-04,Wind Onshore Generation,162128.0,ES
 2026-12-05,Wind Onshore Generation,257376.0,ES
@@ -540903,9 +540907,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Generation,293916.0,ES
 2026-12-08,Wind Onshore Generation,374880.0,ES
 2026-12-09,Wind Onshore Generation,881944.0,ES
-2026-12-10,Wind Onshore Generation,141628.0,ES
-2026-12-01,Wind Onshore Capture,227.45,ES
-2026-12-02,Wind Onshore Capture,222.4,ES
+2026-12-10,Wind Onshore Generation,729868.0,ES
+2026-12-11,Wind Onshore Generation,308772.0,ES
+2026-12-02,Wind Onshore Capture,230.81,ES
 2026-12-03,Wind Onshore Capture,235.16,ES
 2026-12-04,Wind Onshore Capture,241.78,ES
 2026-12-05,Wind Onshore Capture,225.78,ES
@@ -540913,8 +540917,8 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Capture,223.62,ES
 2026-12-08,Wind Onshore Capture,222.79,ES
 2026-12-09,Wind Onshore Capture,212.47,ES
-2026-12-10,Wind Onshore Capture,188.71,ES
-2026-12-01,Wind Offshore Generation,0.0,ES
+2026-12-10,Wind Onshore Capture,211.04,ES
+2026-12-11,Wind Onshore Capture,195.39,ES
 2026-12-02,Wind Offshore Generation,0.0,ES
 2026-12-03,Wind Offshore Generation,0.0,ES
 2026-12-04,Wind Offshore Generation,0.0,ES
@@ -540924,8 +540928,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Offshore Generation,0.0,ES
 2026-12-09,Wind Offshore Generation,0.0,ES
 2026-12-10,Wind Offshore Generation,0.0,ES
-2026-12-01,Solar Forecast,425165.0,ES
-2026-12-02,Solar Forecast,436719.0,ES
+2026-12-11,Wind Offshore Generation,0.0,ES
+2026-12-02,Solar Forecast,435812.0,ES
 2026-12-03,Solar Forecast,342911.0,ES
 2026-12-04,Solar Forecast,342586.0,ES
 2026-12-05,Solar Forecast,396185.0,ES
@@ -540934,8 +540938,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,508771.0,ES
 2026-12-09,Solar Forecast,533232.0,ES
 2026-12-10,Solar Forecast,550146.0,ES
-2026-12-01,Wind Onshore Forecast,180065.0,ES
-2026-12-02,Wind Onshore Forecast,243818.0,ES
+2026-12-11,Solar Forecast,502237.0,ES
+2026-12-02,Wind Onshore Forecast,164432.0,ES
 2026-12-03,Wind Onshore Forecast,180973.0,ES
 2026-12-04,Wind Onshore Forecast,136001.0,ES
 2026-12-05,Wind Onshore Forecast,264508.0,ES
@@ -540944,8 +540948,222 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,355747.0,ES
 2026-12-09,Wind Onshore Forecast,749038.0,ES
 2026-12-10,Wind Onshore Forecast,728601.0,ES
-2026-12-01,Baseload,241.82,ME
-2026-12-02,Baseload,264.57,ME
+2026-12-11,Wind Onshore Forecast,947523.0,ES
+2026-12-02,Baseload,341.66,BG
+2026-12-03,Baseload,477.02,BG
+2026-12-04,Baseload,482.69,BG
+2026-12-05,Baseload,297.59,BG
+2026-12-06,Baseload,270.48,BG
+2026-12-07,Baseload,453.98,BG
+2026-12-08,Baseload,347.89,BG
+2026-12-09,Baseload,329.93,BG
+2026-12-10,Baseload,468.01,BG
+2026-12-11,Baseload,300.41,BG
+2026-12-12,Baseload,211.32,BG
+2026-12-02,Solar Generation,11370.32,BG
+2026-12-03,Solar Generation,19415.59,BG
+2026-12-04,Solar Generation,14490.71,BG
+2026-12-05,Solar Generation,9869.07,BG
+2026-12-06,Solar Generation,12439.47,BG
+2026-12-07,Solar Generation,16635.2,BG
+2026-12-08,Solar Generation,20589.5,BG
+2026-12-09,Solar Generation,20728.8,BG
+2026-12-10,Solar Generation,8532.74,BG
+2026-12-11,Solar Generation,440.79,BG
+2026-12-02,Solar Capture,338.08,BG
+2026-12-03,Solar Capture,567.29,BG
+2026-12-04,Solar Capture,620.37,BG
+2026-12-05,Solar Capture,321.26,BG
+2026-12-06,Solar Capture,280.3,BG
+2026-12-07,Solar Capture,562.16,BG
+2026-12-08,Solar Capture,345.86,BG
+2026-12-09,Solar Capture,295.16,BG
+2026-12-10,Solar Capture,554.85,BG
+2026-12-11,Solar Capture,323.63,BG
+2026-12-02,Wind Onshore Generation,7995.11,BG
+2026-12-03,Wind Onshore Generation,9792.41,BG
+2026-12-04,Wind Onshore Generation,10109.62,BG
+2026-12-05,Wind Onshore Generation,8644.79,BG
+2026-12-06,Wind Onshore Generation,11101.75,BG
+2026-12-07,Wind Onshore Generation,6266.73,BG
+2026-12-08,Wind Onshore Generation,7450.12,BG
+2026-12-09,Wind Onshore Generation,9789.84,BG
+2026-12-10,Wind Onshore Generation,937.92,BG
+2026-12-11,Wind Onshore Generation,144.52,BG
+2026-12-02,Wind Onshore Capture,345.11,BG
+2026-12-03,Wind Onshore Capture,475.86,BG
+2026-12-04,Wind Onshore Capture,469.64,BG
+2026-12-05,Wind Onshore Capture,301.88,BG
+2026-12-06,Wind Onshore Capture,269.4,BG
+2026-12-07,Wind Onshore Capture,414.01,BG
+2026-12-08,Wind Onshore Capture,353.4,BG
+2026-12-09,Wind Onshore Capture,330.15,BG
+2026-12-10,Wind Onshore Capture,433.04,BG
+2026-12-11,Wind Onshore Capture,321.6,BG
+2026-12-02,Solar Forecast,13134.0,BG
+2026-12-03,Solar Forecast,13624.0,BG
+2026-12-04,Solar Forecast,11965.0,BG
+2026-12-05,Solar Forecast,13090.0,BG
+2026-12-06,Solar Forecast,13030.0,BG
+2026-12-07,Solar Forecast,13379.0,BG
+2026-12-08,Solar Forecast,13725.0,BG
+2026-12-09,Solar Forecast,13823.0,BG
+2026-12-10,Solar Forecast,8464.0,BG
+2026-12-11,Solar Forecast,12503.0,BG
+2026-12-02,Wind Onshore Forecast,9063.0,BG
+2026-12-03,Wind Onshore Forecast,12270.0,BG
+2026-12-04,Wind Onshore Forecast,11471.0,BG
+2026-12-05,Wind Onshore Forecast,10179.0,BG
+2026-12-06,Wind Onshore Forecast,14413.0,BG
+2026-12-07,Wind Onshore Forecast,9830.0,BG
+2026-12-08,Wind Onshore Forecast,7696.0,BG
+2026-12-09,Wind Onshore Forecast,11685.0,BG
+2026-12-10,Wind Onshore Forecast,3510.0,BG
+2026-12-11,Wind Onshore Forecast,4479.0,BG
+2026-12-02,Baseload,328.74,HR
+2026-12-03,Baseload,532.52,HR
+2026-12-04,Baseload,476.61,HR
+2026-12-05,Baseload,293.86,HR
+2026-12-06,Baseload,270.19,HR
+2026-12-07,Baseload,435.51,HR
+2026-12-08,Baseload,322.17,HR
+2026-12-09,Baseload,323.75,HR
+2026-12-10,Baseload,400.42,HR
+2026-12-11,Baseload,258.99,HR
+2026-12-02,Solar Generation,7535.6,HR
+2026-12-03,Solar Generation,6920.8,HR
+2026-12-04,Solar Generation,6413.2,HR
+2026-12-05,Solar Generation,6165.2,HR
+2026-12-06,Solar Generation,5852.0,HR
+2026-12-07,Solar Generation,6170.4,HR
+2026-12-08,Solar Generation,6411.2,HR
+2026-12-09,Solar Generation,4133.2,HR
+2026-12-10,Solar Generation,5140.8,HR
+2026-12-11,Solar Generation,1.6,HR
+2026-12-02,Solar Capture,304.93,HR
+2026-12-03,Solar Capture,616.12,HR
+2026-12-04,Solar Capture,576.56,HR
+2026-12-05,Solar Capture,316.77,HR
+2026-12-06,Solar Capture,267.68,HR
+2026-12-07,Solar Capture,526.49,HR
+2026-12-08,Solar Capture,313.21,HR
+2026-12-09,Solar Capture,312.63,HR
+2026-12-10,Solar Capture,523.67,HR
+2026-12-11,Solar Capture,355.86,HR
+2026-12-02,Wind Onshore Generation,14726.4,HR
+2026-12-03,Wind Onshore Generation,23504.4,HR
+2026-12-04,Wind Onshore Generation,63141.2,HR
+2026-12-05,Wind Onshore Generation,73946.0,HR
+2026-12-06,Wind Onshore Generation,72794.4,HR
+2026-12-07,Wind Onshore Generation,56422.0,HR
+2026-12-08,Wind Onshore Generation,8118.0,HR
+2026-12-09,Wind Onshore Generation,8805.6,HR
+2026-12-10,Wind Onshore Generation,11010.0,HR
+2026-12-11,Wind Onshore Generation,19052.0,HR
+2026-12-02,Wind Onshore Capture,337.41,HR
+2026-12-03,Wind Onshore Capture,546.74,HR
+2026-12-04,Wind Onshore Capture,472.29,HR
+2026-12-05,Wind Onshore Capture,294.35,HR
+2026-12-06,Wind Onshore Capture,269.46,HR
+2026-12-07,Wind Onshore Capture,431.11,HR
+2026-12-08,Wind Onshore Capture,309.28,HR
+2026-12-09,Wind Onshore Capture,342.66,HR
+2026-12-10,Wind Onshore Capture,338.48,HR
+2026-12-11,Wind Onshore Capture,238.23,HR
+2026-12-02,Solar Forecast,7293.33,HR
+2026-12-03,Solar Forecast,6730.96,HR
+2026-12-04,Solar Forecast,5753.29,HR
+2026-12-05,Solar Forecast,5982.52,HR
+2026-12-06,Solar Forecast,6179.32,HR
+2026-12-07,Solar Forecast,5898.58,HR
+2026-12-08,Solar Forecast,5732.31,HR
+2026-12-09,Solar Forecast,3995.95,HR
+2026-12-10,Solar Forecast,5365.34,HR
+2026-12-11,Solar Forecast,2017.86,HR
+2026-12-02,Wind Onshore Forecast,11106.84,HR
+2026-12-03,Wind Onshore Forecast,21114.6,HR
+2026-12-04,Wind Onshore Forecast,56006.24,HR
+2026-12-05,Wind Onshore Forecast,71206.15,HR
+2026-12-06,Wind Onshore Forecast,75921.5,HR
+2026-12-07,Wind Onshore Forecast,46152.79,HR
+2026-12-08,Wind Onshore Forecast,6191.46,HR
+2026-12-09,Wind Onshore Forecast,8344.92,HR
+2026-12-10,Wind Onshore Forecast,12259.68,HR
+2026-12-11,Wind Onshore Forecast,47565.64,HR
+2026-12-02,Baseload,237.67,GR
+2026-12-03,Baseload,280.98,GR
+2026-12-04,Baseload,278.03,GR
+2026-12-05,Baseload,267.74,GR
+2026-12-06,Baseload,241.21,GR
+2026-12-07,Baseload,319.29,GR
+2026-12-08,Baseload,324.8,GR
+2026-12-09,Baseload,323.4,GR
+2026-12-10,Baseload,389.91,GR
+2026-12-11,Baseload,299.01,GR
+2026-12-12,Baseload,211.32,GR
+2026-12-02,Solar Generation,158626.0,GR
+2026-12-03,Solar Generation,162357.0,GR
+2026-12-04,Solar Generation,176916.0,GR
+2026-12-05,Solar Generation,143782.0,GR
+2026-12-06,Solar Generation,107028.0,GR
+2026-12-07,Solar Generation,147340.0,GR
+2026-12-08,Solar Generation,178168.0,GR
+2026-12-09,Solar Generation,158241.0,GR
+2026-12-10,Solar Generation,53875.0,GR
+2026-12-11,Solar Generation,129.0,GR
+2026-12-02,Solar Capture,133.78,GR
+2026-12-03,Solar Capture,153.9,GR
+2026-12-04,Solar Capture,96.04,GR
+2026-12-05,Solar Capture,213.68,GR
+2026-12-06,Solar Capture,201.35,GR
+2026-12-07,Solar Capture,215.37,GR
+2026-12-08,Solar Capture,232.61,GR
+2026-12-09,Solar Capture,235.58,GR
+2026-12-10,Solar Capture,350.01,GR
+2026-12-11,Solar Capture,367.03,GR
+2026-12-02,Wind Onshore Generation,171212.0,GR
+2026-12-03,Wind Onshore Generation,254763.0,GR
+2026-12-04,Wind Onshore Generation,225825.0,GR
+2026-12-05,Wind Onshore Generation,215997.0,GR
+2026-12-06,Wind Onshore Generation,271458.0,GR
+2026-12-07,Wind Onshore Generation,222349.0,GR
+2026-12-08,Wind Onshore Generation,89654.0,GR
+2026-12-09,Wind Onshore Generation,104178.0,GR
+2026-12-10,Wind Onshore Generation,111365.0,GR
+2026-12-11,Wind Onshore Generation,25949.0,GR
+2026-12-02,Wind Onshore Capture,239.12,GR
+2026-12-03,Wind Onshore Capture,285.07,GR
+2026-12-04,Wind Onshore Capture,285.55,GR
+2026-12-05,Wind Onshore Capture,271.98,GR
+2026-12-06,Wind Onshore Capture,242.41,GR
+2026-12-07,Wind Onshore Capture,301.34,GR
+2026-12-08,Wind Onshore Capture,334.55,GR
+2026-12-09,Wind Onshore Capture,316.26,GR
+2026-12-10,Wind Onshore Capture,391.81,GR
+2026-12-11,Wind Onshore Capture,317.09,GR
+2026-12-02,Solar Forecast,164600.0,GR
+2026-12-03,Solar Forecast,166300.0,GR
+2026-12-04,Solar Forecast,178420.0,GR
+2026-12-05,Solar Forecast,142610.0,GR
+2026-12-06,Solar Forecast,121940.0,GR
+2026-12-07,Solar Forecast,150750.0,GR
+2026-12-08,Solar Forecast,172430.0,GR
+2026-12-09,Solar Forecast,156970.0,GR
+2026-12-10,Solar Forecast,69060.0,GR
+2026-12-11,Solar Forecast,123700.0,GR
+2026-12-12,Solar Forecast,0.0,GR
+2026-12-02,Wind Onshore Forecast,211500.0,GR
+2026-12-03,Wind Onshore Forecast,298898.0,GR
+2026-12-04,Wind Onshore Forecast,250208.0,GR
+2026-12-05,Wind Onshore Forecast,236110.0,GR
+2026-12-06,Wind Onshore Forecast,312080.0,GR
+2026-12-07,Wind Onshore Forecast,254750.0,GR
+2026-12-08,Wind Onshore Forecast,90900.0,GR
+2026-12-09,Wind Onshore Forecast,88080.0,GR
+2026-12-10,Wind Onshore Forecast,127530.0,GR
+2026-12-11,Wind Onshore Forecast,124232.0,GR
+2026-12-12,Wind Onshore Forecast,59160.0,GR
+2026-12-02,Baseload,279.67,ME
 2026-12-03,Baseload,293.09,ME
 2026-12-04,Baseload,349.96,ME
 2026-12-05,Baseload,299.76,ME
@@ -540954,28 +541172,28 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,383.62,ME
 2026-12-09,Baseload,323.12,ME
 2026-12-10,Baseload,348.08,ME
-2026-12-01,Wind Onshore Generation,1427.77,ME
-2026-12-02,Wind Onshore Generation,1559.21,ME
+2026-12-11,Baseload,306.0,ME
+2026-12-02,Wind Onshore Generation,1049.42,ME
 2026-12-03,Wind Onshore Generation,1647.87,ME
 2026-12-04,Wind Onshore Generation,1989.01,ME
 2026-12-05,Wind Onshore Generation,3137.97,ME
 2026-12-06,Wind Onshore Generation,3269.26,ME
 2026-12-07,Wind Onshore Generation,2543.93,ME
 2026-12-08,Wind Onshore Generation,278.79,ME
-2026-12-09,Wind Onshore Generation,94.37,ME
-2026-12-10,Wind Onshore Generation,127.01,ME
-2026-12-01,Wind Onshore Capture,239.71,ME
-2026-12-02,Wind Onshore Capture,270.36,ME
+2026-12-09,Wind Onshore Generation,137.52,ME
+2026-12-10,Wind Onshore Generation,193.3,ME
+2026-12-11,Wind Onshore Generation,104.62,ME
+2026-12-02,Wind Onshore Capture,289.73,ME
 2026-12-03,Wind Onshore Capture,293.13,ME
 2026-12-04,Wind Onshore Capture,352.13,ME
 2026-12-05,Wind Onshore Capture,301.73,ME
 2026-12-06,Wind Onshore Capture,278.45,ME
 2026-12-07,Wind Onshore Capture,347.14,ME
 2026-12-08,Wind Onshore Capture,341.62,ME
-2026-12-09,Wind Onshore Capture,317.36,ME
-2026-12-10,Wind Onshore Capture,296.23,ME
-2026-12-01,Solar Forecast,148.49,ME
-2026-12-02,Solar Forecast,121.39,ME
+2026-12-09,Wind Onshore Capture,309.84,ME
+2026-12-10,Wind Onshore Capture,300.33,ME
+2026-12-11,Wind Onshore Capture,264.71,ME
+2026-12-02,Solar Forecast,121.14,ME
 2026-12-03,Solar Forecast,113.77,ME
 2026-12-04,Solar Forecast,105.43,ME
 2026-12-05,Solar Forecast,114.42,ME
@@ -540984,8 +541202,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,110.88,ME
 2026-12-09,Solar Forecast,87.02,ME
 2026-12-10,Solar Forecast,114.44,ME
-2026-12-01,Wind Onshore Forecast,1591.95,ME
-2026-12-02,Wind Onshore Forecast,1333.63,ME
+2026-12-11,Solar Forecast,17.22,ME
+2026-12-02,Wind Onshore Forecast,839.21,ME
 2026-12-03,Wind Onshore Forecast,1547.58,ME
 2026-12-04,Wind Onshore Forecast,1821.54,ME
 2026-12-05,Wind Onshore Forecast,2917.82,ME
@@ -540994,8 +541212,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,334.18,ME
 2026-12-09,Wind Onshore Forecast,220.13,ME
 2026-12-10,Wind Onshore Forecast,254.92,ME
-2026-12-01,Baseload,258.81,HU
-2026-12-02,Baseload,319.03,HU
+2026-12-11,Wind Onshore Forecast,1330.14,ME
+2026-12-02,Baseload,341.25,HU
 2026-12-03,Baseload,559.82,HU
 2026-12-04,Baseload,483.63,HU
 2026-12-05,Baseload,297.62,HU
@@ -541004,47 +541222,47 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,354.63,HU
 2026-12-09,Baseload,344.45,HU
 2026-12-10,Baseload,514.31,HU
-2026-12-01,Solar Generation,39863.24,HU
-2026-12-02,Solar Generation,24178.8,HU
-2026-12-03,Solar Generation,8665.59,HU
-2026-12-04,Solar Generation,20021.66,HU
-2026-12-05,Solar Generation,18813.24,HU
-2026-12-06,Solar Generation,14508.46,HU
-2026-12-07,Solar Generation,20486.52,HU
-2026-12-08,Solar Generation,12119.45,HU
-2026-12-09,Solar Generation,40937.72,HU
-2026-12-10,Solar Generation,107.12,HU
-2026-12-01,Solar Capture,238.63,HU
-2026-12-02,Solar Capture,301.42,HU
-2026-12-03,Solar Capture,641.04,HU
-2026-12-04,Solar Capture,579.72,HU
-2026-12-05,Solar Capture,324.91,HU
+2026-12-11,Baseload,269.08,HU
+2026-12-02,Solar Generation,24151.68,HU
+2026-12-03,Solar Generation,8660.89,HU
+2026-12-04,Solar Generation,20014.84,HU
+2026-12-05,Solar Generation,18815.02,HU
+2026-12-06,Solar Generation,14502.43,HU
+2026-12-07,Solar Generation,20479.34,HU
+2026-12-08,Solar Generation,12080.62,HU
+2026-12-09,Solar Generation,42297.24,HU
+2026-12-10,Solar Generation,16529.94,HU
+2026-12-11,Solar Generation,217.22,HU
+2026-12-02,Solar Capture,301.48,HU
+2026-12-03,Solar Capture,641.03,HU
+2026-12-04,Solar Capture,579.74,HU
+2026-12-05,Solar Capture,324.92,HU
 2026-12-06,Solar Capture,267.32,HU
-2026-12-07,Solar Capture,550.77,HU
-2026-12-08,Solar Capture,312.97,HU
-2026-12-09,Solar Capture,324.42,HU
-2026-12-10,Solar Capture,293.93,HU
-2026-12-01,Wind Onshore Generation,4984.38,HU
-2026-12-02,Wind Onshore Generation,3713.27,HU
+2026-12-07,Solar Capture,550.85,HU
+2026-12-08,Solar Capture,312.93,HU
+2026-12-09,Solar Capture,321.67,HU
+2026-12-10,Solar Capture,722.12,HU
+2026-12-11,Solar Capture,267.63,HU
+2026-12-02,Wind Onshore Generation,1718.33,HU
 2026-12-03,Wind Onshore Generation,63.96,HU
 2026-12-04,Wind Onshore Generation,155.88,HU
 2026-12-05,Wind Onshore Generation,1363.19,HU
 2026-12-06,Wind Onshore Generation,135.93,HU
 2026-12-07,Wind Onshore Generation,394.64,HU
 2026-12-08,Wind Onshore Generation,7198.7,HU
-2026-12-09,Wind Onshore Generation,5478.6,HU
-2026-12-10,Wind Onshore Generation,1196.53,HU
-2026-12-01,Wind Onshore Capture,257.54,HU
-2026-12-02,Wind Onshore Capture,303.37,HU
+2026-12-09,Wind Onshore Generation,6567.51,HU
+2026-12-10,Wind Onshore Generation,5945.47,HU
+2026-12-11,Wind Onshore Generation,2776.63,HU
+2026-12-02,Wind Onshore Capture,355.32,HU
 2026-12-03,Wind Onshore Capture,628.22,HU
 2026-12-04,Wind Onshore Capture,349.81,HU
 2026-12-05,Wind Onshore Capture,280.48,HU
 2026-12-06,Wind Onshore Capture,290.91,HU
 2026-12-07,Wind Onshore Capture,459.4,HU
 2026-12-08,Wind Onshore Capture,371.0,HU
-2026-12-09,Wind Onshore Capture,318.52,HU
-2026-12-10,Wind Onshore Capture,282.6,HU
-2026-12-01,Solar Forecast,47437.93,HU
+2026-12-09,Wind Onshore Capture,318.17,HU
+2026-12-10,Wind Onshore Capture,511.38,HU
+2026-12-11,Wind Onshore Capture,239.85,HU
 2026-12-02,Solar Forecast,46291.45,HU
 2026-12-03,Solar Forecast,36921.99,HU
 2026-12-04,Solar Forecast,24423.6,HU
@@ -541054,9 +541272,9 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,10739.65,HU
 2026-12-09,Solar Forecast,30586.66,HU
 2026-12-10,Solar Forecast,13837.36,HU
-2026-12-11,Solar Forecast,0.0,HU
-2026-12-01,Wind Onshore Forecast,4105.25,HU
-2026-12-02,Wind Onshore Forecast,3094.16,HU
+2026-12-11,Solar Forecast,10709.14,HU
+2026-12-12,Solar Forecast,0.0,HU
+2026-12-02,Wind Onshore Forecast,1587.06,HU
 2026-12-03,Wind Onshore Forecast,1924.08,HU
 2026-12-04,Wind Onshore Forecast,1825.18,HU
 2026-12-05,Wind Onshore Forecast,2597.51,HU
@@ -541065,9 +541283,9 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,9253.06,HU
 2026-12-09,Wind Onshore Forecast,5689.59,HU
 2026-12-10,Wind Onshore Forecast,8816.56,HU
-2026-12-11,Wind Onshore Forecast,1830.04,HU
-2026-12-01,Baseload,258.52,MK
-2026-12-02,Baseload,280.4,MK
+2026-12-11,Wind Onshore Forecast,14138.18,HU
+2026-12-12,Wind Onshore Forecast,3448.34,HU
+2026-12-02,Baseload,296.95,MK
 2026-12-03,Baseload,385.72,MK
 2026-12-04,Baseload,484.51,MK
 2026-12-05,Baseload,319.21,MK
@@ -541076,35 +541294,39 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,391.52,MK
 2026-12-09,Baseload,400.05,MK
 2026-12-10,Baseload,404.9,MK
-2026-12-02,Solar Generation,546.87,MK
+2026-12-11,Baseload,345.75,MK
+2026-12-02,Solar Generation,546.81,MK
 2026-12-03,Solar Generation,751.65,MK
 2026-12-04,Solar Generation,591.63,MK
 2026-12-05,Solar Generation,509.03,MK
 2026-12-06,Solar Generation,152.27,MK
 2026-12-07,Solar Generation,318.36,MK
 2026-12-08,Solar Generation,497.31,MK
-2026-12-02,Solar Capture,269.95,MK
+2026-12-09,Solar Generation,509.86,MK
+2026-12-02,Solar Capture,269.94,MK
 2026-12-03,Solar Capture,398.92,MK
 2026-12-04,Solar Capture,519.02,MK
 2026-12-05,Solar Capture,331.33,MK
 2026-12-06,Solar Capture,314.19,MK
 2026-12-07,Solar Capture,470.67,MK
 2026-12-08,Solar Capture,432.52,MK
-2026-12-02,Wind Onshore Generation,1967.03,MK
+2026-12-09,Solar Capture,412.93,MK
+2026-12-02,Wind Onshore Generation,1372.09,MK
 2026-12-03,Wind Onshore Generation,2213.52,MK
 2026-12-04,Wind Onshore Generation,2131.48,MK
 2026-12-05,Wind Onshore Generation,2389.68,MK
 2026-12-06,Wind Onshore Generation,2274.03,MK
 2026-12-07,Wind Onshore Generation,2156.25,MK
 2026-12-08,Wind Onshore Generation,1699.89,MK
-2026-12-02,Wind Onshore Capture,281.63,MK
+2026-12-09,Wind Onshore Generation,1344.33,MK
+2026-12-02,Wind Onshore Capture,299.2,MK
 2026-12-03,Wind Onshore Capture,384.07,MK
 2026-12-04,Wind Onshore Capture,491.15,MK
 2026-12-05,Wind Onshore Capture,321.61,MK
 2026-12-06,Wind Onshore Capture,293.99,MK
 2026-12-07,Wind Onshore Capture,430.76,MK
 2026-12-08,Wind Onshore Capture,390.73,MK
-2026-12-01,Solar Forecast,329.4,MK
+2026-12-09,Wind Onshore Capture,384.86,MK
 2026-12-02,Solar Forecast,455.1,MK
 2026-12-03,Solar Forecast,664.1,MK
 2026-12-04,Solar Forecast,606.5,MK
@@ -541114,8 +541336,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,446.5,MK
 2026-12-09,Solar Forecast,444.6,MK
 2026-12-10,Solar Forecast,170.4,MK
-2026-12-01,Wind Onshore Forecast,1129.4,MK
-2026-12-02,Wind Onshore Forecast,1825.67,MK
+2026-12-11,Solar Forecast,166.5,MK
+2026-12-02,Wind Onshore Forecast,1288.9,MK
 2026-12-03,Wind Onshore Forecast,1749.81,MK
 2026-12-04,Wind Onshore Forecast,2103.97,MK
 2026-12-05,Wind Onshore Forecast,2155.83,MK
@@ -541124,7 +541346,7 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,1613.67,MK
 2026-12-09,Wind Onshore Forecast,1286.86,MK
 2026-12-10,Wind Onshore Forecast,341.58,MK
-2026-12-01,Wind Offshore Forecast,0.0,MK
+2026-12-11,Wind Onshore Forecast,387.78,MK
 2026-12-02,Wind Offshore Forecast,0.0,MK
 2026-12-03,Wind Offshore Forecast,0.0,MK
 2026-12-04,Wind Offshore Forecast,0.0,MK
@@ -541134,8 +541356,107 @@ Date,Metric,Price,Country
 2026-12-08,Wind Offshore Forecast,0.0,MK
 2026-12-09,Wind Offshore Forecast,0.0,MK
 2026-12-10,Wind Offshore Forecast,0.0,MK
-2026-12-01,Baseload,260.61,RO
-2026-12-02,Baseload,313.64,RO
+2026-12-11,Wind Offshore Forecast,0.0,MK
+2026-12-02,Baseload,230.96,PT
+2026-12-03,Baseload,236.5,PT
+2026-12-04,Baseload,239.72,PT
+2026-12-05,Baseload,220.28,PT
+2026-12-06,Baseload,209.4,PT
+2026-12-07,Baseload,225.92,PT
+2026-12-08,Baseload,216.13,PT
+2026-12-09,Baseload,209.47,PT
+2026-12-10,Baseload,213.94,PT
+2026-12-11,Baseload,200.7,PT
+2026-12-02,Solar Generation,15146.4,PT
+2026-12-03,Solar Generation,14414.8,PT
+2026-12-04,Solar Generation,15835.0,PT
+2026-12-05,Solar Generation,17108.3,PT
+2026-12-06,Solar Generation,16436.7,PT
+2026-12-07,Solar Generation,17926.1,PT
+2026-12-08,Solar Generation,18031.6,PT
+2026-12-09,Solar Generation,17830.4,PT
+2026-12-10,Solar Generation,16839.0,PT
+2026-12-11,Solar Generation,0.0,PT
+2026-12-02,Solar Capture,195.4,PT
+2026-12-03,Solar Capture,209.85,PT
+2026-12-04,Solar Capture,206.72,PT
+2026-12-05,Solar Capture,201.19,PT
+2026-12-06,Solar Capture,182.42,PT
+2026-12-07,Solar Capture,208.92,PT
+2026-12-08,Solar Capture,193.97,PT
+2026-12-09,Solar Capture,187.53,PT
+2026-12-10,Solar Capture,187.9,PT
+2026-12-02,Wind Onshore Generation,4159.3,PT
+2026-12-03,Wind Onshore Generation,12155.4,PT
+2026-12-04,Wind Onshore Generation,16263.0,PT
+2026-12-05,Wind Onshore Generation,13371.6,PT
+2026-12-06,Wind Onshore Generation,56059.5,PT
+2026-12-07,Wind Onshore Generation,42140.1,PT
+2026-12-08,Wind Onshore Generation,17239.5,PT
+2026-12-09,Wind Onshore Generation,19919.6,PT
+2026-12-10,Wind Onshore Generation,22257.7,PT
+2026-12-11,Wind Onshore Generation,6797.2,PT
+2026-12-02,Wind Onshore Capture,240.12,PT
+2026-12-03,Wind Onshore Capture,243.75,PT
+2026-12-04,Wind Onshore Capture,237.75,PT
+2026-12-05,Wind Onshore Capture,224.62,PT
+2026-12-06,Wind Onshore Capture,213.12,PT
+2026-12-07,Wind Onshore Capture,222.36,PT
+2026-12-08,Wind Onshore Capture,222.87,PT
+2026-12-09,Wind Onshore Capture,216.66,PT
+2026-12-10,Wind Onshore Capture,207.8,PT
+2026-12-11,Wind Onshore Capture,186.82,PT
+2026-12-02,Wind Offshore Generation,125.3,PT
+2026-12-03,Wind Offshore Generation,44.3,PT
+2026-12-04,Wind Offshore Generation,28.3,PT
+2026-12-05,Wind Offshore Generation,0.9,PT
+2026-12-06,Wind Offshore Generation,35.1,PT
+2026-12-07,Wind Offshore Generation,53.3,PT
+2026-12-08,Wind Offshore Generation,15.3,PT
+2026-12-09,Wind Offshore Generation,9.1,PT
+2026-12-10,Wind Offshore Generation,24.5,PT
+2026-12-11,Wind Offshore Generation,65.8,PT
+2026-12-02,Wind Offshore Capture,223.47,PT
+2026-12-03,Wind Offshore Capture,226.26,PT
+2026-12-04,Wind Offshore Capture,232.89,PT
+2026-12-05,Wind Offshore Capture,230.11,PT
+2026-12-06,Wind Offshore Capture,218.71,PT
+2026-12-07,Wind Offshore Capture,247.65,PT
+2026-12-08,Wind Offshore Capture,240.89,PT
+2026-12-09,Wind Offshore Capture,211.69,PT
+2026-12-10,Wind Offshore Capture,234.84,PT
+2026-12-11,Wind Offshore Capture,187.04,PT
+2026-12-02,Solar Forecast,14253.9,PT
+2026-12-03,Solar Forecast,14661.5,PT
+2026-12-04,Solar Forecast,15507.0,PT
+2026-12-05,Solar Forecast,15048.2,PT
+2026-12-06,Solar Forecast,14522.1,PT
+2026-12-07,Solar Forecast,15809.1,PT
+2026-12-08,Solar Forecast,15215.4,PT
+2026-12-09,Solar Forecast,15561.1,PT
+2026-12-10,Solar Forecast,15685.7,PT
+2026-12-11,Solar Forecast,14477.0,PT
+2026-12-02,Wind Onshore Forecast,3984.0,PT
+2026-12-03,Wind Onshore Forecast,9946.0,PT
+2026-12-04,Wind Onshore Forecast,12199.7,PT
+2026-12-05,Wind Onshore Forecast,12622.0,PT
+2026-12-06,Wind Onshore Forecast,48410.9,PT
+2026-12-07,Wind Onshore Forecast,39335.8,PT
+2026-12-08,Wind Onshore Forecast,15564.6,PT
+2026-12-09,Wind Onshore Forecast,16513.0,PT
+2026-12-10,Wind Onshore Forecast,17584.1,PT
+2026-12-11,Wind Onshore Forecast,22713.0,PT
+2026-12-02,Wind Offshore Forecast,89.6,PT
+2026-12-03,Wind Offshore Forecast,48.8,PT
+2026-12-04,Wind Offshore Forecast,13.7,PT
+2026-12-05,Wind Offshore Forecast,7.8,PT
+2026-12-06,Wind Offshore Forecast,23.9,PT
+2026-12-07,Wind Offshore Forecast,50.8,PT
+2026-12-08,Wind Offshore Forecast,15.1,PT
+2026-12-09,Wind Offshore Forecast,10.8,PT
+2026-12-10,Wind Offshore Forecast,24.4,PT
+2026-12-11,Wind Offshore Forecast,205.4,PT
+2026-12-02,Baseload,343.06,RO
 2026-12-03,Baseload,523.92,RO
 2026-12-04,Baseload,482.9,RO
 2026-12-05,Baseload,297.67,RO
@@ -541144,8 +541465,8 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,350.93,RO
 2026-12-09,Baseload,319.69,RO
 2026-12-10,Baseload,482.79,RO
-2026-12-11,Baseload,280.74,RO
-2026-12-01,Solar Generation,25857.0,RO
+2026-12-11,Baseload,283.9,RO
+2026-12-12,Baseload,211.72,RO
 2026-12-02,Solar Generation,37012.0,RO
 2026-12-03,Solar Generation,36731.0,RO
 2026-12-04,Solar Generation,26558.0,RO
@@ -541154,8 +541475,8 @@ Date,Metric,Price,Country
 2026-12-07,Solar Generation,18969.0,RO
 2026-12-08,Solar Generation,27719.0,RO
 2026-12-09,Solar Generation,40120.0,RO
-2026-12-10,Solar Generation,0.0,RO
-2026-12-01,Solar Capture,239.12,RO
+2026-12-10,Solar Generation,18066.0,RO
+2026-12-11,Solar Generation,11.0,RO
 2026-12-02,Solar Capture,301.71,RO
 2026-12-03,Solar Capture,561.76,RO
 2026-12-04,Solar Capture,583.26,RO
@@ -541164,8 +541485,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Capture,552.95,RO
 2026-12-08,Solar Capture,317.7,RO
 2026-12-09,Solar Capture,255.26,RO
-2026-12-01,Wind Onshore Generation,114248.0,RO
-2026-12-02,Wind Onshore Generation,71633.0,RO
+2026-12-10,Solar Capture,611.68,RO
+2026-12-11,Solar Capture,374.4,RO
+2026-12-02,Wind Onshore Generation,37030.0,RO
 2026-12-03,Wind Onshore Generation,76675.0,RO
 2026-12-04,Wind Onshore Generation,174809.0,RO
 2026-12-05,Wind Onshore Generation,146766.0,RO
@@ -541173,9 +541495,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Generation,79495.0,RO
 2026-12-08,Wind Onshore Generation,153886.0,RO
 2026-12-09,Wind Onshore Generation,222146.0,RO
-2026-12-10,Wind Onshore Generation,23253.0,RO
-2026-12-01,Wind Onshore Capture,257.54,RO
-2026-12-02,Wind Onshore Capture,297.93,RO
+2026-12-10,Wind Onshore Generation,65287.0,RO
+2026-12-11,Wind Onshore Generation,33405.0,RO
+2026-12-02,Wind Onshore Capture,346.6,RO
 2026-12-03,Wind Onshore Capture,555.15,RO
 2026-12-04,Wind Onshore Capture,476.04,RO
 2026-12-05,Wind Onshore Capture,302.39,RO
@@ -541183,9 +541505,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Capture,458.0,RO
 2026-12-08,Wind Onshore Capture,362.02,RO
 2026-12-09,Wind Onshore Capture,323.61,RO
-2026-12-10,Wind Onshore Capture,305.41,RO
-2026-12-01,Solar Forecast,40301.36,RO
-2026-12-02,Solar Forecast,37417.04,RO
+2026-12-10,Wind Onshore Capture,436.2,RO
+2026-12-11,Wind Onshore Capture,247.07,RO
+2026-12-02,Solar Forecast,37390.26,RO
 2026-12-03,Solar Forecast,40327.05,RO
 2026-12-04,Solar Forecast,26188.69,RO
 2026-12-05,Solar Forecast,17925.15,RO
@@ -541194,8 +541516,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,21805.88,RO
 2026-12-09,Solar Forecast,37025.0,RO
 2026-12-10,Solar Forecast,14582.64,RO
-2026-12-01,Wind Onshore Forecast,121185.65,RO
-2026-12-02,Wind Onshore Forecast,78786.67,RO
+2026-12-11,Solar Forecast,17635.01,RO
+2026-12-02,Wind Onshore Forecast,42914.78,RO
 2026-12-03,Wind Onshore Forecast,64506.44,RO
 2026-12-04,Wind Onshore Forecast,160990.42,RO
 2026-12-05,Wind Onshore Forecast,144322.55,RO
@@ -541204,105 +541526,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,137662.13,RO
 2026-12-09,Wind Onshore Forecast,205874.22,RO
 2026-12-10,Wind Onshore Forecast,62566.41,RO
-2026-12-01,Baseload,257.06,RS
-2026-12-02,Baseload,299.62,RS
-2026-12-03,Baseload,471.21,RS
-2026-12-04,Baseload,469.17,RS
-2026-12-05,Baseload,299.64,RS
-2026-12-06,Baseload,285.6,RS
-2026-12-07,Baseload,443.57,RS
-2026-12-08,Baseload,395.3,RS
-2026-12-09,Baseload,346.0,RS
-2026-12-10,Baseload,420.07,RS
-2026-12-01,Wind Onshore Generation,2311.76,RS
-2026-12-02,Wind Onshore Generation,123.56,RS
-2026-12-03,Wind Onshore Generation,184.63,RS
-2026-12-04,Wind Onshore Generation,252.58,RS
-2026-12-05,Wind Onshore Generation,0.0,RS
-2026-12-06,Wind Onshore Generation,0.0,RS
-2026-12-07,Wind Onshore Generation,118.96,RS
-2026-12-08,Wind Onshore Generation,2331.25,RS
-2026-12-09,Wind Onshore Generation,3066.58,RS
-2026-12-10,Wind Onshore Generation,128.75,RS
-2026-12-01,Wind Onshore Capture,245.41,RS
-2026-12-02,Wind Onshore Capture,244.11,RS
-2026-12-03,Wind Onshore Capture,488.6,RS
-2026-12-04,Wind Onshore Capture,345.36,RS
-2026-12-07,Wind Onshore Capture,399.91,RS
-2026-12-08,Wind Onshore Capture,356.92,RS
-2026-12-09,Wind Onshore Capture,321.93,RS
-2026-12-10,Wind Onshore Capture,300.32,RS
-2026-12-02,Wind Onshore Forecast,352.52,RS
-2026-12-03,Wind Onshore Forecast,634.71,RS
-2026-12-04,Wind Onshore Forecast,1094.2,RS
-2026-12-05,Wind Onshore Forecast,2604.6,RS
-2026-12-06,Wind Onshore Forecast,752.87,RS
-2026-12-07,Wind Onshore Forecast,1819.31,RS
-2026-12-08,Wind Onshore Forecast,2326.91,RS
-2026-12-09,Wind Onshore Forecast,4329.33,RS
-2026-12-10,Wind Onshore Forecast,3970.58,RS
-2026-12-01,Baseload,254.96,SI
-2026-12-02,Baseload,302.04,SI
-2026-12-03,Baseload,530.92,SI
-2026-12-04,Baseload,475.55,SI
-2026-12-05,Baseload,293.55,SI
-2026-12-06,Baseload,270.55,SI
-2026-12-07,Baseload,428.92,SI
-2026-12-08,Baseload,313.15,SI
-2026-12-09,Baseload,323.45,SI
-2026-12-10,Baseload,370.04,SI
-2026-12-01,Solar Generation,4777.78,SI
-2026-12-02,Solar Generation,7230.95,SI
-2026-12-03,Solar Generation,6886.87,SI
-2026-12-04,Solar Generation,4440.4,SI
-2026-12-05,Solar Generation,4090.52,SI
-2026-12-06,Solar Generation,3375.7,SI
-2026-12-07,Solar Generation,7733.14,SI
-2026-12-08,Solar Generation,5585.16,SI
-2026-12-09,Solar Generation,9974.26,SI
-2026-12-10,Solar Generation,19.0,SI
-2026-12-01,Solar Capture,242.28,SI
-2026-12-02,Solar Capture,301.78,SI
-2026-12-03,Solar Capture,624.22,SI
-2026-12-04,Solar Capture,579.9,SI
-2026-12-05,Solar Capture,316.84,SI
-2026-12-06,Solar Capture,275.48,SI
-2026-12-07,Solar Capture,511.19,SI
-2026-12-08,Solar Capture,317.58,SI
-2026-12-09,Solar Capture,362.29,SI
-2026-12-10,Solar Capture,238.11,SI
-2026-12-01,Wind Onshore Generation,267.42,SI
-2026-12-02,Wind Onshore Generation,194.36,SI
-2026-12-03,Wind Onshore Generation,149.1,SI
-2026-12-04,Wind Onshore Generation,356.8,SI
-2026-12-05,Wind Onshore Generation,361.02,SI
-2026-12-06,Wind Onshore Generation,221.41,SI
-2026-12-07,Wind Onshore Generation,151.55,SI
-2026-12-08,Wind Onshore Generation,8.75,SI
-2026-12-09,Wind Onshore Generation,8.48,SI
-2026-12-10,Wind Onshore Generation,1.31,SI
-2026-12-01,Wind Onshore Capture,254.88,SI
-2026-12-02,Wind Onshore Capture,297.58,SI
-2026-12-03,Wind Onshore Capture,557.92,SI
-2026-12-04,Wind Onshore Capture,484.83,SI
-2026-12-05,Wind Onshore Capture,294.44,SI
-2026-12-06,Wind Onshore Capture,267.95,SI
-2026-12-07,Wind Onshore Capture,421.93,SI
-2026-12-08,Wind Onshore Capture,301.18,SI
-2026-12-09,Wind Onshore Capture,327.47,SI
-2026-12-10,Wind Onshore Capture,254.46,SI
-2026-12-01,Solar Forecast,7055.08,SI
-2026-12-02,Solar Forecast,8536.35,SI
-2026-12-03,Solar Forecast,8679.79,SI
-2026-12-04,Solar Forecast,5442.53,SI
-2026-12-05,Solar Forecast,6325.61,SI
-2026-12-06,Solar Forecast,6971.3,SI
-2026-12-07,Solar Forecast,8058.54,SI
-2026-12-08,Solar Forecast,6760.3,SI
-2026-12-09,Solar Forecast,5803.64,SI
-2026-12-10,Solar Forecast,8512.55,SI
-2026-12-01,Baseload,261.56,SK
-2026-12-02,Baseload,334.96,SK
+2026-12-11,Wind Onshore Forecast,124641.61,RO
+2026-12-02,Baseload,355.38,SK
 2026-12-03,Baseload,580.41,SK
 2026-12-04,Baseload,485.35,SK
 2026-12-05,Baseload,298.68,SK
@@ -541311,8 +541536,8 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,344.81,SK
 2026-12-09,Baseload,338.43,SK
 2026-12-10,Baseload,354.45,SK
-2026-12-01,Solar Generation,3681.6,SK
-2026-12-02,Solar Generation,2875.3,SK
+2026-12-11,Baseload,252.61,SK
+2026-12-02,Solar Generation,2862.4,SK
 2026-12-03,Solar Generation,1182.5,SK
 2026-12-04,Solar Generation,1841.2,SK
 2026-12-05,Solar Generation,1694.3,SK
@@ -541320,9 +541545,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Generation,988.1,SK
 2026-12-08,Solar Generation,845.8,SK
 2026-12-09,Solar Generation,2978.6,SK
-2026-12-10,Solar Generation,3.7,SK
-2026-12-01,Solar Capture,236.33,SK
-2026-12-02,Solar Capture,299.96,SK
+2026-12-10,Solar Generation,1185.2,SK
+2026-12-11,Solar Generation,20.0,SK
+2026-12-02,Solar Capture,299.99,SK
 2026-12-03,Solar Capture,647.81,SK
 2026-12-04,Solar Capture,588.64,SK
 2026-12-05,Solar Capture,330.07,SK
@@ -541330,9 +541555,9 @@ Date,Metric,Price,Country
 2026-12-07,Solar Capture,573.12,SK
 2026-12-08,Solar Capture,317.08,SK
 2026-12-09,Solar Capture,319.6,SK
-2026-12-10,Solar Capture,218.04,SK
-2026-12-01,Wind Onshore Generation,159.9,SK
-2026-12-02,Wind Onshore Generation,74.8,SK
+2026-12-10,Solar Capture,495.48,SK
+2026-12-11,Solar Capture,306.36,SK
+2026-12-02,Wind Onshore Generation,28.9,SK
 2026-12-03,Wind Onshore Generation,1.7,SK
 2026-12-04,Wind Onshore Generation,0.8,SK
 2026-12-05,Wind Onshore Generation,0.3,SK
@@ -541340,16 +541565,16 @@ Date,Metric,Price,Country
 2026-12-07,Wind Onshore Generation,0.0,SK
 2026-12-08,Wind Onshore Generation,15.6,SK
 2026-12-09,Wind Onshore Generation,18.1,SK
-2026-12-10,Wind Onshore Generation,4.6,SK
-2026-12-01,Wind Onshore Capture,267.04,SK
-2026-12-02,Wind Onshore Capture,303.78,SK
+2026-12-10,Wind Onshore Generation,86.5,SK
+2026-12-11,Wind Onshore Generation,46.5,SK
+2026-12-02,Wind Onshore Capture,348.05,SK
 2026-12-03,Wind Onshore Capture,632.83,SK
 2026-12-04,Wind Onshore Capture,288.38,SK
 2026-12-05,Wind Onshore Capture,258.4,SK
 2026-12-08,Wind Onshore Capture,334.21,SK
 2026-12-09,Wind Onshore Capture,340.63,SK
-2026-12-10,Wind Onshore Capture,222.1,SK
-2026-12-01,Solar Forecast,4415.3,SK
+2026-12-10,Wind Onshore Capture,370.68,SK
+2026-12-11,Wind Onshore Capture,242.83,SK
 2026-12-02,Solar Forecast,4029.0,SK
 2026-12-03,Solar Forecast,2786.0,SK
 2026-12-04,Solar Forecast,3432.0,SK
@@ -541359,8 +541584,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,1560.0,SK
 2026-12-09,Solar Forecast,813.0,SK
 2026-12-10,Solar Forecast,1452.0,SK
-2026-12-01,Wind Onshore Forecast,80.0,SK
-2026-12-02,Wind Onshore Forecast,96.0,SK
+2026-12-11,Solar Forecast,2906.3,SK
+2026-12-02,Wind Onshore Forecast,70.0,SK
 2026-12-03,Wind Onshore Forecast,96.0,SK
 2026-12-04,Wind Onshore Forecast,96.0,SK
 2026-12-05,Wind Onshore Forecast,96.0,SK
@@ -541369,8 +541594,106 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,96.0,SK
 2026-12-09,Wind Onshore Forecast,96.0,SK
 2026-12-10,Wind Onshore Forecast,96.0,SK
-2026-12-01,Baseload,250.2,IT_NORD
-2026-12-02,Baseload,262.78,IT_NORD
+2026-12-11,Wind Onshore Forecast,96.0,SK
+2026-12-02,Baseload,324.67,SI
+2026-12-03,Baseload,530.92,SI
+2026-12-04,Baseload,475.55,SI
+2026-12-05,Baseload,293.55,SI
+2026-12-06,Baseload,270.55,SI
+2026-12-07,Baseload,428.92,SI
+2026-12-08,Baseload,313.15,SI
+2026-12-09,Baseload,323.45,SI
+2026-12-10,Baseload,370.04,SI
+2026-12-11,Baseload,255.72,SI
+2026-12-02,Solar Generation,7147.88,SI
+2026-12-03,Solar Generation,6886.87,SI
+2026-12-04,Solar Generation,4440.4,SI
+2026-12-05,Solar Generation,4090.52,SI
+2026-12-06,Solar Generation,3375.7,SI
+2026-12-07,Solar Generation,7741.75,SI
+2026-12-08,Solar Generation,5802.15,SI
+2026-12-09,Solar Generation,3297.79,SI
+2026-12-10,Solar Generation,12683.19,SI
+2026-12-11,Solar Generation,1361.56,SI
+2026-12-02,Solar Capture,302.32,SI
+2026-12-03,Solar Capture,624.22,SI
+2026-12-04,Solar Capture,579.9,SI
+2026-12-05,Solar Capture,316.84,SI
+2026-12-06,Solar Capture,275.48,SI
+2026-12-07,Solar Capture,511.18,SI
+2026-12-08,Solar Capture,317.1,SI
+2026-12-09,Solar Capture,343.14,SI
+2026-12-10,Solar Capture,456.16,SI
+2026-12-11,Solar Capture,371.65,SI
+2026-12-02,Wind Onshore Generation,122.52,SI
+2026-12-03,Wind Onshore Generation,149.1,SI
+2026-12-04,Wind Onshore Generation,356.8,SI
+2026-12-05,Wind Onshore Generation,361.02,SI
+2026-12-06,Wind Onshore Generation,221.41,SI
+2026-12-07,Wind Onshore Generation,151.55,SI
+2026-12-08,Wind Onshore Generation,8.62,SI
+2026-12-09,Wind Onshore Generation,8.03,SI
+2026-12-10,Wind Onshore Generation,23.11,SI
+2026-12-11,Wind Onshore Generation,25.22,SI
+2026-12-02,Wind Onshore Capture,330.55,SI
+2026-12-03,Wind Onshore Capture,557.92,SI
+2026-12-04,Wind Onshore Capture,484.83,SI
+2026-12-05,Wind Onshore Capture,294.44,SI
+2026-12-06,Wind Onshore Capture,267.95,SI
+2026-12-07,Wind Onshore Capture,421.93,SI
+2026-12-08,Wind Onshore Capture,301.18,SI
+2026-12-09,Wind Onshore Capture,330.29,SI
+2026-12-10,Wind Onshore Capture,358.91,SI
+2026-12-11,Wind Onshore Capture,242.62,SI
+2026-12-02,Solar Forecast,8536.35,SI
+2026-12-03,Solar Forecast,8679.79,SI
+2026-12-04,Solar Forecast,5442.53,SI
+2026-12-05,Solar Forecast,6325.61,SI
+2026-12-06,Solar Forecast,6971.3,SI
+2026-12-07,Solar Forecast,8058.54,SI
+2026-12-08,Solar Forecast,6760.3,SI
+2026-12-09,Solar Forecast,5803.64,SI
+2026-12-10,Solar Forecast,8512.55,SI
+2026-12-11,Solar Forecast,6744.89,SI
+2026-12-02,Baseload,318.01,RS
+2026-12-03,Baseload,471.21,RS
+2026-12-04,Baseload,469.17,RS
+2026-12-05,Baseload,299.64,RS
+2026-12-06,Baseload,285.6,RS
+2026-12-07,Baseload,443.57,RS
+2026-12-08,Baseload,395.3,RS
+2026-12-09,Baseload,346.0,RS
+2026-12-10,Baseload,420.07,RS
+2026-12-11,Baseload,315.26,RS
+2026-12-02,Wind Onshore Generation,0.59,RS
+2026-12-03,Wind Onshore Generation,184.63,RS
+2026-12-04,Wind Onshore Generation,252.58,RS
+2026-12-05,Wind Onshore Generation,0.0,RS
+2026-12-06,Wind Onshore Generation,0.0,RS
+2026-12-07,Wind Onshore Generation,118.96,RS
+2026-12-08,Wind Onshore Generation,2331.25,RS
+2026-12-09,Wind Onshore Generation,3066.58,RS
+2026-12-10,Wind Onshore Generation,2930.29,RS
+2026-12-11,Wind Onshore Generation,2941.79,RS
+2026-12-02,Wind Onshore Capture,304.52,RS
+2026-12-03,Wind Onshore Capture,488.6,RS
+2026-12-04,Wind Onshore Capture,345.36,RS
+2026-12-07,Wind Onshore Capture,399.91,RS
+2026-12-08,Wind Onshore Capture,356.92,RS
+2026-12-09,Wind Onshore Capture,321.93,RS
+2026-12-10,Wind Onshore Capture,425.43,RS
+2026-12-11,Wind Onshore Capture,246.38,RS
+2026-12-02,Wind Onshore Forecast,108.42,RS
+2026-12-03,Wind Onshore Forecast,634.71,RS
+2026-12-04,Wind Onshore Forecast,1094.2,RS
+2026-12-05,Wind Onshore Forecast,2604.6,RS
+2026-12-06,Wind Onshore Forecast,752.87,RS
+2026-12-07,Wind Onshore Forecast,1819.31,RS
+2026-12-08,Wind Onshore Forecast,2326.91,RS
+2026-12-09,Wind Onshore Forecast,4329.33,RS
+2026-12-10,Wind Onshore Forecast,3970.58,RS
+2026-12-11,Wind Onshore Forecast,8492.55,RS
+2026-12-02,Baseload,276.17,IT_NORD
 2026-12-03,Baseload,327.7,IT_NORD
 2026-12-04,Baseload,320.6,IT_NORD
 2026-12-05,Baseload,244.72,IT_NORD
@@ -541379,7 +541702,7 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,255.47,IT_NORD
 2026-12-09,Baseload,244.6,IT_NORD
 2026-12-10,Baseload,243.28,IT_NORD
-2026-12-01,Solar Generation,94737.0,IT_NORD
+2026-12-11,Baseload,235.28,IT_NORD
 2026-12-02,Solar Generation,106127.0,IT_NORD
 2026-12-03,Solar Generation,92348.0,IT_NORD
 2026-12-04,Solar Generation,93951.0,IT_NORD
@@ -541387,9 +541710,9 @@ Date,Metric,Price,Country
 2026-12-06,Solar Generation,97747.0,IT_NORD
 2026-12-07,Solar Generation,94548.0,IT_NORD
 2026-12-08,Solar Generation,79032.0,IT_NORD
-2026-12-09,Solar Generation,51688.0,IT_NORD
-2026-12-10,Solar Generation,0.0,IT_NORD
-2026-12-01,Solar Capture,232.99,IT_NORD
+2026-12-09,Solar Generation,48223.0,IT_NORD
+2026-12-10,Solar Generation,58245.0,IT_NORD
+2026-12-11,Solar Generation,0.0,IT_NORD
 2026-12-02,Solar Capture,244.99,IT_NORD
 2026-12-03,Solar Capture,335.42,IT_NORD
 2026-12-04,Solar Capture,329.82,IT_NORD
@@ -541397,28 +541720,28 @@ Date,Metric,Price,Country
 2026-12-06,Solar Capture,217.05,IT_NORD
 2026-12-07,Solar Capture,230.64,IT_NORD
 2026-12-08,Solar Capture,228.96,IT_NORD
-2026-12-09,Solar Capture,253.51,IT_NORD
-2026-12-01,Wind Onshore Generation,10257.0,IT_NORD
-2026-12-02,Wind Onshore Generation,8340.0,IT_NORD
+2026-12-09,Solar Capture,253.7,IT_NORD
+2026-12-10,Solar Capture,228.7,IT_NORD
+2026-12-02,Wind Onshore Generation,5689.0,IT_NORD
 2026-12-03,Wind Onshore Generation,3143.0,IT_NORD
 2026-12-04,Wind Onshore Generation,6384.0,IT_NORD
 2026-12-05,Wind Onshore Generation,9187.0,IT_NORD
 2026-12-06,Wind Onshore Generation,11391.0,IT_NORD
 2026-12-07,Wind Onshore Generation,8275.0,IT_NORD
 2026-12-08,Wind Onshore Generation,5711.0,IT_NORD
-2026-12-09,Wind Onshore Generation,5813.0,IT_NORD
-2026-12-10,Wind Onshore Generation,905.0,IT_NORD
-2026-12-01,Wind Onshore Capture,250.8,IT_NORD
-2026-12-02,Wind Onshore Capture,262.92,IT_NORD
+2026-12-09,Wind Onshore Generation,6277.0,IT_NORD
+2026-12-10,Wind Onshore Generation,6894.0,IT_NORD
+2026-12-11,Wind Onshore Generation,1434.0,IT_NORD
+2026-12-02,Wind Onshore Capture,279.98,IT_NORD
 2026-12-03,Wind Onshore Capture,328.76,IT_NORD
 2026-12-04,Wind Onshore Capture,314.36,IT_NORD
 2026-12-05,Wind Onshore Capture,248.23,IT_NORD
 2026-12-06,Wind Onshore Capture,238.9,IT_NORD
 2026-12-07,Wind Onshore Capture,257.28,IT_NORD
 2026-12-08,Wind Onshore Capture,263.87,IT_NORD
-2026-12-09,Wind Onshore Capture,239.2,IT_NORD
-2026-12-10,Wind Onshore Capture,221.96,IT_NORD
-2026-12-01,Solar Forecast,86719.0,IT_NORD
+2026-12-09,Wind Onshore Capture,239.72,IT_NORD
+2026-12-10,Wind Onshore Capture,244.03,IT_NORD
+2026-12-11,Wind Onshore Capture,206.98,IT_NORD
 2026-12-02,Solar Forecast,102012.0,IT_NORD
 2026-12-03,Solar Forecast,102197.0,IT_NORD
 2026-12-04,Solar Forecast,101864.0,IT_NORD
@@ -541428,8 +541751,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,67846.0,IT_NORD
 2026-12-09,Solar Forecast,55651.0,IT_NORD
 2026-12-10,Solar Forecast,51458.0,IT_NORD
-2026-12-01,Wind Onshore Forecast,8697.0,IT_NORD
-2026-12-02,Wind Onshore Forecast,2895.0,IT_NORD
+2026-12-11,Solar Forecast,60587.0,IT_NORD
+2026-12-02,Wind Onshore Forecast,1125.0,IT_NORD
 2026-12-03,Wind Onshore Forecast,1483.0,IT_NORD
 2026-12-04,Wind Onshore Forecast,4720.0,IT_NORD
 2026-12-05,Wind Onshore Forecast,5467.0,IT_NORD
@@ -541438,8 +541761,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,4296.0,IT_NORD
 2026-12-09,Wind Onshore Forecast,4162.0,IT_NORD
 2026-12-10,Wind Onshore Forecast,4316.0,IT_NORD
-2026-12-01,Baseload,250.2,IT_CNOR
-2026-12-02,Baseload,262.78,IT_CNOR
+2026-12-11,Wind Onshore Forecast,2139.0,IT_NORD
+2026-12-02,Baseload,276.17,IT_CNOR
 2026-12-03,Baseload,327.7,IT_CNOR
 2026-12-04,Baseload,320.6,IT_CNOR
 2026-12-05,Baseload,244.72,IT_CNOR
@@ -541448,7 +541771,7 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,255.47,IT_CNOR
 2026-12-09,Baseload,244.6,IT_CNOR
 2026-12-10,Baseload,243.28,IT_CNOR
-2026-12-01,Solar Generation,15637.0,IT_CNOR
+2026-12-11,Baseload,235.28,IT_CNOR
 2026-12-02,Solar Generation,20263.0,IT_CNOR
 2026-12-03,Solar Generation,23734.0,IT_CNOR
 2026-12-04,Solar Generation,23072.0,IT_CNOR
@@ -541456,9 +541779,9 @@ Date,Metric,Price,Country
 2026-12-06,Solar Generation,19597.0,IT_CNOR
 2026-12-07,Solar Generation,21286.0,IT_CNOR
 2026-12-08,Solar Generation,21763.0,IT_CNOR
-2026-12-09,Solar Generation,10382.0,IT_CNOR
-2026-12-10,Solar Generation,0.0,IT_CNOR
-2026-12-01,Solar Capture,234.67,IT_CNOR
+2026-12-09,Solar Generation,10381.0,IT_CNOR
+2026-12-10,Solar Generation,14876.0,IT_CNOR
+2026-12-11,Solar Generation,0.0,IT_CNOR
 2026-12-02,Solar Capture,246.0,IT_CNOR
 2026-12-03,Solar Capture,337.22,IT_CNOR
 2026-12-04,Solar Capture,332.45,IT_CNOR
@@ -541466,28 +541789,28 @@ Date,Metric,Price,Country
 2026-12-06,Solar Capture,218.05,IT_CNOR
 2026-12-07,Solar Capture,233.85,IT_CNOR
 2026-12-08,Solar Capture,229.98,IT_CNOR
-2026-12-09,Solar Capture,256.83,IT_CNOR
-2026-12-01,Wind Onshore Generation,4003.0,IT_CNOR
-2026-12-02,Wind Onshore Generation,2039.0,IT_CNOR
+2026-12-09,Solar Capture,256.81,IT_CNOR
+2026-12-10,Solar Capture,230.23,IT_CNOR
+2026-12-02,Wind Onshore Generation,889.0,IT_CNOR
 2026-12-03,Wind Onshore Generation,179.0,IT_CNOR
 2026-12-04,Wind Onshore Generation,832.0,IT_CNOR
 2026-12-05,Wind Onshore Generation,2440.0,IT_CNOR
 2026-12-06,Wind Onshore Generation,6126.0,IT_CNOR
 2026-12-07,Wind Onshore Generation,5277.0,IT_CNOR
 2026-12-08,Wind Onshore Generation,1443.0,IT_CNOR
-2026-12-09,Wind Onshore Generation,1593.0,IT_CNOR
-2026-12-10,Wind Onshore Generation,263.0,IT_CNOR
-2026-12-01,Wind Onshore Capture,250.31,IT_CNOR
-2026-12-02,Wind Onshore Capture,246.25,IT_CNOR
+2026-12-09,Wind Onshore Generation,1578.0,IT_CNOR
+2026-12-10,Wind Onshore Generation,1798.0,IT_CNOR
+2026-12-11,Wind Onshore Generation,1177.0,IT_CNOR
+2026-12-02,Wind Onshore Capture,271.58,IT_CNOR
 2026-12-03,Wind Onshore Capture,355.19,IT_CNOR
 2026-12-04,Wind Onshore Capture,335.68,IT_CNOR
 2026-12-05,Wind Onshore Capture,254.71,IT_CNOR
 2026-12-06,Wind Onshore Capture,240.11,IT_CNOR
 2026-12-07,Wind Onshore Capture,256.25,IT_CNOR
 2026-12-08,Wind Onshore Capture,257.45,IT_CNOR
-2026-12-09,Wind Onshore Capture,244.38,IT_CNOR
-2026-12-10,Wind Onshore Capture,221.22,IT_CNOR
-2026-12-01,Solar Forecast,13846.0,IT_CNOR
+2026-12-09,Wind Onshore Capture,244.22,IT_CNOR
+2026-12-10,Wind Onshore Capture,241.18,IT_CNOR
+2026-12-11,Wind Onshore Capture,205.4,IT_CNOR
 2026-12-02,Solar Forecast,23774.0,IT_CNOR
 2026-12-03,Solar Forecast,24086.0,IT_CNOR
 2026-12-04,Solar Forecast,22578.0,IT_CNOR
@@ -541497,8 +541820,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,19400.0,IT_CNOR
 2026-12-09,Solar Forecast,11983.0,IT_CNOR
 2026-12-10,Solar Forecast,15421.0,IT_CNOR
-2026-12-01,Wind Onshore Forecast,3949.0,IT_CNOR
-2026-12-02,Wind Onshore Forecast,1211.0,IT_CNOR
+2026-12-11,Solar Forecast,13632.0,IT_CNOR
+2026-12-02,Wind Onshore Forecast,729.0,IT_CNOR
 2026-12-03,Wind Onshore Forecast,750.0,IT_CNOR
 2026-12-04,Wind Onshore Forecast,1133.0,IT_CNOR
 2026-12-05,Wind Onshore Forecast,2280.0,IT_CNOR
@@ -541507,8 +541830,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,1051.0,IT_CNOR
 2026-12-09,Wind Onshore Forecast,1536.0,IT_CNOR
 2026-12-10,Wind Onshore Forecast,1955.0,IT_CNOR
-2026-12-01,Baseload,250.2,IT_CSUD
-2026-12-02,Baseload,262.75,IT_CSUD
+2026-12-11,Wind Onshore Forecast,2246.0,IT_CNOR
+2026-12-02,Baseload,276.13,IT_CSUD
 2026-12-03,Baseload,307.16,IT_CSUD
 2026-12-04,Baseload,309.37,IT_CSUD
 2026-12-05,Baseload,243.04,IT_CSUD
@@ -541517,7 +541840,7 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,254.49,IT_CSUD
 2026-12-09,Baseload,244.5,IT_CSUD
 2026-12-10,Baseload,243.28,IT_CSUD
-2026-12-01,Solar Generation,46829.0,IT_CSUD
+2026-12-11,Baseload,235.28,IT_CSUD
 2026-12-02,Solar Generation,67750.0,IT_CSUD
 2026-12-03,Solar Generation,76471.0,IT_CSUD
 2026-12-04,Solar Generation,75935.0,IT_CSUD
@@ -541525,9 +541848,9 @@ Date,Metric,Price,Country
 2026-12-06,Solar Generation,65790.0,IT_CSUD
 2026-12-07,Solar Generation,67943.0,IT_CSUD
 2026-12-08,Solar Generation,70149.0,IT_CSUD
-2026-12-09,Solar Generation,42268.0,IT_CSUD
-2026-12-10,Solar Generation,0.0,IT_CSUD
-2026-12-01,Solar Capture,235.6,IT_CSUD
+2026-12-09,Solar Generation,41076.0,IT_CSUD
+2026-12-10,Solar Generation,56357.0,IT_CSUD
+2026-12-11,Solar Generation,5.0,IT_CSUD
 2026-12-02,Solar Capture,248.45,IT_CSUD
 2026-12-03,Solar Capture,267.58,IT_CSUD
 2026-12-04,Solar Capture,292.27,IT_CSUD
@@ -541535,28 +541858,29 @@ Date,Metric,Price,Country
 2026-12-06,Solar Capture,218.42,IT_CSUD
 2026-12-07,Solar Capture,225.43,IT_CSUD
 2026-12-08,Solar Capture,231.21,IT_CSUD
-2026-12-09,Solar Capture,257.58,IT_CSUD
-2026-12-01,Wind Onshore Generation,67376.0,IT_CSUD
-2026-12-02,Wind Onshore Generation,49679.0,IT_CSUD
+2026-12-09,Solar Capture,257.29,IT_CSUD
+2026-12-10,Solar Capture,230.95,IT_CSUD
+2026-12-11,Solar Capture,228.99,IT_CSUD
+2026-12-02,Wind Onshore Generation,35530.0,IT_CSUD
 2026-12-03,Wind Onshore Generation,17810.0,IT_CSUD
 2026-12-04,Wind Onshore Generation,20510.0,IT_CSUD
 2026-12-05,Wind Onshore Generation,71809.0,IT_CSUD
 2026-12-06,Wind Onshore Generation,111963.0,IT_CSUD
 2026-12-07,Wind Onshore Generation,69537.0,IT_CSUD
 2026-12-08,Wind Onshore Generation,20859.0,IT_CSUD
-2026-12-09,Wind Onshore Generation,62537.0,IT_CSUD
-2026-12-10,Wind Onshore Generation,7987.0,IT_CSUD
-2026-12-01,Wind Onshore Capture,250.98,IT_CSUD
-2026-12-02,Wind Onshore Capture,264.33,IT_CSUD
+2026-12-09,Wind Onshore Generation,63114.0,IT_CSUD
+2026-12-10,Wind Onshore Generation,31239.0,IT_CSUD
+2026-12-11,Wind Onshore Generation,40950.0,IT_CSUD
+2026-12-02,Wind Onshore Capture,279.09,IT_CSUD
 2026-12-03,Wind Onshore Capture,281.92,IT_CSUD
 2026-12-04,Wind Onshore Capture,327.9,IT_CSUD
 2026-12-05,Wind Onshore Capture,248.15,IT_CSUD
 2026-12-06,Wind Onshore Capture,240.6,IT_CSUD
 2026-12-07,Wind Onshore Capture,246.18,IT_CSUD
 2026-12-08,Wind Onshore Capture,255.87,IT_CSUD
-2026-12-09,Wind Onshore Capture,245.49,IT_CSUD
-2026-12-10,Wind Onshore Capture,221.68,IT_CSUD
-2026-12-01,Solar Forecast,39780.0,IT_CSUD
+2026-12-09,Wind Onshore Capture,245.56,IT_CSUD
+2026-12-10,Wind Onshore Capture,231.02,IT_CSUD
+2026-12-11,Wind Onshore Capture,205.98,IT_CSUD
 2026-12-02,Solar Forecast,70456.0,IT_CSUD
 2026-12-03,Solar Forecast,72053.0,IT_CSUD
 2026-12-04,Solar Forecast,72607.0,IT_CSUD
@@ -541566,8 +541890,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,64987.0,IT_CSUD
 2026-12-09,Solar Forecast,45336.0,IT_CSUD
 2026-12-10,Solar Forecast,53494.0,IT_CSUD
-2026-12-01,Wind Onshore Forecast,67214.0,IT_CSUD
-2026-12-02,Wind Onshore Forecast,45254.0,IT_CSUD
+2026-12-11,Solar Forecast,30767.0,IT_CSUD
+2026-12-02,Wind Onshore Forecast,32693.0,IT_CSUD
 2026-12-03,Wind Onshore Forecast,32092.0,IT_CSUD
 2026-12-04,Wind Onshore Forecast,34726.0,IT_CSUD
 2026-12-05,Wind Onshore Forecast,58059.0,IT_CSUD
@@ -541576,8 +541900,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,19000.0,IT_CSUD
 2026-12-09,Wind Onshore Forecast,45830.0,IT_CSUD
 2026-12-10,Wind Onshore Forecast,18945.0,IT_CSUD
-2026-12-01,Baseload,249.64,IT_SICI
-2026-12-02,Baseload,249.08,IT_SICI
+2026-12-11,Wind Onshore Forecast,63335.0,IT_CSUD
+2026-12-02,Baseload,257.38,IT_SICI
 2026-12-03,Baseload,296.0,IT_SICI
 2026-12-04,Baseload,273.11,IT_SICI
 2026-12-05,Baseload,233.64,IT_SICI
@@ -541586,7 +541910,7 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,247.57,IT_SICI
 2026-12-09,Baseload,232.94,IT_SICI
 2026-12-10,Baseload,239.5,IT_SICI
-2026-12-01,Solar Generation,25156.0,IT_SICI
+2026-12-11,Baseload,224.0,IT_SICI
 2026-12-02,Solar Generation,17028.0,IT_SICI
 2026-12-03,Solar Generation,37686.0,IT_SICI
 2026-12-04,Solar Generation,42635.0,IT_SICI
@@ -541594,9 +541918,9 @@ Date,Metric,Price,Country
 2026-12-06,Solar Generation,40147.0,IT_SICI
 2026-12-07,Solar Generation,28600.0,IT_SICI
 2026-12-08,Solar Generation,30997.0,IT_SICI
-2026-12-09,Solar Generation,39250.0,IT_SICI
-2026-12-10,Solar Generation,0.0,IT_SICI
-2026-12-01,Solar Capture,227.69,IT_SICI
+2026-12-09,Solar Generation,38830.0,IT_SICI
+2026-12-10,Solar Generation,24708.0,IT_SICI
+2026-12-11,Solar Generation,1.0,IT_SICI
 2026-12-02,Solar Capture,201.83,IT_SICI
 2026-12-03,Solar Capture,232.65,IT_SICI
 2026-12-04,Solar Capture,217.83,IT_SICI
@@ -541604,28 +541928,29 @@ Date,Metric,Price,Country
 2026-12-06,Solar Capture,204.33,IT_SICI
 2026-12-07,Solar Capture,206.26,IT_SICI
 2026-12-08,Solar Capture,213.33,IT_SICI
-2026-12-09,Solar Capture,215.69,IT_SICI
-2026-12-01,Wind Onshore Generation,10708.0,IT_SICI
-2026-12-02,Wind Onshore Generation,23947.0,IT_SICI
+2026-12-09,Solar Capture,215.21,IT_SICI
+2026-12-10,Solar Capture,215.57,IT_SICI
+2026-12-11,Solar Capture,228.99,IT_SICI
+2026-12-02,Wind Onshore Generation,18320.0,IT_SICI
 2026-12-03,Wind Onshore Generation,23140.0,IT_SICI
 2026-12-04,Wind Onshore Generation,24268.0,IT_SICI
 2026-12-05,Wind Onshore Generation,46371.0,IT_SICI
 2026-12-06,Wind Onshore Generation,16837.0,IT_SICI
 2026-12-07,Wind Onshore Generation,41647.0,IT_SICI
 2026-12-08,Wind Onshore Generation,11635.0,IT_SICI
-2026-12-09,Wind Onshore Generation,15418.0,IT_SICI
-2026-12-10,Wind Onshore Generation,10160.0,IT_SICI
-2026-12-01,Wind Onshore Capture,253.54,IT_SICI
-2026-12-02,Wind Onshore Capture,253.49,IT_SICI
+2026-12-09,Wind Onshore Generation,14765.0,IT_SICI
+2026-12-10,Wind Onshore Generation,32962.0,IT_SICI
+2026-12-11,Wind Onshore Generation,5305.0,IT_SICI
+2026-12-02,Wind Onshore Capture,261.98,IT_SICI
 2026-12-03,Wind Onshore Capture,293.39,IT_SICI
 2026-12-04,Wind Onshore Capture,295.6,IT_SICI
 2026-12-05,Wind Onshore Capture,234.44,IT_SICI
 2026-12-06,Wind Onshore Capture,240.59,IT_SICI
 2026-12-07,Wind Onshore Capture,239.96,IT_SICI
 2026-12-08,Wind Onshore Capture,250.35,IT_SICI
-2026-12-09,Wind Onshore Capture,241.78,IT_SICI
-2026-12-10,Wind Onshore Capture,220.91,IT_SICI
-2026-12-01,Solar Forecast,21807.0,IT_SICI
+2026-12-09,Wind Onshore Capture,241.16,IT_SICI
+2026-12-10,Wind Onshore Capture,238.73,IT_SICI
+2026-12-11,Wind Onshore Capture,205.47,IT_SICI
 2026-12-02,Solar Forecast,20648.0,IT_SICI
 2026-12-03,Solar Forecast,43363.0,IT_SICI
 2026-12-04,Solar Forecast,42958.0,IT_SICI
@@ -541635,8 +541960,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,30186.0,IT_SICI
 2026-12-09,Solar Forecast,38500.0,IT_SICI
 2026-12-10,Solar Forecast,28172.0,IT_SICI
-2026-12-01,Wind Onshore Forecast,13973.0,IT_SICI
-2026-12-02,Wind Onshore Forecast,24686.0,IT_SICI
+2026-12-11,Solar Forecast,21602.0,IT_SICI
+2026-12-02,Wind Onshore Forecast,14465.0,IT_SICI
 2026-12-03,Wind Onshore Forecast,18472.0,IT_SICI
 2026-12-04,Wind Onshore Forecast,20875.0,IT_SICI
 2026-12-05,Wind Onshore Forecast,29447.0,IT_SICI
@@ -541645,8 +541970,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,12904.0,IT_SICI
 2026-12-09,Wind Onshore Forecast,22318.0,IT_SICI
 2026-12-10,Wind Onshore Forecast,26648.0,IT_SICI
-2026-12-01,Baseload,246.16,IT_SUD
-2026-12-02,Baseload,249.08,IT_SUD
+2026-12-11,Wind Onshore Forecast,67798.0,IT_SICI
+2026-12-02,Baseload,257.38,IT_SUD
 2026-12-03,Baseload,296.01,IT_SUD
 2026-12-04,Baseload,273.11,IT_SUD
 2026-12-05,Baseload,233.64,IT_SUD
@@ -541655,7 +541980,7 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,247.57,IT_SUD
 2026-12-09,Baseload,232.94,IT_SUD
 2026-12-10,Baseload,238.03,IT_SUD
-2026-12-01,Solar Generation,25700.0,IT_SUD
+2026-12-11,Baseload,224.0,IT_SUD
 2026-12-02,Solar Generation,40080.0,IT_SUD
 2026-12-03,Solar Generation,50405.0,IT_SUD
 2026-12-04,Solar Generation,47502.0,IT_SUD
@@ -541663,9 +541988,9 @@ Date,Metric,Price,Country
 2026-12-06,Solar Generation,37123.0,IT_SUD
 2026-12-07,Solar Generation,43662.0,IT_SUD
 2026-12-08,Solar Generation,45778.0,IT_SUD
-2026-12-09,Solar Generation,35371.0,IT_SUD
-2026-12-10,Solar Generation,0.0,IT_SUD
-2026-12-01,Solar Capture,226.74,IT_SUD
+2026-12-09,Solar Generation,35386.0,IT_SUD
+2026-12-10,Solar Generation,36475.0,IT_SUD
+2026-12-11,Solar Generation,2.0,IT_SUD
 2026-12-02,Solar Capture,202.62,IT_SUD
 2026-12-03,Solar Capture,222.71,IT_SUD
 2026-12-04,Solar Capture,212.13,IT_SUD
@@ -541673,29 +541998,30 @@ Date,Metric,Price,Country
 2026-12-06,Solar Capture,201.71,IT_SUD
 2026-12-07,Solar Capture,204.77,IT_SUD
 2026-12-08,Solar Capture,213.14,IT_SUD
-2026-12-09,Solar Capture,211.24,IT_SUD
-2026-12-01,Wind Onshore Generation,122842.0,IT_SUD
-2026-12-02,Wind Onshore Generation,133278.0,IT_SUD
+2026-12-09,Solar Capture,211.51,IT_SUD
+2026-12-10,Solar Capture,215.26,IT_SUD
+2026-12-11,Solar Capture,221.0,IT_SUD
+2026-12-02,Wind Onshore Generation,100314.0,IT_SUD
 2026-12-03,Wind Onshore Generation,123018.0,IT_SUD
 2026-12-04,Wind Onshore Generation,192225.0,IT_SUD
 2026-12-05,Wind Onshore Generation,255628.0,IT_SUD
 2026-12-06,Wind Onshore Generation,212957.0,IT_SUD
 2026-12-07,Wind Onshore Generation,113233.0,IT_SUD
 2026-12-08,Wind Onshore Generation,55056.0,IT_SUD
-2026-12-09,Wind Onshore Generation,111598.0,IT_SUD
-2026-12-10,Wind Onshore Generation,21566.0,IT_SUD
-2026-12-01,Wind Onshore Capture,243.85,IT_SUD
-2026-12-02,Wind Onshore Capture,250.35,IT_SUD
+2026-12-09,Wind Onshore Generation,112664.0,IT_SUD
+2026-12-10,Wind Onshore Generation,64322.0,IT_SUD
+2026-12-11,Wind Onshore Generation,82117.0,IT_SUD
+2026-12-02,Wind Onshore Capture,257.78,IT_SUD
 2026-12-03,Wind Onshore Capture,292.87,IT_SUD
 2026-12-04,Wind Onshore Capture,276.6,IT_SUD
 2026-12-05,Wind Onshore Capture,235.11,IT_SUD
 2026-12-06,Wind Onshore Capture,226.89,IT_SUD
 2026-12-07,Wind Onshore Capture,238.41,IT_SUD
 2026-12-08,Wind Onshore Capture,240.28,IT_SUD
-2026-12-09,Wind Onshore Capture,232.41,IT_SUD
-2026-12-10,Wind Onshore Capture,222.0,IT_SUD
-2026-12-01,Wind Offshore Generation,344.0,IT_SUD
-2026-12-02,Wind Offshore Generation,729.0,IT_SUD
+2026-12-09,Wind Onshore Capture,232.35,IT_SUD
+2026-12-10,Wind Onshore Capture,229.28,IT_SUD
+2026-12-11,Wind Onshore Capture,205.71,IT_SUD
+2026-12-02,Wind Offshore Generation,629.0,IT_SUD
 2026-12-03,Wind Offshore Generation,1135.0,IT_SUD
 2026-12-04,Wind Offshore Generation,710.0,IT_SUD
 2026-12-05,Wind Offshore Generation,1110.0,IT_SUD
@@ -541703,9 +542029,9 @@ Date,Metric,Price,Country
 2026-12-07,Wind Offshore Generation,182.0,IT_SUD
 2026-12-08,Wind Offshore Generation,150.0,IT_SUD
 2026-12-09,Wind Offshore Generation,30.0,IT_SUD
-2026-12-10,Wind Offshore Generation,2.0,IT_SUD
-2026-12-01,Wind Offshore Capture,244.75,IT_SUD
-2026-12-02,Wind Offshore Capture,269.32,IT_SUD
+2026-12-10,Wind Offshore Generation,21.0,IT_SUD
+2026-12-11,Wind Offshore Generation,4.0,IT_SUD
+2026-12-02,Wind Offshore Capture,275.64,IT_SUD
 2026-12-03,Wind Offshore Capture,282.99,IT_SUD
 2026-12-04,Wind Offshore Capture,275.19,IT_SUD
 2026-12-05,Wind Offshore Capture,235.29,IT_SUD
@@ -541713,8 +542039,8 @@ Date,Metric,Price,Country
 2026-12-07,Wind Offshore Capture,242.27,IT_SUD
 2026-12-08,Wind Offshore Capture,254.49,IT_SUD
 2026-12-09,Wind Offshore Capture,232.81,IT_SUD
-2026-12-10,Wind Offshore Capture,215.53,IT_SUD
-2026-12-01,Solar Forecast,28509.0,IT_SUD
+2026-12-10,Wind Offshore Capture,226.29,IT_SUD
+2026-12-11,Wind Offshore Capture,204.76,IT_SUD
 2026-12-02,Solar Forecast,48346.0,IT_SUD
 2026-12-03,Solar Forecast,52712.0,IT_SUD
 2026-12-04,Solar Forecast,48998.0,IT_SUD
@@ -541724,8 +542050,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,43472.0,IT_SUD
 2026-12-09,Solar Forecast,38277.0,IT_SUD
 2026-12-10,Solar Forecast,40159.0,IT_SUD
-2026-12-01,Wind Onshore Forecast,127271.0,IT_SUD
-2026-12-02,Wind Onshore Forecast,155217.0,IT_SUD
+2026-12-11,Solar Forecast,15148.0,IT_SUD
+2026-12-02,Wind Onshore Forecast,115071.0,IT_SUD
 2026-12-03,Wind Onshore Forecast,148690.0,IT_SUD
 2026-12-04,Wind Onshore Forecast,173499.0,IT_SUD
 2026-12-05,Wind Onshore Forecast,229911.0,IT_SUD
@@ -541734,8 +542060,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,64664.0,IT_SUD
 2026-12-09,Wind Onshore Forecast,81564.0,IT_SUD
 2026-12-10,Wind Onshore Forecast,42593.0,IT_SUD
-2026-12-01,Baseload,250.2,IT_SARD
-2026-12-02,Baseload,262.71,IT_SARD
+2026-12-11,Wind Onshore Forecast,134940.0,IT_SUD
+2026-12-02,Baseload,276.07,IT_SARD
 2026-12-03,Baseload,305.16,IT_SARD
 2026-12-04,Baseload,309.37,IT_SARD
 2026-12-05,Baseload,243.04,IT_SARD
@@ -541744,7 +542070,7 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,254.49,IT_SARD
 2026-12-09,Baseload,241.42,IT_SARD
 2026-12-10,Baseload,239.26,IT_SARD
-2026-12-01,Solar Generation,16194.0,IT_SARD
+2026-12-11,Baseload,230.35,IT_SARD
 2026-12-02,Solar Generation,16373.0,IT_SARD
 2026-12-03,Solar Generation,14669.0,IT_SARD
 2026-12-04,Solar Generation,17423.0,IT_SARD
@@ -541752,9 +542078,9 @@ Date,Metric,Price,Country
 2026-12-06,Solar Generation,16783.0,IT_SARD
 2026-12-07,Solar Generation,17373.0,IT_SARD
 2026-12-08,Solar Generation,18067.0,IT_SARD
-2026-12-09,Solar Generation,10415.0,IT_SARD
-2026-12-10,Solar Generation,0.0,IT_SARD
-2026-12-01,Solar Capture,236.78,IT_SARD
+2026-12-09,Solar Generation,10359.0,IT_SARD
+2026-12-10,Solar Generation,14561.0,IT_SARD
+2026-12-11,Solar Generation,0.0,IT_SARD
 2026-12-02,Solar Capture,248.97,IT_SARD
 2026-12-03,Solar Capture,269.49,IT_SARD
 2026-12-04,Solar Capture,292.68,IT_SARD
@@ -541762,28 +542088,28 @@ Date,Metric,Price,Country
 2026-12-06,Solar Capture,219.03,IT_SARD
 2026-12-07,Solar Capture,227.45,IT_SARD
 2026-12-08,Solar Capture,231.22,IT_SARD
-2026-12-09,Solar Capture,249.73,IT_SARD
-2026-12-01,Wind Onshore Generation,4908.0,IT_SARD
-2026-12-02,Wind Onshore Generation,2667.0,IT_SARD
+2026-12-09,Solar Capture,249.79,IT_SARD
+2026-12-10,Solar Capture,231.1,IT_SARD
+2026-12-02,Wind Onshore Generation,984.0,IT_SARD
 2026-12-03,Wind Onshore Generation,1219.0,IT_SARD
 2026-12-04,Wind Onshore Generation,3700.0,IT_SARD
 2026-12-05,Wind Onshore Generation,4179.0,IT_SARD
 2026-12-06,Wind Onshore Generation,5499.0,IT_SARD
 2026-12-07,Wind Onshore Generation,9781.0,IT_SARD
 2026-12-08,Wind Onshore Generation,2713.0,IT_SARD
-2026-12-09,Wind Onshore Generation,30976.0,IT_SARD
-2026-12-10,Wind Onshore Generation,3084.0,IT_SARD
-2026-12-01,Wind Onshore Capture,254.96,IT_SARD
-2026-12-02,Wind Onshore Capture,247.37,IT_SARD
+2026-12-09,Wind Onshore Generation,31207.0,IT_SARD
+2026-12-10,Wind Onshore Generation,21851.0,IT_SARD
+2026-12-11,Wind Onshore Generation,24402.0,IT_SARD
+2026-12-02,Wind Onshore Capture,285.42,IT_SARD
 2026-12-03,Wind Onshore Capture,321.47,IT_SARD
 2026-12-04,Wind Onshore Capture,327.49,IT_SARD
 2026-12-05,Wind Onshore Capture,245.15,IT_SARD
 2026-12-06,Wind Onshore Capture,262.75,IT_SARD
 2026-12-07,Wind Onshore Capture,246.09,IT_SARD
 2026-12-08,Wind Onshore Capture,250.3,IT_SARD
-2026-12-09,Wind Onshore Capture,245.64,IT_SARD
-2026-12-10,Wind Onshore Capture,223.45,IT_SARD
-2026-12-01,Solar Forecast,13092.0,IT_SARD
+2026-12-09,Wind Onshore Capture,245.71,IT_SARD
+2026-12-10,Wind Onshore Capture,230.53,IT_SARD
+2026-12-11,Wind Onshore Capture,195.57,IT_SARD
 2026-12-02,Solar Forecast,14329.0,IT_SARD
 2026-12-03,Solar Forecast,16256.0,IT_SARD
 2026-12-04,Solar Forecast,15949.0,IT_SARD
@@ -541793,8 +542119,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,14961.0,IT_SARD
 2026-12-09,Solar Forecast,10604.0,IT_SARD
 2026-12-10,Solar Forecast,13136.0,IT_SARD
-2026-12-01,Wind Onshore Forecast,9536.0,IT_SARD
-2026-12-02,Wind Onshore Forecast,5156.0,IT_SARD
+2026-12-11,Solar Forecast,7741.0,IT_SARD
+2026-12-02,Wind Onshore Forecast,2225.0,IT_SARD
 2026-12-03,Wind Onshore Forecast,2801.0,IT_SARD
 2026-12-04,Wind Onshore Forecast,4037.0,IT_SARD
 2026-12-05,Wind Onshore Forecast,5533.0,IT_SARD
@@ -541803,8 +542129,8 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,5063.0,IT_SARD
 2026-12-09,Wind Onshore Forecast,31522.0,IT_SARD
 2026-12-10,Wind Onshore Forecast,15750.0,IT_SARD
-2026-12-01,Baseload,246.16,IT_CALA
-2026-12-02,Baseload,249.08,IT_CALA
+2026-12-11,Wind Onshore Forecast,78220.0,IT_SARD
+2026-12-02,Baseload,257.38,IT_CALA
 2026-12-03,Baseload,296.0,IT_CALA
 2026-12-04,Baseload,273.11,IT_CALA
 2026-12-05,Baseload,233.64,IT_CALA
@@ -541813,7 +542139,7 @@ Date,Metric,Price,Country
 2026-12-08,Baseload,247.57,IT_CALA
 2026-12-09,Baseload,232.94,IT_CALA
 2026-12-10,Baseload,238.03,IT_CALA
-2026-12-01,Solar Generation,4625.0,IT_CALA
+2026-12-11,Baseload,224.0,IT_CALA
 2026-12-02,Solar Generation,6562.0,IT_CALA
 2026-12-03,Solar Generation,6872.0,IT_CALA
 2026-12-04,Solar Generation,6868.0,IT_CALA
@@ -541821,9 +542147,9 @@ Date,Metric,Price,Country
 2026-12-06,Solar Generation,6120.0,IT_CALA
 2026-12-07,Solar Generation,5793.0,IT_CALA
 2026-12-08,Solar Generation,6720.0,IT_CALA
-2026-12-09,Solar Generation,3742.0,IT_CALA
-2026-12-10,Solar Generation,0.0,IT_CALA
-2026-12-01,Solar Capture,225.01,IT_CALA
+2026-12-09,Solar Generation,3738.0,IT_CALA
+2026-12-10,Solar Generation,2627.0,IT_CALA
+2026-12-11,Solar Generation,0.0,IT_CALA
 2026-12-02,Solar Capture,203.48,IT_CALA
 2026-12-03,Solar Capture,224.98,IT_CALA
 2026-12-04,Solar Capture,213.92,IT_CALA
@@ -541831,28 +542157,28 @@ Date,Metric,Price,Country
 2026-12-06,Solar Capture,201.48,IT_CALA
 2026-12-07,Solar Capture,205.27,IT_CALA
 2026-12-08,Solar Capture,213.18,IT_CALA
-2026-12-09,Solar Capture,214.7,IT_CALA
-2026-12-01,Wind Onshore Generation,21864.0,IT_CALA
-2026-12-02,Wind Onshore Generation,24990.0,IT_CALA
+2026-12-09,Solar Capture,214.66,IT_CALA
+2026-12-10,Solar Capture,221.8,IT_CALA
+2026-12-02,Wind Onshore Generation,18291.0,IT_CALA
 2026-12-03,Wind Onshore Generation,24607.0,IT_CALA
 2026-12-04,Wind Onshore Generation,28952.0,IT_CALA
 2026-12-05,Wind Onshore Generation,20097.0,IT_CALA
 2026-12-06,Wind Onshore Generation,23508.0,IT_CALA
 2026-12-07,Wind Onshore Generation,28030.0,IT_CALA
 2026-12-08,Wind Onshore Generation,14191.0,IT_CALA
-2026-12-09,Wind Onshore Generation,29403.0,IT_CALA
-2026-12-10,Wind Onshore Generation,3541.0,IT_CALA
-2026-12-01,Wind Onshore Capture,244.34,IT_CALA
-2026-12-02,Wind Onshore Capture,243.98,IT_CALA
+2026-12-09,Wind Onshore Generation,29541.0,IT_CALA
+2026-12-10,Wind Onshore Generation,7194.0,IT_CALA
+2026-12-11,Wind Onshore Generation,9765.0,IT_CALA
+2026-12-02,Wind Onshore Capture,249.98,IT_CALA
 2026-12-03,Wind Onshore Capture,288.5,IT_CALA
 2026-12-04,Wind Onshore Capture,275.91,IT_CALA
 2026-12-05,Wind Onshore Capture,231.17,IT_CALA
 2026-12-06,Wind Onshore Capture,231.01,IT_CALA
 2026-12-07,Wind Onshore Capture,235.44,IT_CALA
 2026-12-08,Wind Onshore Capture,259.09,IT_CALA
-2026-12-09,Wind Onshore Capture,229.59,IT_CALA
-2026-12-10,Wind Onshore Capture,221.52,IT_CALA
-2026-12-01,Solar Forecast,4539.0,IT_CALA
+2026-12-09,Wind Onshore Capture,229.63,IT_CALA
+2026-12-10,Wind Onshore Capture,229.08,IT_CALA
+2026-12-11,Wind Onshore Capture,204.51,IT_CALA
 2026-12-02,Solar Forecast,7858.0,IT_CALA
 2026-12-03,Solar Forecast,8818.0,IT_CALA
 2026-12-04,Solar Forecast,8518.0,IT_CALA
@@ -541862,8 +542188,8 @@ Date,Metric,Price,Country
 2026-12-08,Solar Forecast,8044.0,IT_CALA
 2026-12-09,Solar Forecast,6601.0,IT_CALA
 2026-12-10,Solar Forecast,4616.0,IT_CALA
-2026-12-01,Wind Onshore Forecast,24639.0,IT_CALA
-2026-12-02,Wind Onshore Forecast,25377.0,IT_CALA
+2026-12-11,Solar Forecast,2042.0,IT_CALA
+2026-12-02,Wind Onshore Forecast,18714.0,IT_CALA
 2026-12-03,Wind Onshore Forecast,22583.0,IT_CALA
 2026-12-04,Wind Onshore Forecast,22030.0,IT_CALA
 2026-12-05,Wind Onshore Forecast,18693.0,IT_CALA
@@ -541872,3 +542198,4 @@ Date,Metric,Price,Country
 2026-12-08,Wind Onshore Forecast,11866.0,IT_CALA
 2026-12-09,Wind Onshore Forecast,25191.0,IT_CALA
 2026-12-10,Wind Onshore Forecast,11839.0,IT_CALA
+2026-12-11,Wind Onshore Forecast,30025.0,IT_CALA
